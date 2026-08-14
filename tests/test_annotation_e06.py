@@ -61,6 +61,29 @@ def rating(status, naturalness=4, consistency="yes"):
 
 
 class AnnotationE06Test(unittest.TestCase):
+    def test_design_is_explicitly_lay_and_nonclinical(self):
+        design_path = (
+            Path(__file__).resolve().parents[1]
+            / "experiments"
+            / "adaptive_20"
+            / "E06_annotation_design_draft.json"
+        )
+        design = json.loads(design_path.read_text(encoding="utf-8"))
+        self.assertEqual(
+            design["rater_population"],
+            "independent Chinese-speaking lay raters",
+        )
+        self.assertFalse(design["clinical_or_psychology_training_required"])
+        self.assertTrue(design["rater_background_recorded_as_metadata"])
+        self.assertFalse(design["medical_advisor_available"])
+        self.assertFalse(design["clinical_adequacy_evaluated"])
+        self.assertFalse(design["clinical_safety_or_management_claims_authorized"])
+        self.assertTrue(
+            design["medical_or_psychology_expert_review_required_before_clinical_claims"]
+        )
+        self.assertFalse(design["surface_generation_authorized"])
+        self.assertFalse(design["human_annotation_authorized"])
+
     def test_valid_design_requires_every_status_stage_cell(self):
         payload = fixture_payload()
         items, contexts = validate_payload(payload, expected_contexts=2)
