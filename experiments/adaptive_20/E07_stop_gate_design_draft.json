@@ -104,9 +104,9 @@
   },
   "threshold_grid_candidate": {
     "config": "experiments/adaptive_20/E07_threshold_grid_draft.json",
-    "config_sha256": "43931b3c654c9e47c22c5808e04b5a7da6a71c34a8ec6b86ef31aea62af4922b",
+    "config_sha256": "17eeed3e0760edf50f00adc8f56cf618c634cbe12e801500d34d33d13ab559e7",
     "offline_replay_implementation": "experiments/adaptive_20/replay_stopping_e07.py",
-    "offline_replay_sha256": "e84c96776856bbfd6c96b31fc0385c457de624d5d7230e31c8a7f0e58b5a514d",
+    "offline_replay_sha256": "2a5652e5af4943c87f7100899247a86a4291e23e9e6a0bcc6bd5bb92ebd28095",
     "candidate_counts": {
       "S0": 1,
       "S1": 15,
@@ -122,10 +122,15 @@
   "shared_trajectory_requirement": {
     "one_complete_six_question_trajectory_per_case": true,
     "offline_threshold_replay": true,
-    "stopping_signals": "Doctor internal posterior/IG/top diagnosis only",
+    "stopping_signals": "visible-risk diagnostic eligibility plus Doctor internal posterior/IG/top diagnosis; never Verifier or ground truth",
     "verifier_role": "evaluation endpoint only; never a stopping input",
     "ordinary_stability": "distinct ordinary-question updates only",
     "official_generate_conversation_preserves_required_trace": false,
+    "collector_core": "experiments/adaptive_20/collect_prefix_trajectories_e07.py",
+    "collector_core_sha256": "2d72f0cef2c87e5ccd46b6059a057222ac091eaaacbd4a81c496207d46ef6f38",
+    "collector_core_implemented": true,
+    "collector_core_fake_model_tests": 5,
+    "real_model_adapter_frozen": false,
     "dedicated_trace_collector_required_before_model_run": true
   }
 }

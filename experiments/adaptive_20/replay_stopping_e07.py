@@ -37,6 +37,7 @@ class PrefixRecord:
     confidence: float
     best_information_gain: float
     top_diagnosis: str
+    diagnostic_stop_eligible: bool
     verifier_prediction_4class: str
     cumulative_tokens: int = 0
 
@@ -56,6 +57,8 @@ class PrefixRecord:
             raise ValueError("best_information_gain must be finite and nonnegative")
         if not self.top_diagnosis:
             raise ValueError("top_diagnosis cannot be empty")
+        if not isinstance(self.diagnostic_stop_eligible, bool):
+            raise ValueError("diagnostic_stop_eligible must be boolean")
         if self.verifier_prediction_4class not in FOUR_CLASS_LABELS:
             raise ValueError("unknown verifier_prediction_4class")
         if self.cumulative_tokens < 0:
@@ -203,6 +206,8 @@ def _validate_trace(prefixes: Sequence[PrefixRecord], maximum_questions: int) ->
         previous_tokens = prefix.cumulative_tokens
     if prefixes[-1].total_questions != maximum_questions:
         raise ValueError("complete replay trace must end at the frozen maximum budget")
+    if not prefixes[-1].diagnostic_stop_eligible:
+        raise ValueError("final prefix is not eligible for diagnostic stopping replay")
 
 
 def _ordinary_top_history(prefixes: Sequence[PrefixRecord]) -> tuple[str, ...]:
@@ -241,7 +246,13 @@ def replay_stop(prefixes: Sequence[PrefixRecord], rule: StopRule) -> ReplayResul
                 len(history) >= window
                 and len(set(history[-window:])) == 1
             )
-        if enough_ordinary and enough_confidence and low_ig and stable:
+        if (
+            prefix.diagnostic_stop_eligible
+            and enough_ordinary
+            and enough_confidence
+            and low_ig
+            and stable
+        ):
             return ReplayResult(
                 rule,
                 prefix,

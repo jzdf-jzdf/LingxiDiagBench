@@ -8,6 +8,7 @@
       "Doctor_internal_posterior_confidence",
       "Doctor_internal_best_expected_information_gain",
       "Doctor_internal_top_diagnosis",
+      "visible_risk_diagnostic_stop_eligibility",
       "ordinary_question_count",
       "total_question_count"
     ],

@@ -21,7 +21,10 @@ from experiments.adaptive_20.replay_stopping_e07 import (
 )
 
 
-def prefix(turn, ordinary, confidence, ig, top="F32", prediction="Depression"):
+def prefix(
+    turn, ordinary, confidence, ig, top="F32", prediction="Depression",
+    eligible=True,
+):
     return PrefixRecord(
         case_id="case-1",
         total_questions=turn,
@@ -29,6 +32,7 @@ def prefix(turn, ordinary, confidence, ig, top="F32", prediction="Depression"):
         confidence=confidence,
         best_information_gain=ig,
         top_diagnosis=top,
+        diagnostic_stop_eligible=eligible,
         verifier_prediction_4class=prediction,
         cumulative_tokens=turn * 10,
     )
@@ -85,6 +89,10 @@ class ReplayStoppingE07Test(unittest.TestCase):
             root / "experiments/adaptive_20/E07_threshold_grid_draft.json"
         ).read_text(encoding="utf-8"))
         self.assertEqual(payload["maximum_questions"], MAX_QUESTIONS)
+        self.assertIn(
+            "visible_risk_diagnostic_stop_eligibility",
+            payload["stopping_signal_boundary"]["used_by_stop_rule"],
+        )
         values = payload["candidate_values"]
         self.assertEqual(tuple(values["minimum_ordinary_questions"]), MIN_ORDINARY_GRID)
         self.assertEqual(tuple(values["confidence_threshold"]), CONFIDENCE_GRID)
@@ -120,6 +128,13 @@ class ReplayStoppingE07Test(unittest.TestCase):
         self.assertFalse(candidate["numeric_thresholds_frozen"])
         shared = design["shared_trajectory_requirement"]
         self.assertFalse(shared["official_generate_conversation_preserves_required_trace"])
+        self.assertTrue(shared["collector_core_implemented"])
+        self.assertFalse(shared["real_model_adapter_frozen"])
+        collector_path = root / shared["collector_core"]
+        self.assertEqual(
+            hashlib.sha256(collector_path.read_bytes()).hexdigest(),
+            shared["collector_core_sha256"],
+        )
         self.assertTrue(shared["dedicated_trace_collector_required_before_model_run"])
 
     def test_s0_uses_full_budget_and_s1_ignores_ig(self):
@@ -177,6 +192,21 @@ class ReplayStoppingE07Test(unittest.TestCase):
             replay_stop(trace, rule).chosen_prefix.total_questions,
             replay_stop(altered, rule).chosen_prefix.total_questions,
         )
+
+    def test_dynamic_stop_waits_for_visible_risk_eligibility(self):
+        trace = [
+            replace(row, diagnostic_stop_eligible=row.total_questions >= 5)
+            for row in six_turn_trace()
+        ]
+        rule = StopRule(
+            "S1", min_ordinary_questions=2, confidence_threshold=0.75
+        )
+        self.assertEqual(replay_stop(trace, rule).chosen_prefix.total_questions, 5)
+        with self.assertRaisesRegex(ValueError, "not eligible"):
+            replay_stop([
+                replace(row, diagnostic_stop_eligible=False)
+                for row in six_turn_trace()
+            ], rule)
 
     def test_malformed_or_short_trace_is_rejected(self):
         rule = StopRule("S0")
