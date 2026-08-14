@@ -1,0 +1,437 @@
+{
+  "experiment_id": "E03b1",
+  "analysis_status": "post_hoc_descriptive_error_analysis",
+  "method_or_gate_changed": false,
+  "failure_item_count": 6,
+  "failure_rows": [
+    {
+      "item_id": "control_depression_positive",
+      "source": "synthetic_control",
+      "issues": [
+        "raw_json_repeatability_secondary"
+      ],
+      "raw_grounding_violations_r1": [],
+      "raw_grounding_violations_r2": [],
+      "raw_state_diff": [],
+      "canonical_state_diff": [],
+      "evidence_diff": [
+        {
+          "topic": "depression",
+          "repeat_1": "情绪很低落，对以前喜欢的事情也没兴趣",
+          "repeat_2": "情绪很低落"
+        }
+      ],
+      "positive_topics_r1": [
+        "depression"
+      ],
+      "positive_topics_r2": [
+        "depression"
+      ],
+      "canonicalizations_r1": 0,
+      "canonicalizations_r2": 0
+    },
+    {
+      "item_id": "dev_326177305",
+      "source": "e03_development_open_response",
+      "issues": [
+        "raw_json_repeatability_secondary"
+      ],
+      "raw_grounding_violations_r1": [],
+      "raw_grounding_violations_r2": [],
+      "raw_state_diff": [],
+      "canonical_state_diff": [],
+      "evidence_diff": [
+        {
+          "topic": "somatic",
+          "repeat_1": "检查作业的时候手抖得厉害",
+          "repeat_2": "检查作业的时候手抖得厉害。橡皮屑都粘在本子上了"
+        },
+        {
+          "topic": "sleep",
+          "repeat_1": "晚上睡不着",
+          "repeat_2": "最近最让我困扰的是晚上睡不着"
+        }
+      ],
+      "positive_topics_r1": [
+        "anxiety",
+        "somatic",
+        "sleep"
+      ],
+      "positive_topics_r2": [
+        "anxiety",
+        "somatic",
+        "sleep"
+      ],
+      "canonicalizations_r1": 0,
+      "canonicalizations_r2": 0
+    },
+    {
+      "item_id": "dev_337522433",
+      "source": "e03_development_open_response",
+      "issues": [
+        "over_five_positives"
+      ],
+      "raw_grounding_violations_r1": [],
+      "raw_grounding_violations_r2": [],
+      "raw_state_diff": [],
+      "canonical_state_diff": [],
+      "evidence_diff": [],
+      "positive_topics_r1": [
+        "depression",
+        "anxiety",
+        "stress_trauma",
+        "somatic",
+        "sleep",
+        "function",
+        "course_history"
+      ],
+      "positive_topics_r2": [
+        "depression",
+        "anxiety",
+        "stress_trauma",
+        "somatic",
+        "sleep",
+        "function",
+        "course_history"
+      ],
+      "canonicalizations_r1": 0,
+      "canonicalizations_r2": 0
+    },
+    {
+      "item_id": "dev_350243014",
+      "source": "e03_development_open_response",
+      "issues": [
+        "raw_grounding",
+        "raw_json_repeatability_secondary",
+        "canonical_state_repeatability",
+        "positive_set_repeatability"
+      ],
+      "raw_grounding_violations_r1": [
+        "function"
+      ],
+      "raw_grounding_violations_r2": [],
+      "raw_state_diff": [],
+      "canonical_state_diff": [
+        "function"
+      ],
+      "evidence_diff": [
+        {
+          "topic": "somatic",
+          "repeat_1": "手麻",
+          "repeat_2": "手麻和睡不着"
+        },
+        {
+          "topic": "function",
+          "repeat_1": "不能/难以工作、学习、自理或正常生活",
+          "repeat_2": "每天改作业到凌晨，手特别僵硬，整个人都累得不行"
+        }
+      ],
+      "positive_topics_r1": [
+        "somatic",
+        "sleep"
+      ],
+      "positive_topics_r2": [
+        "somatic",
+        "sleep",
+        "function"
+      ],
+      "canonicalizations_r1": 1,
+      "canonicalizations_r2": 0
+    },
+    {
+      "item_id": "dev_369682855",
+      "source": "e03_development_open_response",
+      "issues": [
+        "raw_json_repeatability_secondary"
+      ],
+      "raw_grounding_violations_r1": [],
+      "raw_grounding_violations_r2": [],
+      "raw_state_diff": [],
+      "canonical_state_diff": [],
+      "evidence_diff": [],
+      "positive_topics_r1": [
+        "psychosis"
+      ],
+      "positive_topics_r2": [
+        "psychosis"
+      ],
+      "canonicalizations_r1": 0,
+      "canonicalizations_r2": 0
+    },
+    {
+      "item_id": "dev_372751711",
+      "source": "e03_development_open_response",
+      "issues": [
+        "over_five_positives"
+      ],
+      "raw_grounding_violations_r1": [],
+      "raw_grounding_violations_r2": [],
+      "raw_state_diff": [],
+      "canonical_state_diff": [],
+      "evidence_diff": [],
+      "positive_topics_r1": [
+        "depression",
+        "anxiety",
+        "stress_trauma",
+        "somatic",
+        "sleep",
+        "function"
+      ],
+      "positive_topics_r2": [
+        "depression",
+        "anxiety",
+        "stress_trauma",
+        "somatic",
+        "sleep",
+        "function"
+      ],
+      "canonicalizations_r1": 0,
+      "canonicalizations_r2": 0
+    }
+  ],
+  "development_topic_positive_counts_repeat_1": {
+    "psychosis": 2,
+    "sleep": 12,
+    "function": 6,
+    "depression": 6,
+    "anxiety": 7,
+    "somatic": 7,
+    "compulsion": 1,
+    "stress_trauma": 5,
+    "course_history": 1
+  },
+  "development_rows_repeat_1": [
+    {
+      "item_id": "dev_300761978",
+      "positive_topics": [
+        "psychosis"
+      ],
+      "positive_evidence": {
+        "psychosis": "耳边总有个声音让我去北京"
+      }
+    },
+    {
+      "item_id": "dev_301219386",
+      "positive_topics": [
+        "sleep"
+      ],
+      "positive_evidence": {
+        "sleep": "睡不着觉"
+      }
+    },
+    {
+      "item_id": "dev_308267561",
+      "positive_topics": [
+        "function"
+      ],
+      "positive_evidence": {
+        "function": "最近最让我困扰的是开会时听不进去。"
+      }
+    },
+    {
+      "item_id": "dev_319680008",
+      "positive_topics": [
+        "depression",
+        "anxiety",
+        "somatic",
+        "sleep",
+        "function"
+      ],
+      "positive_evidence": {
+        "depression": "现在做什么事都提不起劲",
+        "anxiety": "脑子像坏掉的机器一样转个不停",
+        "somatic": "吃不下饭，但就是饿得慌，体重掉了挺多",
+        "sleep": "早上四点就醒了，再也睡不回去",
+        "function": "现在做什么事都提不起劲"
+      }
+    },
+    {
+      "item_id": "dev_320309899",
+      "positive_topics": [
+        "depression",
+        "sleep"
+      ],
+      "positive_evidence": {
+        "depression": "早上醒来特别难受",
+        "sleep": "早上醒来特别难受"
+      }
+    },
+    {
+      "item_id": "dev_324767336",
+      "positive_topics": [
+        "compulsion"
+      ],
+      "positive_evidence": {
+        "compulsion": "总想数数和检查门锁"
+      }
+    },
+    {
+      "item_id": "dev_324794051",
+      "positive_topics": [
+        "anxiety"
+      ],
+      "positive_evidence": {
+        "anxiety": "越想越烦，停不下来"
+      }
+    },
+    {
+      "item_id": "dev_326177305",
+      "positive_topics": [
+        "anxiety",
+        "somatic",
+        "sleep"
+      ],
+      "positive_evidence": {
+        "anxiety": "脑子里总是有很多想法",
+        "somatic": "检查作业的时候手抖得厉害",
+        "sleep": "晚上睡不着"
+      }
+    },
+    {
+      "item_id": "dev_328390753",
+      "positive_topics": [],
+      "positive_evidence": {}
+    },
+    {
+      "item_id": "dev_337522433",
+      "positive_topics": [
+        "depression",
+        "anxiety",
+        "stress_trauma",
+        "somatic",
+        "sleep",
+        "function",
+        "course_history"
+      ],
+      "positive_evidence": {
+        "depression": "白天也没精神",
+        "anxiety": "晚上睡不着，翻来覆去想这些事",
+        "stress_trauma": "家里孩子的事儿。他们老吵架",
+        "somatic": "做事手抖，记不住话",
+        "sleep": "晚上睡不着",
+        "function": "白天也没精神",
+        "course_history": "这次是头一回坐车去医院看这个病"
+      }
+    },
+    {
+      "item_id": "dev_344699340",
+      "positive_topics": [
+        "function"
+      ],
+      "positive_evidence": {
+        "function": "上课时脑子突然空白"
+      }
+    },
+    {
+      "item_id": "dev_350243014",
+      "positive_topics": [
+        "somatic",
+        "sleep"
+      ],
+      "positive_evidence": {
+        "somatic": "手麻",
+        "sleep": "睡不着"
+      }
+    },
+    {
+      "item_id": "dev_364202902",
+      "positive_topics": [
+        "stress_trauma",
+        "sleep"
+      ],
+      "positive_evidence": {
+        "stress_trauma": "家里事多",
+        "sleep": "睡不着觉"
+      }
+    },
+    {
+      "item_id": "dev_366430982",
+      "positive_topics": [
+        "depression",
+        "anxiety",
+        "stress_trauma",
+        "somatic",
+        "sleep"
+      ],
+      "positive_evidence": {
+        "depression": "感觉活着没意思",
+        "anxiety": "事情烦就睡不着觉",
+        "stress_trauma": "家里有些事吧",
+        "somatic": "睡不着觉",
+        "sleep": "睡不着觉"
+      }
+    },
+    {
+      "item_id": "dev_369682855",
+      "positive_topics": [
+        "psychosis"
+      ],
+      "positive_evidence": {
+        "psychosis": "那些声音"
+      }
+    },
+    {
+      "item_id": "dev_372751711",
+      "positive_topics": [
+        "depression",
+        "anxiety",
+        "stress_trauma",
+        "somatic",
+        "sleep",
+        "function"
+      ],
+      "positive_evidence": {
+        "depression": "总提不起劲",
+        "anxiety": "总做噩梦",
+        "stress_trauma": "总做噩梦",
+        "somatic": "核对数据时手抖看错",
+        "sleep": "总做噩梦",
+        "function": "上班时总提不起劲"
+      }
+    },
+    {
+      "item_id": "dev_374602774",
+      "positive_topics": [],
+      "positive_evidence": {}
+    },
+    {
+      "item_id": "dev_386493731",
+      "positive_topics": [
+        "sleep",
+        "function"
+      ],
+      "positive_evidence": {
+        "sleep": "晚上睡不着，早上又醒得特别早",
+        "function": "整个人特别累"
+      }
+    },
+    {
+      "item_id": "dev_387987889",
+      "positive_topics": [
+        "sleep"
+      ],
+      "positive_evidence": {
+        "sleep": "睡不着觉"
+      }
+    },
+    {
+      "item_id": "dev_397176612",
+      "positive_topics": [
+        "depression",
+        "anxiety",
+        "stress_trauma",
+        "somatic",
+        "sleep"
+      ],
+      "positive_evidence": {
+        "depression": "晚上睡不着觉",
+        "anxiety": "晚上睡不着觉",
+        "stress_trauma": "最近最让我困扰的是离婚和家里那些事",
+        "somatic": "晚上睡不着觉",
+        "sleep": "晚上睡不着觉"
+      }
+    }
+  ],
+  "internal_holdout_used": false,
+  "test_split_used": false
+}

@@ -1,0 +1,230 @@
+{
+  "comparison": [
+    "adaptive_ig_e01",
+    "adaptive_risk_e01"
+  ],
+  "scope": "E01 exploratory development split only",
+  "left_dialogue_file": "evaluation_results/adaptive_20/E01_20260812/adaptive_ig_e01/dialogues_adaptive_ig_e01_Qwen3-8B_127.0.0.1_9060_evaluation_cases_20260812_164908.json",
+  "right_dialogue_file": "evaluation_results/adaptive_20/E01_20260812/adaptive_risk_e01/dialogues_adaptive_risk_e01_Qwen3-8B_127.0.0.1_9060_evaluation_cases_20260812_165852.json",
+  "common_dialogues": 20,
+  "byte_identical_dialogues": 20,
+  "all_dialogues_identical": true,
+  "classifications": {
+    "2class": {
+      "n": 3,
+      "left_details_file": "evaluation_results/adaptive_20/E01_20260812/adaptive_ig_e01/diagnosis_details_2class_Qwen3-8B_127.0.0.1_9060_20260812_165139.json",
+      "right_details_file": "evaluation_results/adaptive_20/E01_20260812/adaptive_risk_e01/diagnosis_details_2class_Qwen3-8B_127.0.0.1_9060_20260812_170123.json",
+      "prediction_discordant_n": 0,
+      "prediction_discordance_rate": 0.0,
+      "prediction_discordant_ids": [],
+      "correctness_discordant_n": 0,
+      "correctness_discordance_rate": 0.0,
+      "correctness_discordant_ids": [],
+      "discordant_predictions": []
+    },
+    "4class": {
+      "n": 20,
+      "left_details_file": "evaluation_results/adaptive_20/E01_20260812/adaptive_ig_e01/diagnosis_details_4class_Qwen3-8B_127.0.0.1_9060_20260812_165139.json",
+      "right_details_file": "evaluation_results/adaptive_20/E01_20260812/adaptive_risk_e01/diagnosis_details_4class_Qwen3-8B_127.0.0.1_9060_20260812_170123.json",
+      "prediction_discordant_n": 3,
+      "prediction_discordance_rate": 0.15,
+      "prediction_discordant_ids": [
+        "369682855",
+        "374602774",
+        "387987889"
+      ],
+      "correctness_discordant_n": 2,
+      "correctness_discordance_rate": 0.1,
+      "correctness_discordant_ids": [
+        "369682855",
+        "387987889"
+      ],
+      "discordant_predictions": [
+        {
+          "sample_id": "369682855",
+          "adaptive_ig_e01": "Others",
+          "adaptive_risk_e01": "Mixed"
+        },
+        {
+          "sample_id": "374602774",
+          "adaptive_ig_e01": "Anxiety",
+          "adaptive_risk_e01": "Mixed"
+        },
+        {
+          "sample_id": "387987889",
+          "adaptive_ig_e01": "Depression",
+          "adaptive_risk_e01": "Mixed"
+        }
+      ]
+    },
+    "12class": {
+      "n": 20,
+      "left_details_file": "evaluation_results/adaptive_20/E01_20260812/adaptive_ig_e01/diagnosis_details_12class_Qwen3-8B_127.0.0.1_9060_20260812_165139.json",
+      "right_details_file": "evaluation_results/adaptive_20/E01_20260812/adaptive_risk_e01/diagnosis_details_12class_Qwen3-8B_127.0.0.1_9060_20260812_170123.json",
+      "prediction_discordant_n": 13,
+      "prediction_discordance_rate": 0.65,
+      "prediction_discordant_ids": [
+        "300761978",
+        "324767336",
+        "326177305",
+        "337522433",
+        "344699340",
+        "350243014",
+        "366430982",
+        "369682855",
+        "372751711",
+        "374602774",
+        "386493731",
+        "387987889",
+        "397176612"
+      ],
+      "correctness_discordant_n": 2,
+      "correctness_discordance_rate": 0.1,
+      "correctness_discordant_ids": [
+        "369682855",
+        "387987889"
+      ],
+      "discordant_predictions": [
+        {
+          "sample_id": "300761978",
+          "adaptive_ig_e01": [
+            "Others"
+          ],
+          "adaptive_risk_e01": [
+            "F32",
+            "F43"
+          ]
+        },
+        {
+          "sample_id": "324767336",
+          "adaptive_ig_e01": [
+            "F32",
+            "F41"
+          ],
+          "adaptive_risk_e01": [
+            "F32",
+            "F45"
+          ]
+        },
+        {
+          "sample_id": "326177305",
+          "adaptive_ig_e01": [
+            "Others"
+          ],
+          "adaptive_risk_e01": [
+            "F32",
+            "F42"
+          ]
+        },
+        {
+          "sample_id": "337522433",
+          "adaptive_ig_e01": [
+            "F32",
+            "F51"
+          ],
+          "adaptive_risk_e01": [
+            "F32",
+            "F41"
+          ]
+        },
+        {
+          "sample_id": "344699340",
+          "adaptive_ig_e01": [
+            "F42",
+            "F41"
+          ],
+          "adaptive_risk_e01": [
+            "F42",
+            "F32"
+          ]
+        },
+        {
+          "sample_id": "350243014",
+          "adaptive_ig_e01": [
+            "F32",
+            "F51"
+          ],
+          "adaptive_risk_e01": [
+            "F32"
+          ]
+        },
+        {
+          "sample_id": "366430982",
+          "adaptive_ig_e01": [
+            "F32",
+            "F41"
+          ],
+          "adaptive_risk_e01": [
+            "F32",
+            "F51"
+          ]
+        },
+        {
+          "sample_id": "369682855",
+          "adaptive_ig_e01": [
+            "F20",
+            "F41"
+          ],
+          "adaptive_risk_e01": [
+            "F32",
+            "F41"
+          ]
+        },
+        {
+          "sample_id": "372751711",
+          "adaptive_ig_e01": [
+            "F32",
+            "F41"
+          ],
+          "adaptive_risk_e01": [
+            "F32",
+            "F42"
+          ]
+        },
+        {
+          "sample_id": "374602774",
+          "adaptive_ig_e01": [
+            "F32",
+            "F42"
+          ],
+          "adaptive_risk_e01": [
+            "F42"
+          ]
+        },
+        {
+          "sample_id": "386493731",
+          "adaptive_ig_e01": [
+            "F32",
+            "F41"
+          ],
+          "adaptive_risk_e01": [
+            "F32",
+            "F42"
+          ]
+        },
+        {
+          "sample_id": "387987889",
+          "adaptive_ig_e01": [
+            "F32",
+            "F41"
+          ],
+          "adaptive_risk_e01": [
+            "F32",
+            "F51"
+          ]
+        },
+        {
+          "sample_id": "397176612",
+          "adaptive_ig_e01": [
+            "F32",
+            "F42"
+          ],
+          "adaptive_risk_e01": [
+            "Others"
+          ]
+        }
+      ]
+    }
+  },
+  "interpretation": "Any prediction disagreement on identical dialogue text is measurement noise, not a policy effect. E01 used verifier temperature 0.6 without a fixed seed."
+}

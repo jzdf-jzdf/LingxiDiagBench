@@ -1,0 +1,139 @@
+{
+  "experiment_id": "E03b1",
+  "finalized_at": "2026-08-14T10:57:48.935030+08:00",
+  "overall_pass": false,
+  "git_commit": {
+    "command": [
+      "git",
+      "rev-parse",
+      "HEAD"
+    ],
+    "exit_code": 0,
+    "stdout": "8d32ad55df435f40f737e3658215ac5c719a389f",
+    "stderr": ""
+  },
+  "git_status": {
+    "command": [
+      "git",
+      "status",
+      "--short"
+    ],
+    "exit_code": 0,
+    "stdout": "?? evaluation_results/\n?? experiments/\n?? findings.md\n?? progress.md\n?? raw_data/\n?? src/doctor/adaptive_policy.py\n?? src/doctor/adaptive_policy_e01.py\n?? src/doctor/adaptive_policy_intake_e03.py\n?? src/doctor/adaptive_policy_risk_state_e04.py\n?? src/doctor/adaptive_policy_semantic_e03b.py\n?? src/doctor/doctor_adaptive_ig.py\n?? src/doctor/doctor_adaptive_ig_e01.py\n?? src/doctor/doctor_adaptive_ig_intake_e03.py\n?? src/doctor/doctor_adaptive_ig_paper930_e03.py\n?? src/doctor/doctor_adaptive_ig_semantic_e03b.py\n?? src/doctor/doctor_adaptive_risk.py\n?? src/doctor/doctor_adaptive_risk_e01.py\n?? src/doctor/doctor_adaptive_risk_state_e04.py\n?? src/doctor/doctor_v2det.py\n?? src/doctor/semantic_topic_extractor_e03b.py\n?? src/doctor/semantic_topic_extractor_e03b1.py\n?? src/patient/patient_v3det.py\n?? task_plan.md\n?? tests/",
+    "stderr": ""
+  },
+  "python": "3.10.20 (main, Aug  7 2026, 02:25:15) [Clang 22.1.3 ]",
+  "platform": "Linux-6.17.0-23-generic-x86_64-with-glibc2.39",
+  "package_versions": {
+    "openai": {
+      "command": [
+        "/home/wyq/LingxiDiagBench/.venv/bin/python",
+        "-c",
+        "import openai; print(openai.__version__)"
+      ],
+      "exit_code": 0,
+      "stdout": "3.0.0",
+      "stderr": ""
+    },
+    "pydantic": {
+      "command": [
+        "/home/wyq/LingxiDiagBench/.venv/bin/python",
+        "-c",
+        "import pydantic; print(pydantic.__version__)"
+      ],
+      "exit_code": 0,
+      "stdout": "2.13.4",
+      "stderr": ""
+    },
+    "vllm": {
+      "command": [
+        "/home/wyq/miniconda3/envs/vllm-baichuan/bin/python",
+        "-c",
+        "import vllm; print(vllm.__version__)"
+      ],
+      "exit_code": 0,
+      "stdout": "0.14.1",
+      "stderr": ""
+    }
+  },
+  "hardware_after_shutdown": {
+    "command": [
+      "nvidia-smi",
+      "--query-gpu=index,name,memory.total,memory.used",
+      "--format=csv,noheader"
+    ],
+    "exit_code": 0,
+    "stdout": "0, NVIDIA GeForce RTX 4090, 24564 MiB, 15 MiB\n1, NVIDIA GeForce RTX 4090, 24564 MiB, 15 MiB\n2, NVIDIA GeForce RTX 4090, 24564 MiB, 2955 MiB",
+    "stderr": ""
+  },
+  "model_port_after_shutdown": {
+    "command": [
+      "curl",
+      "-fsS",
+      "--max-time",
+      "2",
+      "http://127.0.0.1:9060/health"
+    ],
+    "exit_code": 7,
+    "stdout": "",
+    "stderr": "curl: (7) Failed to connect to 127.0.0.1 port 9060 after 0 ms: Couldn't connect to server"
+  },
+  "input_hashes": {
+    "experiments/adaptive_20/E03b1_protocol.md": "8736c48d82950b97d401fc2b47636d209d2e4a01d949287832d51b225623537b",
+    "experiments/adaptive_20/E03b1_config.json": "4bdb63d9a7eafc96bd2ececa94f322de2c68d009b9222bca5468d7802af5608e",
+    "experiments/adaptive_20/E03b0_controls.json": "ced9caade6c33beffc3dd1ca9542cbfff456d317ea5c9e70bc63784b5f258840",
+    "experiments/adaptive_20/E03b0_inputs.json": "54aeac45c7788f45ea821306a6b074837f815d31dd2b0866bf77a6cfde779e11",
+    "experiments/adaptive_20/run_semantic_extraction_e03b1.py": "72cab94518c12fe0bc867a103cdb8ff79e9cc4c4719d4da843a857902ae93c33",
+    "experiments/adaptive_20/analyze_e03b1.py": "84648d3aeadfa221b9618d1e230cb51ddbdf889ed80de11d9548c0246b394756",
+    "experiments/adaptive_20/posthoc_error_analysis_e03b1.py": "5d71984676d0b0da010eeea529627e899070d7c36b775d2a295949213c3b6e17",
+    "experiments/adaptive_20/run_e03b1.sh": "7e24d57a5a524773546afc2550bb0f9b8a05e23df882547438657861986a5cdd",
+    "src/doctor/semantic_topic_extractor_e03b1.py": "6b4d7e28c79e060a97bc19cef9d33f4a50d48b97247ed91c37be33884cac8fb8",
+    "tests/test_semantic_topic_extractor_e03b1.py": "a870ebc078e2f39c094c13abece57fdb0cf24f4a801825b54d41ef1c890a493d"
+  },
+  "artifact_hashes": {
+    "evaluation_results/adaptive_20/E03b1_20260814/analysis_summary.json": {
+      "bytes": 1790,
+      "sha256": "f13e54e9d7f00e506bd4b89fe7f054986c3401ab1323e3a782f6183664104626"
+    },
+    "evaluation_results/adaptive_20/E03b1_20260814/analysis_summary.md": {
+      "bytes": 1266,
+      "sha256": "cf7616e28b7c92a35b29b1c404363eaaab6af0860d0e038e27add0a7dddf042b"
+    },
+    "evaluation_results/adaptive_20/E03b1_20260814/execution_log.md": {
+      "bytes": 503,
+      "sha256": "77c0031d293815f9c00d186de140bb40f38061cff7ce9ef87f53be250567b41a"
+    },
+    "evaluation_results/adaptive_20/E03b1_20260814/posthoc_error_analysis.json": {
+      "bytes": 10797,
+      "sha256": "c505ae07f38ade81de762c339381d5147ce92c43a65a00bf78b33d53f3f52886"
+    },
+    "evaluation_results/adaptive_20/E03b1_20260814/posthoc_error_analysis.md": {
+      "bytes": 1614,
+      "sha256": "9ae8c14c73083dabcf7dd316b09ee01ee3a2b2fcd7e32c5b258072a0db09c88d"
+    },
+    "evaluation_results/adaptive_20/E03b1_20260814/repeat_1.json": {
+      "bytes": 148654,
+      "sha256": "d8001a54001a5e38bf4ef168160b702aaf30623bb5f99acc850f9a00043f3ebb"
+    },
+    "evaluation_results/adaptive_20/E03b1_20260814/repeat_1.log": {
+      "bytes": 1892,
+      "sha256": "da5142c877d977abbf8f3a0631747d76e1a43c784de700d206b62c813080ab40"
+    },
+    "evaluation_results/adaptive_20/E03b1_20260814/repeat_2.json": {
+      "bytes": 148750,
+      "sha256": "c116fba7c07239ca4f7a57ff8ec22b248eab2c8f378b3bb64ee382427b0ebb84"
+    },
+    "evaluation_results/adaptive_20/E03b1_20260814/repeat_2.log": {
+      "bytes": 1892,
+      "sha256": "a4dc5d342855e2032700e2900887791d9427599b5b1c2430fa56fd21e77aff31"
+    },
+    "evaluation_results/adaptive_20/E03b1_20260814/vllm.log": {
+      "bytes": 38359,
+      "sha256": "176ac0acca723fbc301d068e7c5458169c1f44c1d5459d6dcfac909ff208d187"
+    }
+  },
+  "manual_audit_required": false,
+  "full_e03b_authorized": false,
+  "internal_holdout_used": false,
+  "test_split_used": false
+}

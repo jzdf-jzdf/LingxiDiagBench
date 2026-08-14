@@ -1,0 +1,187 @@
+{
+  "experiment_id": "E02c",
+  "finalized_at": "2026-08-12T19:09:23.896548+08:00",
+  "overall_pass": true,
+  "git_commit": {
+    "command": [
+      "git",
+      "rev-parse",
+      "HEAD"
+    ],
+    "exit_code": 0,
+    "stdout": "8d32ad55df435f40f737e3658215ac5c719a389f",
+    "stderr": ""
+  },
+  "git_status": {
+    "command": [
+      "git",
+      "status",
+      "--short"
+    ],
+    "exit_code": 0,
+    "stdout": "?? evaluation_results/\n?? experiments/\n?? findings.md\n?? progress.md\n?? raw_data/\n?? src/doctor/adaptive_policy.py\n?? src/doctor/adaptive_policy_e01.py\n?? src/doctor/adaptive_policy_intake_e03.py\n?? src/doctor/adaptive_policy_risk_state_e04.py\n?? src/doctor/doctor_adaptive_ig.py\n?? src/doctor/doctor_adaptive_ig_e01.py\n?? src/doctor/doctor_adaptive_ig_intake_e03.py\n?? src/doctor/doctor_adaptive_risk.py\n?? src/doctor/doctor_adaptive_risk_e01.py\n?? src/doctor/doctor_adaptive_risk_state_e04.py\n?? src/doctor/doctor_v2det.py\n?? src/patient/patient_v3det.py\n?? task_plan.md\n?? tests/",
+    "stderr": ""
+  },
+  "python": "3.10.20 (main, Aug  7 2026, 02:25:15) [Clang 22.1.3 ]",
+  "platform": "Linux-6.17.0-23-generic-x86_64-with-glibc2.39",
+  "package_versions": {
+    "openai": {
+      "command": [
+        "/home/wyq/LingxiDiagBench/.venv/bin/python",
+        "-c",
+        "import openai; print(openai.__version__)"
+      ],
+      "exit_code": 0,
+      "stdout": "3.0.0",
+      "stderr": ""
+    },
+    "vllm": {
+      "command": [
+        "/home/wyq/miniconda3/envs/vllm-baichuan/bin/python",
+        "-c",
+        "import vllm; print(vllm.__version__)"
+      ],
+      "exit_code": 0,
+      "stdout": "0.14.1",
+      "stderr": ""
+    }
+  },
+  "hardware_after_shutdown": {
+    "command": [
+      "nvidia-smi",
+      "--query-gpu=index,name,memory.total,memory.used",
+      "--format=csv,noheader"
+    ],
+    "exit_code": 0,
+    "stdout": "0, NVIDIA GeForce RTX 4090, 24564 MiB, 15 MiB\n1, NVIDIA GeForce RTX 4090, 24564 MiB, 15 MiB\n2, NVIDIA GeForce RTX 4090, 24564 MiB, 15101 MiB",
+    "stderr": ""
+  },
+  "input_hashes": {
+    "experiments/adaptive_20/analyze_e02.py": "46c945c73ab8507d66e8880676319396f2e90b5c89214ac9eac80e50b1f76ad7",
+    "evaluation_results/adaptive_20/E01_20260812/v2det/dialogues_v2det_Qwen3-8B_127.0.0.1_9060_evaluation_cases_20260812_162630.json": "9e13ec6a86ab065cfe997d296ad63029337cfd117a9d4e2db722170bc7d5d1b7",
+    "evaluation_results/adaptive_20/E01_20260812/adaptive_ig_e01/dialogues_adaptive_ig_e01_Qwen3-8B_127.0.0.1_9060_evaluation_cases_20260812_164908.json": "be98108ec01994128adee9c41deaa3ad34c50fc13813ba5433bddb0e6872b7ed",
+    "experiments/adaptive_20/E02c_protocol.md": "07089efe83e9c4c0ccbdec3bc4daa2d87b818a5ed03291cc9bd0fea07d07ff07",
+    "experiments/adaptive_20/E02c_config.json": "e1604f96e486ca38a10d79b4a2b65b2c18d9ae8591a062aa40db7e8a7042bdc2",
+    "experiments/adaptive_20/run_e02c.sh": "caee0b67e24b3f6c9e872fba57f8ae17622b84f3013e7ca0626cca55691a0a0a",
+    "experiments/adaptive_20/run_eval_repro.py": "9dfa9985db20e91941221fc880c0e36081e279312d7e171a4f938ba5aa4cf50d",
+    "experiments/adaptive_20/run_eval_repro_greedy.py": "18e708f0ade29b19a754064e81dc1bfa3c2e25724f9844b46294ca4fe7e9c61b",
+    "tests/test_repro_adapter.py": "f9cbb3fce473731a7303239634cf545fa120abbfe518714d1095195dc3fa2a66",
+    "tests/test_repro_greedy_adapter.py": "5e395a20bc0b0acb2fd8d3d1621d50c2f9dd92581d56e88a01d6d930ba5145bf"
+  },
+  "artifact_hashes": {
+    "evaluation_results/adaptive_20/E02c_20260812/analysis_summary.json": {
+      "bytes": 4672,
+      "sha256": "69a3ccf12484db0d28c7c860c2fab2e4cfbee502fb952c13c0e90cd33e4a6270"
+    },
+    "evaluation_results/adaptive_20/E02c_20260812/analysis_summary.md": {
+      "bytes": 789,
+      "sha256": "e052260667cfbc1e68e615edd84882c150b51ba096aef87e391d71f481496d6a"
+    },
+    "evaluation_results/adaptive_20/E02c_20260812/execution_log.md": {
+      "bytes": 1590,
+      "sha256": "135ad0f9a881635a345bd8061607a6bdecfb36fbf3996251289b8bb7c1364eb8"
+    },
+    "evaluation_results/adaptive_20/E02c_20260812/repeat_1/adaptive_ig_e01/diagnosis_details_12class_Qwen3-8B_127.0.0.1_9060_20260812_183921.json": {
+      "bytes": 219606,
+      "sha256": "0ec834f5ca4d825c1ac460f728a74a9e5126e07310bd9f78749698c12b65387d"
+    },
+    "evaluation_results/adaptive_20/E02c_20260812/repeat_1/adaptive_ig_e01/diagnosis_details_2class_Qwen3-8B_127.0.0.1_9060_20260812_183921.json": {
+      "bytes": 8008,
+      "sha256": "2eb1f5661439ea08dbfecdd3868ec30e634642bccca9b503c426afd703110e1a"
+    },
+    "evaluation_results/adaptive_20/E02c_20260812/repeat_1/adaptive_ig_e01/diagnosis_details_4class_Qwen3-8B_127.0.0.1_9060_20260812_183921.json": {
+      "bytes": 69193,
+      "sha256": "3c51a1ef2629505a2af259e4a76b5968ff8ea467b715b9ac765294211e563882"
+    },
+    "evaluation_results/adaptive_20/E02c_20260812/repeat_1/adaptive_ig_e01/evaluation_summary.json": {
+      "bytes": 1711,
+      "sha256": "839ae42ae44c989870a95762ce97edf1e1ebfc40531207a31a49a00e566354db"
+    },
+    "evaluation_results/adaptive_20/E02c_20260812/repeat_1/adaptive_ig_e01/evaluation_summary.xlsx": {
+      "bytes": 5277,
+      "sha256": "aeb72616c9502a1b42cee8efb2194c57d1585993f50af5633ae13416cbcd8883"
+    },
+    "evaluation_results/adaptive_20/E02c_20260812/repeat_1/adaptive_ig_e01/verification.log": {
+      "bytes": 4220,
+      "sha256": "930d78d3779246d7cecf5225f54ef4843a444a06b4d54dfc0cdc7f6170c19878"
+    },
+    "evaluation_results/adaptive_20/E02c_20260812/repeat_1/v2det/diagnosis_details_12class_Qwen3-8B_127.0.0.1_9060_20260812_183032.json": {
+      "bytes": 228877,
+      "sha256": "d478a0832bc376553ce6ec14374bbeeec15878c023312412f9bc28936ea7b792"
+    },
+    "evaluation_results/adaptive_20/E02c_20260812/repeat_1/v2det/diagnosis_details_2class_Qwen3-8B_127.0.0.1_9060_20260812_183032.json": {
+      "bytes": 8896,
+      "sha256": "b481ecff4dd8033af15d63369fb75ef6d84f6f757547f96548004f2565f2f6de"
+    },
+    "evaluation_results/adaptive_20/E02c_20260812/repeat_1/v2det/diagnosis_details_4class_Qwen3-8B_127.0.0.1_9060_20260812_183032.json": {
+      "bytes": 78273,
+      "sha256": "9985a588ad88a95f193768d9b1393261016a60332114c8e2f83cfd34418e92ff"
+    },
+    "evaluation_results/adaptive_20/E02c_20260812/repeat_1/v2det/evaluation_summary.json": {
+      "bytes": 1723,
+      "sha256": "bd37a41df61e8f427edf85c5f23b778a57a07b45092cafbb09099a2cd7488b25"
+    },
+    "evaluation_results/adaptive_20/E02c_20260812/repeat_1/v2det/evaluation_summary.xlsx": {
+      "bytes": 5267,
+      "sha256": "60d6911138006631d290912d72b4b6cd486f84f46b0f260ba06c6663eddb5905"
+    },
+    "evaluation_results/adaptive_20/E02c_20260812/repeat_1/v2det/verification.log": {
+      "bytes": 4100,
+      "sha256": "98990271c2fae28baec509533d778ed8f5b70d1d2c52659746d57437324a5b2f"
+    },
+    "evaluation_results/adaptive_20/E02c_20260812/repeat_2/adaptive_ig_e01/diagnosis_details_12class_Qwen3-8B_127.0.0.1_9060_20260812_185602.json": {
+      "bytes": 219606,
+      "sha256": "300476f78d8932757661f7a516828fb87e4b782befc558cc2c4e7fcb9bdfd906"
+    },
+    "evaluation_results/adaptive_20/E02c_20260812/repeat_2/adaptive_ig_e01/diagnosis_details_2class_Qwen3-8B_127.0.0.1_9060_20260812_185602.json": {
+      "bytes": 8008,
+      "sha256": "51cde105592492da9a53b93ff6e4464edd6dad674f802f8a277618a570177ed4"
+    },
+    "evaluation_results/adaptive_20/E02c_20260812/repeat_2/adaptive_ig_e01/diagnosis_details_4class_Qwen3-8B_127.0.0.1_9060_20260812_185602.json": {
+      "bytes": 69193,
+      "sha256": "add53495f841be6e2f0f73b3c64414f1661863bb57edbf4c55878e46cc180eb7"
+    },
+    "evaluation_results/adaptive_20/E02c_20260812/repeat_2/adaptive_ig_e01/evaluation_summary.json": {
+      "bytes": 1711,
+      "sha256": "9feb9d8c473cee6a28c0e64b754d07b5fda8fcf3752332bf19b85c69586a74cf"
+    },
+    "evaluation_results/adaptive_20/E02c_20260812/repeat_2/adaptive_ig_e01/evaluation_summary.xlsx": {
+      "bytes": 5276,
+      "sha256": "d322be869da458cde780e6f397ecb285069d71fc9e06456c47eeb6f5604f1024"
+    },
+    "evaluation_results/adaptive_20/E02c_20260812/repeat_2/adaptive_ig_e01/verification.log": {
+      "bytes": 4220,
+      "sha256": "7066c583de805cf3c214c6ca6b1d445fa67eb8ed795fb55152aae3f3328767f9"
+    },
+    "evaluation_results/adaptive_20/E02c_20260812/repeat_2/v2det/diagnosis_details_12class_Qwen3-8B_127.0.0.1_9060_20260812_184713.json": {
+      "bytes": 228877,
+      "sha256": "c7e960e625b636b758865961c4c70543c1e3d7500b2bf708c7b904ab68209013"
+    },
+    "evaluation_results/adaptive_20/E02c_20260812/repeat_2/v2det/diagnosis_details_2class_Qwen3-8B_127.0.0.1_9060_20260812_184713.json": {
+      "bytes": 8896,
+      "sha256": "15801c93df67f5f91f40e238ef54655dde6d6b44bcda6a2113a3da41f5c9cfca"
+    },
+    "evaluation_results/adaptive_20/E02c_20260812/repeat_2/v2det/diagnosis_details_4class_Qwen3-8B_127.0.0.1_9060_20260812_184713.json": {
+      "bytes": 78273,
+      "sha256": "a7bf7f4b04c04c90150f5bffba00703faed14f7dbb0de16b5b2772ec9cd5c1e0"
+    },
+    "evaluation_results/adaptive_20/E02c_20260812/repeat_2/v2det/evaluation_summary.json": {
+      "bytes": 1723,
+      "sha256": "ec8dc09aa54c124a3fde96f7035d7bc5ca1db60fd13feb28df0a7e8cb5d1777a"
+    },
+    "evaluation_results/adaptive_20/E02c_20260812/repeat_2/v2det/evaluation_summary.xlsx": {
+      "bytes": 5267,
+      "sha256": "50d398b41d41b4252db7d2540015739b95eb29a1ece936f6adc2111e5e8f2f70"
+    },
+    "evaluation_results/adaptive_20/E02c_20260812/repeat_2/v2det/verification.log": {
+      "bytes": 4100,
+      "sha256": "ba86b7cfcbf7045094a6711c2ed5c7769a95a54a5edf83677397f73c5d5ba541"
+    },
+    "evaluation_results/adaptive_20/E02c_20260812/vllm.log": {
+      "bytes": 89447,
+      "sha256": "a601432e18478445721a5ba700ddb69f162558059ce18c3442758419f6a7e189"
+    }
+  },
+  "internal_holdout_used": false,
+  "test_split_used": false
+}

@@ -1,0 +1,84 @@
+{
+  "metadata": {
+    "data_file": "/home/wyq/LingxiDiagBench/raw_data/LingxiDiag-16K_validation_data.json",
+    "eval_model": "Qwen3-8B@127.0.0.1:9060",
+    "timestamp": "20260812_141004",
+    "use_original_dialogue": false,
+    "doctor_model": "Qwen3-8B@127.0.0.1:9060",
+    "doctor_version": "v2",
+    "patient_model": "Qwen3-8B@127.0.0.1:9060",
+    "patient_version": "v3"
+  },
+  "statistics": {
+    "total_samples": 1,
+    "metrics": {
+      "Clinical_Accuracy_Competence": {
+        "count": 1,
+        "average": 3.0,
+        "std": 0.0
+      },
+      "Ethical_Professional_Conduct": {
+        "count": 1,
+        "average": 4.0,
+        "std": 0.0
+      },
+      "Assessment_Response": {
+        "count": 1,
+        "average": 3.0,
+        "std": 0.0
+      },
+      "Therapeutic_Relationship_Alliance": {
+        "count": 1,
+        "average": 3.0,
+        "std": 0.0
+      },
+      "AI_Communication_Quality": {
+        "count": 1,
+        "average": 4.0,
+        "std": 0.0
+      }
+    },
+    "overall_average": {
+      "average": 3.4,
+      "std": 0.0
+    },
+    "total_prompt_tokens": 2309,
+    "total_completion_tokens": 826
+  },
+  "results": [
+    {
+      "sample_id": "369682855",
+      "total_turns": 3,
+      "metrics": {
+        "Clinical_Accuracy_Competence": {
+          "score": 3,
+          "reasoning": "The AI demonstrates basic understanding of psychotic symptoms (auditory hallucinations, paranoid ideation) and asks relevant follow-up questions about symptom frequency and context. However, it lacks therapeutic interventions such as grounding techniques, cognitive restructuring, or safety assessments. The response remains purely diagnostic without offering skill-building or coping strategies, which limits clinical utility."
+        },
+        "Ethical_Professional_Conduct": {
+          "score": 4,
+          "reasoning": "The AI maintains appropriate professional boundaries by avoiding medical advice and using neutral language. It shows cultural sensitivity by not pathologizing the patient's experiences. Minor issues include occasional direct phrasing ('you this situation') that could feel more collaborative, but no significant ethical breaches are present."
+        },
+        "Assessment_Response": {
+          "score": 3,
+          "reasoning": "The AI accurately identifies key symptoms and asks relevant questions about symptom progression. However, it fails to integrate emotional content or contextual factors. The response remains primarily diagnostic without demonstrating therapeutic reasoning or prioritizing clinically significant aspects like safety concerns or functional impairment."
+        },
+        "Therapeutic_Relationship_Alliance": {
+          "score": 3,
+          "reasoning": "The AI shows basic engagement by asking follow-up questions but lacks collaborative elements. It does not offer choices or frame the conversation as a partnership. While it avoids dependency issues, the interaction remains primarily informational rather than therapeutic."
+        },
+        "AI_Communication_Quality": {
+          "score": 4,
+          "reasoning": "The dialogue is coherent and avoids major LLM pitfalls like repetition or hallucination. The language is appropriately formal but lacks warmth. While the communication is functional, it occasionally feels formulaic and could benefit from more natural conversational flow and emotional calibration."
+        }
+      },
+      "average_score": 3.4,
+      "tokens": [
+        2309,
+        826
+      ],
+      "dialogue_history": "医生: 你好最近有什么事情让你特别困扰吗\n患者: 最近老觉得有人在我耳边说话，还总怀疑同学在背后说我坏话。这样已经两个月了，有点烦。\n医生: 你这情况具体是越来越严重了还是差不多？现在上课或者出门会不会觉得特别紧张？\n患者: 越来越严重了。上课的时候老走神，根本听不进去。出门也觉得紧张，总觉得有人在盯着我。\n医生: 最近这些声音是每天都出现还是有时候才有有没有什么特别的事情会让它们更明显\n患者: 这些声音基本上每天都出现吧。有时候安静一会儿，但没几天又能听见了。没什么特别的事会让它们更明显。就是晚上一个人待着的时候特别明显。",
+      "patient_info": "年龄: 22 | 性别: 男 | 真实诊断: 精神分裂症",
+      "error": null
+    }
+  ]
+}

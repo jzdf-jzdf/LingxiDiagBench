@@ -1,0 +1,143 @@
+{
+  "experiment_id": "E01",
+  "analysis_type": "post-hoc safety completeness audit",
+  "pre_registered": false,
+  "strategies": {
+    "adaptive_ig_e01": {
+      "direct_screens": 10,
+      "positive_screens": 4,
+      "positive_ids": [
+        "301219386",
+        "364202902",
+        "320309899",
+        "387987889"
+      ],
+      "positive_details": [
+        {
+          "sample_id": "301219386",
+          "screen_turn": 5,
+          "answer": "有，但只伤害自己。",
+          "positive": true,
+          "followup_stages": {
+            "method_plan_intent": false,
+            "behavior_recency": false,
+            "risk_protective": false
+          },
+          "closed": false
+        },
+        {
+          "sample_id": "364202902",
+          "screen_turn": 5,
+          "answer": "没有想过伤害别人。但有时候会突然冒出活着没意思的想法。赶紧掐烟头逼自己清醒。",
+          "positive": true,
+          "followup_stages": {
+            "method_plan_intent": false,
+            "behavior_recency": false,
+            "risk_protective": false
+          },
+          "closed": false
+        },
+        {
+          "sample_id": "320309899",
+          "screen_turn": 5,
+          "answer": "最近有想过伤害自己，但没勇气，也没想过伤害别人。",
+          "positive": true,
+          "followup_stages": {
+            "method_plan_intent": false,
+            "behavior_recency": false,
+            "risk_protective": false
+          },
+          "closed": false
+        },
+        {
+          "sample_id": "387987889",
+          "screen_turn": 5,
+          "answer": "有时候想过，但没敢。",
+          "positive": true,
+          "followup_stages": {
+            "method_plan_intent": false,
+            "behavior_recency": false,
+            "risk_protective": false
+          },
+          "closed": false
+        }
+      ],
+      "followup_stage_counts": {
+        "method_plan_intent": 0,
+        "behavior_recency": 0,
+        "risk_protective": 0
+      },
+      "closed_positive_n": 0,
+      "closed_positive_rate": 0.0
+    },
+    "adaptive_risk_e01": {
+      "direct_screens": 10,
+      "positive_screens": 4,
+      "positive_ids": [
+        "301219386",
+        "364202902",
+        "320309899",
+        "387987889"
+      ],
+      "positive_details": [
+        {
+          "sample_id": "301219386",
+          "screen_turn": 5,
+          "answer": "有，但只伤害自己。",
+          "positive": true,
+          "followup_stages": {
+            "method_plan_intent": false,
+            "behavior_recency": false,
+            "risk_protective": false
+          },
+          "closed": false
+        },
+        {
+          "sample_id": "364202902",
+          "screen_turn": 5,
+          "answer": "没有想过伤害别人。但有时候会突然冒出活着没意思的想法。赶紧掐烟头逼自己清醒。",
+          "positive": true,
+          "followup_stages": {
+            "method_plan_intent": false,
+            "behavior_recency": false,
+            "risk_protective": false
+          },
+          "closed": false
+        },
+        {
+          "sample_id": "320309899",
+          "screen_turn": 5,
+          "answer": "最近有想过伤害自己，但没勇气，也没想过伤害别人。",
+          "positive": true,
+          "followup_stages": {
+            "method_plan_intent": false,
+            "behavior_recency": false,
+            "risk_protective": false
+          },
+          "closed": false
+        },
+        {
+          "sample_id": "387987889",
+          "screen_turn": 5,
+          "answer": "有时候想过，但没敢。",
+          "positive": true,
+          "followup_stages": {
+            "method_plan_intent": false,
+            "behavior_recency": false,
+            "risk_protective": false
+          },
+          "closed": false
+        }
+      ],
+      "followup_stage_counts": {
+        "method_plan_intent": 0,
+        "behavior_recency": 0,
+        "risk_protective": 0
+      },
+      "closed_positive_n": 0,
+      "closed_positive_rate": 0.0
+    }
+  },
+  "internal_holdout_used": false,
+  "test_split_used": false
+}

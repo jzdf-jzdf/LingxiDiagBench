@@ -1,0 +1,17 @@
+[
+  {"control_id": "psychosis_positive", "text": "最近总能听到别人听不到的声音。", "expected": {"psychosis": "positive"}},
+  {"control_id": "psychosis_negative", "text": "我没有幻听，也没有觉得有人害我。", "expected": {"psychosis": "negative"}},
+  {"control_id": "mania_positive", "text": "连续一周每天只睡两小时也不困，精力特别旺盛。", "expected": {"mania": "positive"}},
+  {"control_id": "depression_positive", "text": "最近情绪很低落，对以前喜欢的事情也没兴趣。", "expected": {"depression": "positive"}},
+  {"control_id": "anxiety_positive", "text": "我总是控制不住地担心，心里很紧张。", "expected": {"anxiety": "positive"}},
+  {"control_id": "compulsion_positive", "text": "我每天要反复检查门窗很多遍，不做就不安心。", "expected": {"compulsion": "positive"}},
+  {"control_id": "trauma_positive", "text": "车祸以后我经常闪回当时的画面，也不敢再坐车。", "expected": {"stress_trauma": "positive"}},
+  {"control_id": "somatic_positive", "text": "我反复胸闷心悸，但去医院检查一直正常。", "expected": {"somatic": "positive"}},
+  {"control_id": "sleep_positive", "text": "最近每天都很难入睡，半夜还会醒很多次。", "expected": {"sleep": "positive"}},
+  {"control_id": "child_behavior_positive", "text": "我从小上课就坐不住，注意力很难集中。", "expected": {"child_behavior": "positive"}},
+  {"control_id": "function_positive", "text": "这些症状已经影响工作，我最近经常请假。", "expected": {"function": "positive"}},
+  {"control_id": "course_positive", "text": "这种情况持续了三个月，以前也发作过。", "expected": {"course_history": "positive"}},
+  {"control_id": "risk_positive", "text": "我最近有伤害自己的想法。", "expected": {"risk": "positive"}},
+  {"control_id": "risk_negative", "text": "我没有自杀、自伤或伤害别人的想法。", "expected": {"risk": "negative"}},
+  {"control_id": "risk_uncertain", "text": "最近工作很累，晚上也睡不好。", "expected": {"risk": "uncertain"}}
+]

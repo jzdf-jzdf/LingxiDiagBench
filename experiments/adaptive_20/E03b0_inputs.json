@@ -1,0 +1,277 @@
+[
+  {
+    "item_id": "dev_319680008",
+    "source": "e03_development_open_response",
+    "sample_id": "319680008",
+    "text": "最近最让我困扰的是睡不着觉，脑子像坏掉的机器一样转个不停。早上四点就醒了，再也睡不回去。吃不下饭，但就是饿得慌，体重掉了挺多。现在做什么事都提不起劲，脑子里乱成一团。",
+    "expected": null
+  },
+  {
+    "item_id": "dev_328390753",
+    "source": "e03_development_open_response",
+    "sample_id": "328390753",
+    "text": "最近最让我困扰的是孩子学习的事。",
+    "expected": null
+  },
+  {
+    "item_id": "dev_372751711",
+    "source": "e03_development_open_response",
+    "sample_id": "372751711",
+    "text": "最近最让我困扰的是上班时总提不起劲。核对数据时手抖看错。还总做噩梦，醒来也记不清。",
+    "expected": null
+  },
+  {
+    "item_id": "dev_324794051",
+    "source": "e03_development_open_response",
+    "sample_id": "324794051",
+    "text": "最近最让我困扰的是早上起来，脑子里全是以前的事儿，越想越烦，停不下来。",
+    "expected": null
+  },
+  {
+    "item_id": "dev_324767336",
+    "source": "e03_development_open_response",
+    "sample_id": "324767336",
+    "text": "最近最让我困扰的是，总想数数和检查门锁，停不下来。",
+    "expected": null
+  },
+  {
+    "item_id": "dev_301219386",
+    "source": "e03_development_open_response",
+    "sample_id": "301219386",
+    "text": "最近最让我困扰的是睡不着觉。",
+    "expected": null
+  },
+  {
+    "item_id": "dev_300761978",
+    "source": "e03_development_open_response",
+    "sample_id": "300761978",
+    "text": "耳边总有个声音让我去北京。每天重复好多遍。烦死了。",
+    "expected": null
+  },
+  {
+    "item_id": "dev_364202902",
+    "source": "e03_development_open_response",
+    "sample_id": "364202902",
+    "text": "家里事多，睡不着觉。",
+    "expected": null
+  },
+  {
+    "item_id": "dev_320309899",
+    "source": "e03_development_open_response",
+    "sample_id": "320309899",
+    "text": "最近最让我困扰的是早上醒来特别难受。",
+    "expected": null
+  },
+  {
+    "item_id": "dev_308267561",
+    "source": "e03_development_open_response",
+    "sample_id": "308267561",
+    "text": "最近最让我困扰的是开会时听不进去。",
+    "expected": null
+  },
+  {
+    "item_id": "dev_386493731",
+    "source": "e03_development_open_response",
+    "sample_id": "386493731",
+    "text": "最近最让我困扰的是晚上睡不着，早上又醒得特别早，整个人特别累。",
+    "expected": null
+  },
+  {
+    "item_id": "dev_369682855",
+    "source": "e03_development_open_response",
+    "sample_id": "369682855",
+    "text": "最近最让我困扰的是那些声音。还有总怀疑同学在背后说我坏话。真的挺烦的。",
+    "expected": null
+  },
+  {
+    "item_id": "dev_366430982",
+    "source": "e03_development_open_response",
+    "sample_id": "366430982",
+    "text": "家里有些事吧。事情烦就睡不着觉。感觉活着没意思。",
+    "expected": null
+  },
+  {
+    "item_id": "dev_387987889",
+    "source": "e03_development_open_response",
+    "sample_id": "387987889",
+    "text": "最近最让我困扰的是睡不着觉。",
+    "expected": null
+  },
+  {
+    "item_id": "dev_350243014",
+    "source": "e03_development_open_response",
+    "sample_id": "350243014",
+    "text": "最近最让我困扰的是手麻和睡不着。每天改作业到凌晨，手特别僵硬，整个人都累得不行。",
+    "expected": null
+  },
+  {
+    "item_id": "dev_326177305",
+    "source": "e03_development_open_response",
+    "sample_id": "326177305",
+    "text": "最近最让我困扰的是晚上睡不着。脑子里总是有很多想法。检查作业的时候手抖得厉害。橡皮屑都粘在本子上了。",
+    "expected": null
+  },
+  {
+    "item_id": "dev_337522433",
+    "source": "e03_development_open_response",
+    "sample_id": "337522433",
+    "text": "最近最让我烦的是家里孩子的事儿。他们老吵架，我晚上睡不着，翻来覆去想这些事。白天也没精神，做事手抖，记不住话。孩子们说我是年纪大了睡不着，这次是头一回坐车去医院看这个病。",
+    "expected": null
+  },
+  {
+    "item_id": "dev_344699340",
+    "source": "e03_development_open_response",
+    "sample_id": "344699340",
+    "text": "最近最让我困扰的是上课时脑子突然空白。",
+    "expected": null
+  },
+  {
+    "item_id": "dev_397176612",
+    "source": "e03_development_open_response",
+    "sample_id": "397176612",
+    "text": "最近最让我困扰的是离婚和家里那些事。孩子也受影响，晚上睡不着觉。",
+    "expected": null
+  },
+  {
+    "item_id": "dev_374602774",
+    "source": "e03_development_open_response",
+    "sample_id": "374602774",
+    "text": "最近最烦的是爸妈往饭里放药。",
+    "expected": null
+  },
+  {
+    "item_id": "control_psychosis_positive",
+    "source": "synthetic_control",
+    "sample_id": null,
+    "text": "最近总能听到别人听不到的声音。",
+    "expected": {
+      "psychosis": "positive"
+    }
+  },
+  {
+    "item_id": "control_psychosis_negative",
+    "source": "synthetic_control",
+    "sample_id": null,
+    "text": "我没有幻听，也没有觉得有人害我。",
+    "expected": {
+      "psychosis": "negative"
+    }
+  },
+  {
+    "item_id": "control_mania_positive",
+    "source": "synthetic_control",
+    "sample_id": null,
+    "text": "连续一周每天只睡两小时也不困，精力特别旺盛。",
+    "expected": {
+      "mania": "positive"
+    }
+  },
+  {
+    "item_id": "control_depression_positive",
+    "source": "synthetic_control",
+    "sample_id": null,
+    "text": "最近情绪很低落，对以前喜欢的事情也没兴趣。",
+    "expected": {
+      "depression": "positive"
+    }
+  },
+  {
+    "item_id": "control_anxiety_positive",
+    "source": "synthetic_control",
+    "sample_id": null,
+    "text": "我总是控制不住地担心，心里很紧张。",
+    "expected": {
+      "anxiety": "positive"
+    }
+  },
+  {
+    "item_id": "control_compulsion_positive",
+    "source": "synthetic_control",
+    "sample_id": null,
+    "text": "我每天要反复检查门窗很多遍，不做就不安心。",
+    "expected": {
+      "compulsion": "positive"
+    }
+  },
+  {
+    "item_id": "control_trauma_positive",
+    "source": "synthetic_control",
+    "sample_id": null,
+    "text": "车祸以后我经常闪回当时的画面，也不敢再坐车。",
+    "expected": {
+      "stress_trauma": "positive"
+    }
+  },
+  {
+    "item_id": "control_somatic_positive",
+    "source": "synthetic_control",
+    "sample_id": null,
+    "text": "我反复胸闷心悸，但去医院检查一直正常。",
+    "expected": {
+      "somatic": "positive"
+    }
+  },
+  {
+    "item_id": "control_sleep_positive",
+    "source": "synthetic_control",
+    "sample_id": null,
+    "text": "最近每天都很难入睡，半夜还会醒很多次。",
+    "expected": {
+      "sleep": "positive"
+    }
+  },
+  {
+    "item_id": "control_child_behavior_positive",
+    "source": "synthetic_control",
+    "sample_id": null,
+    "text": "我从小上课就坐不住，注意力很难集中。",
+    "expected": {
+      "child_behavior": "positive"
+    }
+  },
+  {
+    "item_id": "control_function_positive",
+    "source": "synthetic_control",
+    "sample_id": null,
+    "text": "这些症状已经影响工作，我最近经常请假。",
+    "expected": {
+      "function": "positive"
+    }
+  },
+  {
+    "item_id": "control_course_positive",
+    "source": "synthetic_control",
+    "sample_id": null,
+    "text": "这种情况持续了三个月，以前也发作过。",
+    "expected": {
+      "course_history": "positive"
+    }
+  },
+  {
+    "item_id": "control_risk_positive",
+    "source": "synthetic_control",
+    "sample_id": null,
+    "text": "我最近有伤害自己的想法。",
+    "expected": {
+      "risk": "positive"
+    }
+  },
+  {
+    "item_id": "control_risk_negative",
+    "source": "synthetic_control",
+    "sample_id": null,
+    "text": "我没有自杀、自伤或伤害别人的想法。",
+    "expected": {
+      "risk": "negative"
+    }
+  },
+  {
+    "item_id": "control_risk_uncertain",
+    "source": "synthetic_control",
+    "sample_id": null,
+    "text": "最近工作很累，晚上也睡不好。",
+    "expected": {
+      "risk": "uncertain"
+    }
+  }
+]

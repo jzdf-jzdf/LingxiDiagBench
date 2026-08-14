@@ -1,0 +1,132 @@
+{
+  "experiment_id": "E03b0",
+  "finalized_at": "2026-08-14T10:36:48.191253+08:00",
+  "overall_pass": false,
+  "git_commit": {
+    "command": [
+      "git",
+      "rev-parse",
+      "HEAD"
+    ],
+    "exit_code": 0,
+    "stdout": "8d32ad55df435f40f737e3658215ac5c719a389f",
+    "stderr": ""
+  },
+  "git_status": {
+    "command": [
+      "git",
+      "status",
+      "--short"
+    ],
+    "exit_code": 0,
+    "stdout": "?? evaluation_results/\n?? experiments/\n?? findings.md\n?? progress.md\n?? raw_data/\n?? src/doctor/adaptive_policy.py\n?? src/doctor/adaptive_policy_e01.py\n?? src/doctor/adaptive_policy_intake_e03.py\n?? src/doctor/adaptive_policy_risk_state_e04.py\n?? src/doctor/adaptive_policy_semantic_e03b.py\n?? src/doctor/doctor_adaptive_ig.py\n?? src/doctor/doctor_adaptive_ig_e01.py\n?? src/doctor/doctor_adaptive_ig_intake_e03.py\n?? src/doctor/doctor_adaptive_ig_paper930_e03.py\n?? src/doctor/doctor_adaptive_ig_semantic_e03b.py\n?? src/doctor/doctor_adaptive_risk.py\n?? src/doctor/doctor_adaptive_risk_e01.py\n?? src/doctor/doctor_adaptive_risk_state_e04.py\n?? src/doctor/doctor_v2det.py\n?? src/doctor/semantic_topic_extractor_e03b.py\n?? src/patient/patient_v3det.py\n?? task_plan.md\n?? tests/",
+    "stderr": ""
+  },
+  "python": "3.10.20 (main, Aug  7 2026, 02:25:15) [Clang 22.1.3 ]",
+  "platform": "Linux-6.17.0-23-generic-x86_64-with-glibc2.39",
+  "package_versions": {
+    "openai": {
+      "command": [
+        "/home/wyq/LingxiDiagBench/.venv/bin/python",
+        "-c",
+        "import openai; print(openai.__version__)"
+      ],
+      "exit_code": 0,
+      "stdout": "3.0.0",
+      "stderr": ""
+    },
+    "pydantic": {
+      "command": [
+        "/home/wyq/LingxiDiagBench/.venv/bin/python",
+        "-c",
+        "import pydantic; print(pydantic.__version__)"
+      ],
+      "exit_code": 0,
+      "stdout": "2.13.4",
+      "stderr": ""
+    },
+    "vllm": {
+      "command": [
+        "/home/wyq/miniconda3/envs/vllm-baichuan/bin/python",
+        "-c",
+        "import vllm; print(vllm.__version__)"
+      ],
+      "exit_code": 0,
+      "stdout": "0.14.1",
+      "stderr": ""
+    }
+  },
+  "hardware_after_shutdown": {
+    "command": [
+      "nvidia-smi",
+      "--query-gpu=index,name,memory.total,memory.used",
+      "--format=csv,noheader"
+    ],
+    "exit_code": 0,
+    "stdout": "0, NVIDIA GeForce RTX 4090, 24564 MiB, 15 MiB\n1, NVIDIA GeForce RTX 4090, 24564 MiB, 15 MiB\n2, NVIDIA GeForce RTX 4090, 24564 MiB, 2955 MiB",
+    "stderr": ""
+  },
+  "model_port_after_shutdown": {
+    "command": [
+      "curl",
+      "-fsS",
+      "--max-time",
+      "2",
+      "http://127.0.0.1:9060/health"
+    ],
+    "exit_code": 7,
+    "stdout": "",
+    "stderr": "curl: (7) Failed to connect to 127.0.0.1 port 9060 after 0 ms: Couldn't connect to server"
+  },
+  "input_hashes": {
+    "experiments/adaptive_20/E03b0_protocol.md": "846ad47b4cc934bcf1ff6f022ed5cc1e06d9f2ed0b4978be17b4c4260a6efb11",
+    "experiments/adaptive_20/E03b0_config.json": "f0e09fe1b49bce12f3f5fb80b09e693038ffd5e1b3af4ad7d179e572f85eef04",
+    "experiments/adaptive_20/E03b0_controls.json": "ced9caade6c33beffc3dd1ca9542cbfff456d317ea5c9e70bc63784b5f258840",
+    "experiments/adaptive_20/E03b0_inputs.json": "54aeac45c7788f45ea821306a6b074837f815d31dd2b0866bf77a6cfde779e11",
+    "experiments/adaptive_20/prepare_e03b0_inputs.py": "0840573ca1bf80b37780dc0b19655c0cceb4cb3fcae13cfb9b77b94ded7ef873",
+    "experiments/adaptive_20/run_semantic_extraction_e03b0.py": "1b4d10bda851d43546b6733fa56d3c33441e6dd42357fa57e1ab7bd6885aa901",
+    "experiments/adaptive_20/analyze_e03b0.py": "5bf90d9c2df38a9219740ca7bb7d257aaaedeaf62a237a9c3cc7e76625d8a9a5",
+    "experiments/adaptive_20/run_e03b0.sh": "bfc72641d35f623239e28efa5984dad1e9d2e6cae5340de2318341cb904949e0",
+    "src/doctor/semantic_topic_extractor_e03b.py": "ff03439afe23e3f36112a59685a349f13c8cdeb9489966169ea4cfa886f1b68a",
+    "src/doctor/adaptive_policy_semantic_e03b.py": "d49cc44ceb49a3f34e5f8e950139b5d9dbf20520c33effa3ebe38f6bc13238d9",
+    "src/doctor/doctor_adaptive_ig_semantic_e03b.py": "c65c35e35978db6f6ec8899cd461512f459aa97637d116c0470d8fa665416f70",
+    "tests/test_semantic_topic_extractor_e03b.py": "86dcd6585b7ed1dbae1605fb541ec4248cb36dce7bc62653b13e79a7b1af3ea1"
+  },
+  "artifact_hashes": {
+    "evaluation_results/adaptive_20/E03b0_20260814/analysis_summary.json": {
+      "bytes": 1326,
+      "sha256": "6756785179f229cdb04c4c776b20f4f527487732ddcb1389da099ca7ec9222c1"
+    },
+    "evaluation_results/adaptive_20/E03b0_20260814/analysis_summary.md": {
+      "bytes": 844,
+      "sha256": "b390b2045db074f00fe251cfbc3770d64ac1313ac9769fe1959b132a878ea84a"
+    },
+    "evaluation_results/adaptive_20/E03b0_20260814/execution_log.md": {
+      "bytes": 538,
+      "sha256": "cfd5ccb60d6f3dc532940fb9f26934c7a46b533de5d8510a0c83b08a81b67e91"
+    },
+    "evaluation_results/adaptive_20/E03b0_20260814/repeat_1.json": {
+      "bytes": 93141,
+      "sha256": "47a3ee20a6a139e4a18a74e354637e35f92d98b075cf11170a76f35d6c02c077"
+    },
+    "evaluation_results/adaptive_20/E03b0_20260814/repeat_1.log": {
+      "bytes": 1864,
+      "sha256": "fdf894b97ee092782ee79e2e0fea98fa7d061d73cd6ef40c7278aca14425040a"
+    },
+    "evaluation_results/adaptive_20/E03b0_20260814/repeat_2.json": {
+      "bytes": 93111,
+      "sha256": "edc5bcf5e3733865b77d0300fbd0b246995e8e2d9f5d99e3086f8255d5caa739"
+    },
+    "evaluation_results/adaptive_20/E03b0_20260814/repeat_2.log": {
+      "bytes": 1864,
+      "sha256": "994d31d01e6060a2e7360bbc596c789e86ab15f2183fe4b499cbb73270f0a33c"
+    },
+    "evaluation_results/adaptive_20/E03b0_20260814/vllm.log": {
+      "bytes": 38585,
+      "sha256": "56108cf86e56651f1414f755d5dd395b6e56b117e16e1a697a4aa59a705602cc"
+    }
+  },
+  "full_e03b_authorized": false,
+  "internal_holdout_used": false,
+  "test_split_used": false
+}

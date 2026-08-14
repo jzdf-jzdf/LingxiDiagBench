@@ -1,0 +1,115 @@
+{
+  "experiment_id": "E02b",
+  "purpose": "deterministic verifier repeatability",
+  "success_criterion": "100% prediction agreement for all strategies and classifications",
+  "strategies": {
+    "v2det": {
+      "2class": {
+        "n": 3,
+        "repeat_1_file": "evaluation_results/adaptive_20/E02b_20260812/repeat_1/v2det/diagnosis_details_2class_Qwen3-8B_127.0.0.1_9060_20260812_175108.json",
+        "repeat_2_file": "evaluation_results/adaptive_20/E02b_20260812/repeat_2/v2det/diagnosis_details_2class_Qwen3-8B_127.0.0.1_9060_20260812_180549.json",
+        "prediction_agreement_n": 3,
+        "prediction_agreement_rate": 1.0,
+        "prediction_discordant_ids": [],
+        "raw_completion_agreement_n": 2,
+        "raw_completion_agreement_rate": 0.6666666666666666,
+        "raw_completion_discordant_ids": [
+          "366430982"
+        ],
+        "repeat_1_accuracy": 0.6666666666666666,
+        "repeat_2_accuracy": 0.6666666666666666,
+        "pass": true
+      },
+      "4class": {
+        "n": 20,
+        "repeat_1_file": "evaluation_results/adaptive_20/E02b_20260812/repeat_1/v2det/diagnosis_details_4class_Qwen3-8B_127.0.0.1_9060_20260812_175108.json",
+        "repeat_2_file": "evaluation_results/adaptive_20/E02b_20260812/repeat_2/v2det/diagnosis_details_4class_Qwen3-8B_127.0.0.1_9060_20260812_180549.json",
+        "prediction_agreement_n": 17,
+        "prediction_agreement_rate": 0.85,
+        "prediction_discordant_ids": [
+          "324794051",
+          "386493731",
+          "387987889"
+        ],
+        "raw_completion_agreement_n": 17,
+        "raw_completion_agreement_rate": 0.85,
+        "raw_completion_discordant_ids": [
+          "324794051",
+          "386493731",
+          "387987889"
+        ],
+        "repeat_1_accuracy": 0.25,
+        "repeat_2_accuracy": 0.2,
+        "pass": false
+      },
+      "12class": {
+        "n": 20,
+        "repeat_1_file": "evaluation_results/adaptive_20/E02b_20260812/repeat_1/v2det/diagnosis_details_12class_Qwen3-8B_127.0.0.1_9060_20260812_175108.json",
+        "repeat_2_file": "evaluation_results/adaptive_20/E02b_20260812/repeat_2/v2det/diagnosis_details_12class_Qwen3-8B_127.0.0.1_9060_20260812_180549.json",
+        "prediction_agreement_n": 18,
+        "prediction_agreement_rate": 0.9,
+        "prediction_discordant_ids": [
+          "319680008",
+          "397176612"
+        ],
+        "raw_completion_agreement_n": 17,
+        "raw_completion_agreement_rate": 0.85,
+        "raw_completion_discordant_ids": [
+          "319680008",
+          "324794051",
+          "397176612"
+        ],
+        "repeat_1_accuracy": 0.25,
+        "repeat_2_accuracy": 0.25,
+        "pass": false
+      }
+    },
+    "adaptive_ig_e01": {
+      "2class": {
+        "n": 3,
+        "repeat_1_file": "evaluation_results/adaptive_20/E02b_20260812/repeat_1/adaptive_ig_e01/diagnosis_details_2class_Qwen3-8B_127.0.0.1_9060_20260812_175857.json",
+        "repeat_2_file": "evaluation_results/adaptive_20/E02b_20260812/repeat_2/adaptive_ig_e01/diagnosis_details_2class_Qwen3-8B_127.0.0.1_9060_20260812_181325.json",
+        "prediction_agreement_n": 3,
+        "prediction_agreement_rate": 1.0,
+        "prediction_discordant_ids": [],
+        "raw_completion_agreement_n": 3,
+        "raw_completion_agreement_rate": 1.0,
+        "raw_completion_discordant_ids": [],
+        "repeat_1_accuracy": 0.6666666666666666,
+        "repeat_2_accuracy": 0.6666666666666666,
+        "pass": true
+      },
+      "4class": {
+        "n": 20,
+        "repeat_1_file": "evaluation_results/adaptive_20/E02b_20260812/repeat_1/adaptive_ig_e01/diagnosis_details_4class_Qwen3-8B_127.0.0.1_9060_20260812_175857.json",
+        "repeat_2_file": "evaluation_results/adaptive_20/E02b_20260812/repeat_2/adaptive_ig_e01/diagnosis_details_4class_Qwen3-8B_127.0.0.1_9060_20260812_181325.json",
+        "prediction_agreement_n": 20,
+        "prediction_agreement_rate": 1.0,
+        "prediction_discordant_ids": [],
+        "raw_completion_agreement_n": 20,
+        "raw_completion_agreement_rate": 1.0,
+        "raw_completion_discordant_ids": [],
+        "repeat_1_accuracy": 0.25,
+        "repeat_2_accuracy": 0.25,
+        "pass": true
+      },
+      "12class": {
+        "n": 20,
+        "repeat_1_file": "evaluation_results/adaptive_20/E02b_20260812/repeat_1/adaptive_ig_e01/diagnosis_details_12class_Qwen3-8B_127.0.0.1_9060_20260812_175857.json",
+        "repeat_2_file": "evaluation_results/adaptive_20/E02b_20260812/repeat_2/adaptive_ig_e01/diagnosis_details_12class_Qwen3-8B_127.0.0.1_9060_20260812_181325.json",
+        "prediction_agreement_n": 20,
+        "prediction_agreement_rate": 1.0,
+        "prediction_discordant_ids": [],
+        "raw_completion_agreement_n": 20,
+        "raw_completion_agreement_rate": 1.0,
+        "raw_completion_discordant_ids": [],
+        "repeat_1_accuracy": 0.25,
+        "repeat_2_accuracy": 0.25,
+        "pass": true
+      }
+    }
+  },
+  "overall_pass": false,
+  "internal_holdout_used": false,
+  "test_split_used": false
+}

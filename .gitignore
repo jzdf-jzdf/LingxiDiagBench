@@ -15,4 +15,9 @@ env/
 
 # 编辑器配置
 .vscode/
-.idea/raw_data/
+.idea/
+
+# Local benchmark data and sealed evaluation split
+/raw_data/
+/experiments/adaptive_20/internal_holdout_50.json
+/evaluation_results/**/*.log

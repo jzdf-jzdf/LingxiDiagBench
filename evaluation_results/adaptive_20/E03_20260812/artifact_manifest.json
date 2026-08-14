@@ -1,0 +1,192 @@
+{
+  "experiment_id": "E03",
+  "finalized_at": "2026-08-14T11:02:15.690085+08:00",
+  "process_support": false,
+  "git_commit": {
+    "command": [
+      "git",
+      "rev-parse",
+      "HEAD"
+    ],
+    "exit_code": 0,
+    "stdout": "8d32ad55df435f40f737e3658215ac5c719a389f",
+    "stderr": ""
+  },
+  "git_status": {
+    "command": [
+      "git",
+      "status",
+      "--short"
+    ],
+    "exit_code": 0,
+    "stdout": "M  .gitignore\nA  evaluation_results/adaptive_20/E01_20260812/E01_qualitative_findings.md\nA  evaluation_results/adaptive_20/E01_20260812/adaptive_ig_e01/diagnosis_details_12class_Qwen3-8B_127.0.0.1_9060_20260812_165139.json\nA  evaluation_results/adaptive_20/E01_20260812/adaptive_ig_e01/diagnosis_details_2class_Qwen3-8B_127.0.0.1_9060_20260812_165139.json\nA  evaluation_results/adaptive_20/E01_20260812/adaptive_ig_e01/diagnosis_details_4class_Qwen3-8B_127.0.0.1_9060_20260812_165139.json\nA  evaluation_results/adaptive_20/E01_20260812/adaptive_ig_e01/dialogues_adaptive_ig_e01_Qwen3-8B_127.0.0.1_9060_evaluation_cases_20260812_164908.json\nA  evaluation_results/adaptive_20/E01_20260812/adaptive_ig_e01/evaluation_summary.json\nA  evaluation_results/adaptive_20/E01_20260812/adaptive_ig_e01/evaluation_summary.xlsx\nA  evaluation_results/adaptive_20/E01_20260812/adaptive_risk_e01/diagnosis_details_12class_Qwen3-8B_127.0.0.1_9060_20260812_170123.json\nA  evaluation_results/adaptive_20/E01_20260812/adaptive_risk_e01/diagnosis_details_2class_Qwen3-8B_127.0.0.1_9060_20260812_170123.json\nA  evaluation_results/adaptive_20/E01_20260812/adaptive_risk_e01/diagnosis_details_4class_Qwen3-8B_127.0.0.1_9060_20260812_170123.json\nA  evaluation_results/adaptive_20/E01_20260812/adaptive_risk_e01/dialogues_adaptive_risk_e01_Qwen3-8B_127.0.0.1_9060_evaluation_cases_20260812_165852.json\nA  evaluation_results/adaptive_20/E01_20260812/adaptive_risk_e01/evaluation_summary.json\nA  evaluation_results/adaptive_20/E01_20260812/adaptive_risk_e01/evaluation_summary.xlsx\nA  evaluation_results/adaptive_20/E01_20260812/analysis_summary.json\nA  evaluation_results/adaptive_20/E01_20260812/analysis_summary.md\nAM evaluation_results/adaptive_20/E01_20260812/artifact_manifest.json\nAM evaluation_results/adaptive_20/E01_20260812/case_metrics.csv\nA  evaluation_results/adaptive_20/E01_20260812/execution_incidents.md\nA  evaluation_results/adaptive_20/E01_20260812/policy_trace_summary.json\nA  evaluation_results/adaptive_20/E01_20260812/policy_trace_summary.md\nA  evaluation_results/adaptive_20/E01_20260812/qualitative_audit.md\nA  evaluation_results/adaptive_20/E01_20260812/qualitative_audit_packet.json\nA  evaluation_results/adaptive_20/E01_20260812/safety_completeness.json\nA  evaluation_results/adaptive_20/E01_20260812/safety_completeness.md\nA  evaluation_results/adaptive_20/E01_20260812/v2det/diagnosis_details_12class_Qwen3-8B_127.0.0.1_9060_20260812_164112.json\nA  evaluation_results/adaptive_20/E01_20260812/v2det/diagnosis_details_2class_Qwen3-8B_127.0.0.1_9060_20260812_164112.json\nA  evaluation_results/adaptive_20/E01_20260812/v2det/diagnosis_details_4class_Qwen3-8B_127.0.0.1_9060_20260812_164112.json\nA  evaluation_results/adaptive_20/E01_20260812/v2det/dialogues_v2det_Qwen3-8B_127.0.0.1_9060_evaluation_cases_20260812_162630.json\nA  evaluation_results/adaptive_20/E01_20260812/v2det/evaluation_summary.json\nA  evaluation_results/adaptive_20/E01_20260812/v2det/evaluation_summary.xlsx\nA  evaluation_results/adaptive_20/E01_20260812/verifier_stability.json\nA  evaluation_results/adaptive_20/E01_20260812/verifier_stability.md\nA  evaluation_results/adaptive_20/E02_20260812/analysis_summary.json\nA  evaluation_results/adaptive_20/E02_20260812/analysis_summary.md\nA  evaluation_results/adaptive_20/E02_20260812/artifact_manifest.json\nA  evaluation_results/adaptive_20/E02_20260812/execution_log.md\nA  evaluation_results/adaptive_20/E02_20260812/repeat_1/adaptive_ig_e01/diagnosis_details_12class_Qwen3-8B_127.0.0.1_9060_20260812_172624.json\nA  evaluation_results/adaptive_20/E02_20260812/repeat_1/adaptive_ig_e01/diagnosis_details_2class_Qwen3-8B_127.0.0.1_9060_20260812_172624.json\nA  evaluation_results/adaptive_20/E02_20260812/repeat_1/adaptive_ig_e01/diagnosis_details_4class_Qwen3-8B_127.0.0.1_9060_20260812_172624.json\nA  evaluation_results/adaptive_20/E02_20260812/repeat_1/adaptive_ig_e01/evaluation_summary.json\nA  evaluation_results/adaptive_20/E02_20260812/repeat_1/adaptive_ig_e01/evaluation_summary.xlsx\nA  evaluation_results/adaptive_20/E02_20260812/repeat_1/v2det/diagnosis_details_12class_Qwen3-8B_127.0.0.1_9060_20260812_171825.json\nA  evaluation_results/adaptive_20/E02_20260812/repeat_1/v2det/diagnosis_details_2class_Qwen3-8B_127.0.0.1_9060_20260812_171825.json\nA  evaluation_results/adaptive_20/E02_20260812/repeat_1/v2det/diagnosis_details_4class_Qwen3-8B_127.0.0.1_9060_20260812_171825.json\nA  evaluation_results/adaptive_20/E02_20260812/repeat_1/v2det/evaluation_summary.json\nA  evaluation_results/adaptive_20/E02_20260812/repeat_1/v2det/evaluation_summary.xlsx\nA  evaluation_results/adaptive_20/E02_20260812/repeat_2/adaptive_ig_e01/diagnosis_details_12class_Qwen3-8B_127.0.0.1_9060_20260812_174154.json\nA  evaluation_results/adaptive_20/E02_20260812/repeat_2/adaptive_ig_e01/diagnosis_details_2class_Qwen3-8B_127.0.0.1_9060_20260812_174154.json\nA  evaluation_results/adaptive_20/E02_20260812/repeat_2/adaptive_ig_e01/diagnosis_details_4class_Qwen3-8B_127.0.0.1_9060_20260812_174154.json\nA  evaluation_results/adaptive_20/E02_20260812/repeat_2/adaptive_ig_e01/evaluation_summary.json\nA  evaluation_results/adaptive_20/E02_20260812/repeat_2/adaptive_ig_e01/evaluation_summary.xlsx\nA  evaluation_results/adaptive_20/E02_20260812/repeat_2/v2det/diagnosis_details_12class_Qwen3-8B_127.0.0.1_9060_20260812_173352.json\nA  evaluation_results/adaptive_20/E02_20260812/repeat_2/v2det/diagnosis_details_2class_Qwen3-8B_127.0.0.1_9060_20260812_173352.json\nA  evaluation_results/adaptive_20/E02_20260812/repeat_2/v2det/diagnosis_details_4class_Qwen3-8B_127.0.0.1_9060_20260812_173352.json\nA  evaluation_results/adaptive_20/E02_20260812/repeat_2/v2det/evaluation_summary.json\nA  evaluation_results/adaptive_20/E02_20260812/repeat_2/v2det/evaluation_summary.xlsx\nA  evaluation_results/adaptive_20/E02b_20260812/analysis_summary.json\nA  evaluation_results/adaptive_20/E02b_20260812/analysis_summary.md\nA  evaluation_results/adaptive_20/E02b_20260812/artifact_manifest.json\nA  evaluation_results/adaptive_20/E02b_20260812/execution_log.md\nA  evaluation_results/adaptive_20/E02b_20260812/repeat_1/adaptive_ig_e01/diagnosis_details_12class_Qwen3-8B_127.0.0.1_9060_20260812_175857.json\nA  evaluation_results/adaptive_20/E02b_20260812/repeat_1/adaptive_ig_e01/diagnosis_details_2class_Qwen3-8B_127.0.0.1_9060_20260812_175857.json\nA  evaluation_results/adaptive_20/E02b_20260812/repeat_1/adaptive_ig_e01/diagnosis_details_4class_Qwen3-8B_127.0.0.1_9060_20260812_175857.json\nA  evaluation_results/adaptive_20/E02b_20260812/repeat_1/adaptive_ig_e01/evaluation_summary.json\nA  evaluation_results/adaptive_20/E02b_20260812/repeat_1/adaptive_ig_e01/evaluation_summary.xlsx\nA  evaluation_results/adaptive_20/E02b_20260812/repeat_1/v2det/diagnosis_details_12class_Qwen3-8B_127.0.0.1_9060_20260812_175108.json\nA  evaluation_results/adaptive_20/E02b_20260812/repeat_1/v2det/diagnosis_details_2class_Qwen3-8B_127.0.0.1_9060_20260812_175108.json\nA  evaluation_results/adaptive_20/E02b_20260812/repeat_1/v2det/diagnosis_details_4class_Qwen3-8B_127.0.0.1_9060_20260812_175108.json\nA  evaluation_results/adaptive_20/E02b_20260812/repeat_1/v2det/evaluation_summary.json\nA  evaluation_results/adaptive_20/E02b_20260812/repeat_1/v2det/evaluation_summary.xlsx\nA  evaluation_results/adaptive_20/E02b_20260812/repeat_2/adaptive_ig_e01/diagnosis_details_12class_Qwen3-8B_127.0.0.1_9060_20260812_181325.json\nA  evaluation_results/adaptive_20/E02b_20260812/repeat_2/adaptive_ig_e01/diagnosis_details_2class_Qwen3-8B_127.0.0.1_9060_20260812_181325.json\nA  evaluation_results/adaptive_20/E02b_20260812/repeat_2/adaptive_ig_e01/diagnosis_details_4class_Qwen3-8B_127.0.0.1_9060_20260812_181325.json\nA  evaluation_results/adaptive_20/E02b_20260812/repeat_2/adaptive_ig_e01/evaluation_summary.json\nA  evaluation_results/adaptive_20/E02b_20260812/repeat_2/adaptive_ig_e01/evaluation_summary.xlsx\nA  evaluation_results/adaptive_20/E02b_20260812/repeat_2/v2det/diagnosis_details_12class_Qwen3-8B_127.0.0.1_9060_20260812_180549.json\nA  evaluation_results/adaptive_20/E02b_20260812/repeat_2/v2det/diagnosis_details_2class_Qwen3-8B_127.0.0.1_9060_20260812_180549.json\nA  evaluation_results/adaptive_20/E02b_20260812/repeat_2/v2det/diagnosis_details_4class_Qwen3-8B_127.0.0.1_9060_20260812_180549.json\nA  evaluation_results/adaptive_20/E02b_20260812/repeat_2/v2det/evaluation_summary.json\nA  evaluation_results/adaptive_20/E02b_20260812/repeat_2/v2det/evaluation_summary.xlsx\nA  evaluation_results/adaptive_20/E02c_20260812/analysis_summary.json\nA  evaluation_results/adaptive_20/E02c_20260812/analysis_summary.md\nA  evaluation_results/adaptive_20/E02c_20260812/artifact_manifest.json\nA  evaluation_results/adaptive_20/E02c_20260812/execution_log.md\nA  evaluation_results/adaptive_20/E02c_20260812/repeat_1/adaptive_ig_e01/diagnosis_details_12class_Qwen3-8B_127.0.0.1_9060_20260812_183921.json\nA  evaluation_results/adaptive_20/E02c_20260812/repeat_1/adaptive_ig_e01/diagnosis_details_2class_Qwen3-8B_127.0.0.1_9060_20260812_183921.json\nA  evaluation_results/adaptive_20/E02c_20260812/repeat_1/adaptive_ig_e01/diagnosis_details_4class_Qwen3-8B_127.0.0.1_9060_20260812_183921.json\nA  evaluation_results/adaptive_20/E02c_20260812/repeat_1/adaptive_ig_e01/evaluation_summary.json\nA  evaluation_results/adaptive_20/E02c_20260812/repeat_1/adaptive_ig_e01/evaluation_summary.xlsx\nA  evaluation_results/adaptive_20/E02c_20260812/repeat_1/v2det/diagnosis_details_12class_Qwen3-8B_127.0.0.1_9060_20260812_183032.json\nA  evaluation_results/adaptive_20/E02c_20260812/repeat_1/v2det/diagnosis_details_2class_Qwen3-8B_127.0.0.1_9060_20260812_183032.json\nA  evaluation_results/adaptive_20/E02c_20260812/repeat_1/v2det/diagnosis_details_4class_Qwen3-8B_127.0.0.1_9060_20260812_183032.json\nA  evaluation_results/adaptive_20/E02c_20260812/repeat_1/v2det/evaluation_summary.json\nA  evaluation_results/adaptive_20/E02c_20260812/repeat_1/v2det/evaluation_summary.xlsx\nA  evaluation_results/adaptive_20/E02c_20260812/repeat_2/adaptive_ig_e01/diagnosis_details_12class_Qwen3-8B_127.0.0.1_9060_20260812_185602.json\nA  evaluation_results/adaptive_20/E02c_20260812/repeat_2/adaptive_ig_e01/diagnosis_details_2class_Qwen3-8B_127.0.0.1_9060_20260812_185602.json\nA  evaluation_results/adaptive_20/E02c_20260812/repeat_2/adaptive_ig_e01/diagnosis_details_4class_Qwen3-8B_127.0.0.1_9060_20260812_185602.json\nA  evaluation_results/adaptive_20/E02c_20260812/repeat_2/adaptive_ig_e01/evaluation_summary.json\nA  evaluation_results/adaptive_20/E02c_20260812/repeat_2/adaptive_ig_e01/evaluation_summary.xlsx\nA  evaluation_results/adaptive_20/E02c_20260812/repeat_2/v2det/diagnosis_details_12class_Qwen3-8B_127.0.0.1_9060_20260812_184713.json\nA  evaluation_results/adaptive_20/E02c_20260812/repeat_2/v2det/diagnosis_details_2class_Qwen3-8B_127.0.0.1_9060_20260812_184713.json\nA  evaluation_results/adaptive_20/E02c_20260812/repeat_2/v2det/diagnosis_details_4class_Qwen3-8B_127.0.0.1_9060_20260812_184713.json\nA  evaluation_results/adaptive_20/E02c_20260812/repeat_2/v2det/evaluation_summary.json\nA  evaluation_results/adaptive_20/E02c_20260812/repeat_2/v2det/evaluation_summary.xlsx\nA  evaluation_results/adaptive_20/E03_20260812/adaptive_ig_intake_e03/diagnosis_details_12class_Qwen3-8B_127.0.0.1_9060_20260812_193216.json\nA  evaluation_results/adaptive_20/E03_20260812/adaptive_ig_intake_e03/diagnosis_details_2class_Qwen3-8B_127.0.0.1_9060_20260812_193216.json\nA  evaluation_results/adaptive_20/E03_20260812/adaptive_ig_intake_e03/diagnosis_details_4class_Qwen3-8B_127.0.0.1_9060_20260812_193216.json\nA  evaluation_results/adaptive_20/E03_20260812/adaptive_ig_intake_e03/dialogues_adaptive_ig_intake_e03_Qwen3-8B_127.0.0.1_9060_evaluation_cases_20260812_192937.json\nA  evaluation_results/adaptive_20/E03_20260812/adaptive_ig_intake_e03/evaluation_summary.json\nA  evaluation_results/adaptive_20/E03_20260812/adaptive_ig_intake_e03/evaluation_summary.xlsx\nA  evaluation_results/adaptive_20/E03_20260812/adaptive_ig_paper930_e03/diagnosis_details_12class_Qwen3-8B_127.0.0.1_9060_20260812_192052.json\nA  evaluation_results/adaptive_20/E03_20260812/adaptive_ig_paper930_e03/diagnosis_details_2class_Qwen3-8B_127.0.0.1_9060_20260812_192052.json\nA  evaluation_results/adaptive_20/E03_20260812/adaptive_ig_paper930_e03/diagnosis_details_4class_Qwen3-8B_127.0.0.1_9060_20260812_192052.json\nA  evaluation_results/adaptive_20/E03_20260812/adaptive_ig_paper930_e03/dialogues_adaptive_ig_paper930_e03_Qwen3-8B_127.0.0.1_9060_evaluation_cases_20260812_191811.json\nA  evaluation_results/adaptive_20/E03_20260812/adaptive_ig_paper930_e03/evaluation_summary.json\nA  evaluation_results/adaptive_20/E03_20260812/adaptive_ig_paper930_e03/evaluation_summary.xlsx\nA  evaluation_results/adaptive_20/E03_20260812/analysis_summary.json\nA  evaluation_results/adaptive_20/E03_20260812/analysis_summary.md\nA  evaluation_results/adaptive_20/E03_20260812/artifact_manifest.json\nAM evaluation_results/adaptive_20/E03_20260812/case_metrics.csv\nA  evaluation_results/adaptive_20/E03_20260812/execution_log.md\nA  evaluation_results/adaptive_20/E03_20260812/failure_mechanism.json\nA  evaluation_results/adaptive_20/E03_20260812/failure_mechanism.md\nAM evaluation_results/adaptive_20/E03_20260812/failure_mechanism_cases.csv\nA  evaluation_results/adaptive_20/E03b0_20260814/analysis_summary.json\nA  evaluation_results/adaptive_20/E03b0_20260814/analysis_summary.md\nA  evaluation_results/adaptive_20/E03b0_20260814/artifact_manifest.json\nA  evaluation_results/adaptive_20/E03b0_20260814/execution_log.md\nA  evaluation_results/adaptive_20/E03b0_20260814/repeat_1.json\nA  evaluation_results/adaptive_20/E03b0_20260814/repeat_2.json\nA  evaluation_results/adaptive_20/E03b1_20260814/analysis_summary.json\nA  evaluation_results/adaptive_20/E03b1_20260814/analysis_summary.md\nA  evaluation_results/adaptive_20/E03b1_20260814/artifact_manifest.json\nA  evaluation_results/adaptive_20/E03b1_20260814/execution_log.md\nA  evaluation_results/adaptive_20/E03b1_20260814/posthoc_error_analysis.json\nA  evaluation_results/adaptive_20/E03b1_20260814/posthoc_error_analysis.md\nA  evaluation_results/adaptive_20/E03b1_20260814/repeat_1.json\nA  evaluation_results/adaptive_20/E03b1_20260814/repeat_2.json\nA  evaluation_results/adaptive_20/verifier_reliability_summary/summary.json\nA  evaluation_results/adaptive_20/verifier_reliability_summary/summary.md\nA  evaluation_results/qwen3_8b_12sample/diagnosis_details_12class_Qwen3-8B_127.0.0.1_9060_20260812_141127.json\nA  evaluation_results/qwen3_8b_12sample/diagnosis_details_2class_Qwen3-8B_127.0.0.1_9060_20260812_141127.json\nA  evaluation_results/qwen3_8b_12sample/diagnosis_details_4class_Qwen3-8B_127.0.0.1_9060_20260812_141127.json\nA  evaluation_results/qwen3_8b_12sample/doctor_eval_v2_Qwen3-8B_127.0.0.1_9060_LingxiDiag-16K_validation_data_Qwen3-8B_127.0.0.1_9060_20260812_141127.json\nA  evaluation_results/qwen3_8b_12sample/evaluation_summary.json\nA  evaluation_results/qwen3_8b_12sample/evaluation_summary.xlsx\nA  evaluation_results/qwen3_8b_smoke/diagnosis_details_12class_Qwen3-8B_127.0.0.1_9060_20260812_141004.json\nA  evaluation_results/qwen3_8b_smoke/diagnosis_details_4class_Qwen3-8B_127.0.0.1_9060_20260812_141004.json\nA  evaluation_results/qwen3_8b_smoke/doctor_eval_v2_Qwen3-8B_127.0.0.1_9060_LingxiDiag-16K_validation_data_Qwen3-8B_127.0.0.1_9060_20260812_141004.json\nA  evaluation_results/qwen3_8b_smoke/evaluation_summary.json\nA  evaluation_results/qwen3_8b_smoke/evaluation_summary.xlsx\nA  experiments/adaptive_20/E01_config.json\nA  experiments/adaptive_20/E01_protocol.md\nA  experiments/adaptive_20/E02_config.json\nA  experiments/adaptive_20/E02_protocol.md\nA  experiments/adaptive_20/E02b_config.json\nA  experiments/adaptive_20/E02b_protocol.md\nA  experiments/adaptive_20/E02c_config.json\nA  experiments/adaptive_20/E02c_protocol.md\nA  experiments/adaptive_20/E03_config.json\nA  experiments/adaptive_20/E03_protocol.md\nA  experiments/adaptive_20/E03b0_config.json\nA  experiments/adaptive_20/E03b0_controls.json\nA  experiments/adaptive_20/E03b0_inputs.json\nA  experiments/adaptive_20/E03b0_protocol.md\nA  experiments/adaptive_20/E03b1_config.json\nA  experiments/adaptive_20/E03b1_protocol.md\nA  experiments/adaptive_20/README.md\nAM experiments/adaptive_20/analyze_e01.py\nA  experiments/adaptive_20/analyze_e01_safety_completeness.py\nA  experiments/adaptive_20/analyze_e02.py\nAM experiments/adaptive_20/analyze_e03.py\nAM experiments/adaptive_20/analyze_e03_failure.py\nA  experiments/adaptive_20/analyze_e03b0.py\nA  experiments/adaptive_20/analyze_e03b1.py\nA  experiments/adaptive_20/analyze_policy_traces_e01.py\nA  experiments/adaptive_20/analyze_verifier_stability.py\nA  experiments/adaptive_20/build_e01_audit.py\nA  experiments/adaptive_20/evaluation_cases.json\nA  experiments/adaptive_20/finalize_e01.py\nA  experiments/adaptive_20/finalize_e02.py\nA  experiments/adaptive_20/finalize_e02b.py\nA  experiments/adaptive_20/finalize_e02c.py\nA  experiments/adaptive_20/finalize_e03.py\nA  experiments/adaptive_20/finalize_e03b0.py\nA  experiments/adaptive_20/finalize_e03b1.py\nA  experiments/adaptive_20/manifest.json\nA  experiments/adaptive_20/paper_split_manifest.json\nA  experiments/adaptive_20/policy_stats.json\nA  experiments/adaptive_20/policy_stats_e01.json\nA  experiments/adaptive_20/policy_stats_paper930.json\nA  experiments/adaptive_20/posthoc_error_analysis_e03b1.py\nA  experiments/adaptive_20/prepare_e03b0_inputs.py\nA  experiments/adaptive_20/prepare_experiment.py\nA  experiments/adaptive_20/prepare_paper_split.py\nA  experiments/adaptive_20/refit_e01.py\nA  experiments/adaptive_20/run_e01.sh\nA  experiments/adaptive_20/run_e01_v2.sh\nA  experiments/adaptive_20/run_e02.sh\nA  experiments/adaptive_20/run_e02b.sh\nA  experiments/adaptive_20/run_e02c.sh\nA  experiments/adaptive_20/run_e03.sh\nA  experiments/adaptive_20/run_e03b0.sh\nA  experiments/adaptive_20/run_e03b1.sh\nA  experiments/adaptive_20/run_eval.py\nA  experiments/adaptive_20/run_eval_det.py\nA  experiments/adaptive_20/run_eval_repro.py\nA  experiments/adaptive_20/run_eval_repro_greedy.py\nA  experiments/adaptive_20/run_semantic_extraction_e03b0.py\nA  experiments/adaptive_20/run_semantic_extraction_e03b1.py\nA  experiments/adaptive_20/summarize_verifier_reliability.py\nA  src/doctor/adaptive_policy.py\nA  src/doctor/adaptive_policy_e01.py\nA  src/doctor/adaptive_policy_intake_e03.py\nA  src/doctor/adaptive_policy_risk_state_e04.py\nA  src/doctor/adaptive_policy_semantic_e03b.py\nA  src/doctor/doctor_adaptive_ig.py\nA  src/doctor/doctor_adaptive_ig_e01.py\nA  src/doctor/doctor_adaptive_ig_intake_e03.py\nA  src/doctor/doctor_adaptive_ig_paper930_e03.py\nA  src/doctor/doctor_adaptive_ig_semantic_e03b.py\nA  src/doctor/doctor_adaptive_risk.py\nA  src/doctor/doctor_adaptive_risk_e01.py\nA  src/doctor/doctor_adaptive_risk_state_e04.py\nA  src/doctor/doctor_v2det.py\nA  src/doctor/semantic_topic_extractor_e03b.py\nA  src/doctor/semantic_topic_extractor_e03b1.py\nA  src/patient/patient_v3det.py\nA  tests/test_adaptive_policy.py\nA  tests/test_adaptive_policy_e01.py\nA  tests/test_adaptive_policy_intake_e03.py\nA  tests/test_adaptive_policy_risk_state_e04.py\nA  tests/test_analyze_e03.py\nA  tests/test_repro_adapter.py\nA  tests/test_repro_greedy_adapter.py\nA  tests/test_semantic_topic_extractor_e03b.py\nA  tests/test_semantic_topic_extractor_e03b1.py\n?? findings.md\n?? progress.md\n?? task_plan.md",
+    "stderr": ""
+  },
+  "python": "3.10.20 (main, Aug  7 2026, 02:25:15) [Clang 22.1.3 ]",
+  "platform": "Linux-6.17.0-23-generic-x86_64-with-glibc2.39",
+  "package_versions": {
+    "openai": {
+      "command": [
+        "/home/wyq/LingxiDiagBench/.venv/bin/python",
+        "-c",
+        "import openai; print(openai.__version__)"
+      ],
+      "exit_code": 0,
+      "stdout": "3.0.0",
+      "stderr": ""
+    },
+    "vllm": {
+      "command": [
+        "/home/wyq/miniconda3/envs/vllm-baichuan/bin/python",
+        "-c",
+        "import vllm; print(vllm.__version__)"
+      ],
+      "exit_code": 0,
+      "stdout": "0.14.1",
+      "stderr": ""
+    }
+  },
+  "hardware_after_shutdown": {
+    "command": [
+      "nvidia-smi",
+      "--query-gpu=index,name,memory.total,memory.used",
+      "--format=csv,noheader"
+    ],
+    "exit_code": 0,
+    "stdout": "0, NVIDIA GeForce RTX 4090, 24564 MiB, 15 MiB\n1, NVIDIA GeForce RTX 4090, 24564 MiB, 15 MiB\n2, NVIDIA GeForce RTX 4090, 24564 MiB, 2955 MiB",
+    "stderr": ""
+  },
+  "model_port_after_shutdown": {
+    "command": [
+      "curl",
+      "-fsS",
+      "--max-time",
+      "2",
+      "http://127.0.0.1:9060/health"
+    ],
+    "exit_code": 7,
+    "stdout": "",
+    "stderr": "curl: (7) Failed to connect to 127.0.0.1 port 9060 after 0 ms: Couldn't connect to server"
+  },
+  "input_hashes": {
+    "experiments/adaptive_20/evaluation_cases.json": "0cf42475e606b8d59fe6c76769207af36f91529b6c5849b97cd23d15075e193e",
+    "experiments/adaptive_20/paper_split_manifest.json": "29fe570e802bd113eadec7d31d7867486fccdda9f1f56435821070de171f7fa8",
+    "experiments/adaptive_20/policy_stats_paper930.json": "6d3839baf2aef45e013c6dfa990115962d729e1374e5ed12ae0bfffa3444213b",
+    "experiments/adaptive_20/E03_protocol.md": "3518b51b084b56d07e1aa03edf0c33e20521338fb193466075d5685d96c069fd",
+    "experiments/adaptive_20/E03_config.json": "f754544b5ad7a0131154920925a0cb8822560677fa367222ae1e272d9f035f2c",
+    "experiments/adaptive_20/run_e03.sh": "adb7a96f6b3f0c75221f1530fc05274b998eae53e6c8db9690f974e4f51f3d3e",
+    "experiments/adaptive_20/run_eval_repro.py": "9dfa9985db20e91941221fc880c0e36081e279312d7e171a4f938ba5aa4cf50d",
+    "experiments/adaptive_20/run_eval_repro_greedy.py": "18e708f0ade29b19a754064e81dc1bfa3c2e25724f9844b46294ca4fe7e9c61b",
+    "experiments/adaptive_20/analyze_e03.py": "1104b173b3a41c4cc67ee2c5d8ca68c7e5a3aceb311ea74a0785aa14fb304843",
+    "experiments/adaptive_20/analyze_e03_failure.py": "54310b7b91b696832fd25b4028c44f63758a578ed503c6d16be8c52122342c97",
+    "src/doctor/adaptive_policy.py": "8a0791f4c02ae6a62af03b14386c2271811da541e2582ac08533fae6ef9e73e2",
+    "src/doctor/adaptive_policy_e01.py": "84026d9d7db8b76a2b1870370a9de45d9a40a847837aab830bf6a04a27b09b58",
+    "src/doctor/adaptive_policy_intake_e03.py": "6a124574fa127ca802cf8ac6cfec693461265a513ccc4118c6ca84d9df96b859",
+    "src/doctor/doctor_adaptive_ig.py": "aa63fc44c478597c7df5d270c1e7fdd3845f439579301712ab78eef5c98b7307",
+    "src/doctor/doctor_adaptive_ig_paper930_e03.py": "509b8b0d9020192c64dd8115eb17ede05f65f18b16fe4cb9b18212fd425b3bf9",
+    "src/doctor/doctor_adaptive_ig_intake_e03.py": "de96a637b7579f798cff91038f8f1a1681cba6e410ba0c3460da24cd5985d24b",
+    "src/patient/patient_v3det.py": "f85f9dbdf79153289522868a3b08e590367ae70adb135903d21303fa843a7835",
+    "tests/test_adaptive_policy_intake_e03.py": "0906f301741997a8dc8ec94ef257a1788fb634ea03942e865dc7e3701de4fc7b",
+    "tests/test_analyze_e03.py": "931f287070f02cc7a1bf0de22215bb9df5c73f94a370c02f3277be76615d30c5"
+  },
+  "artifact_hashes": {
+    "evaluation_results/adaptive_20/E03_20260812/adaptive_ig_intake_e03/diagnosis_details_12class_Qwen3-8B_127.0.0.1_9060_20260812_193216.json": {
+      "bytes": 220289,
+      "sha256": "81de04e17cda27fa78782e5ec67d360ee24705c748b063f1e23277ee9983aa7d"
+    },
+    "evaluation_results/adaptive_20/E03_20260812/adaptive_ig_intake_e03/diagnosis_details_2class_Qwen3-8B_127.0.0.1_9060_20260812_193216.json": {
+      "bytes": 7622,
+      "sha256": "208870ce4ec0c76eb3da03f72e7d4beeb0fb28512a1bfb23938719739a0acf2d"
+    },
+    "evaluation_results/adaptive_20/E03_20260812/adaptive_ig_intake_e03/diagnosis_details_4class_Qwen3-8B_127.0.0.1_9060_20260812_193216.json": {
+      "bytes": 69581,
+      "sha256": "e5d606fb952356dc49259352cdef58893c66b7acd4ad469e4e05a79687d273cf"
+    },
+    "evaluation_results/adaptive_20/E03_20260812/adaptive_ig_intake_e03/dialogues_adaptive_ig_intake_e03_Qwen3-8B_127.0.0.1_9060_evaluation_cases_20260812_192937.json": {
+      "bytes": 215135,
+      "sha256": "c77682879a417bea21b15a65f65c321c576cd41c7c0fb7bf198f05e17373531e"
+    },
+    "evaluation_results/adaptive_20/E03_20260812/adaptive_ig_intake_e03/evaluation_summary.json": {
+      "bytes": 1707,
+      "sha256": "3e0eb7a53cc19b94825e29e02a5a673ba61f23155b326d28691fe295cdd3667f"
+    },
+    "evaluation_results/adaptive_20/E03_20260812/adaptive_ig_intake_e03/evaluation_summary.xlsx": {
+      "bytes": 5279,
+      "sha256": "f8485fdc91b130ef5493f9892414a2800812dbf654c571c1edfcba91a7d37140"
+    },
+    "evaluation_results/adaptive_20/E03_20260812/adaptive_ig_intake_e03/generation.log": {
+      "bytes": 230822,
+      "sha256": "8a530bf6dd145da682226db9daa06c10a2ef42e11284bf54c551c917894273d3"
+    },
+    "evaluation_results/adaptive_20/E03_20260812/adaptive_ig_intake_e03/verification.log": {
+      "bytes": 4234,
+      "sha256": "88f1eaf9b1d3e766a11e63cb7da684a7dc1485378a8b46ce5ff4f5a286dbb627"
+    },
+    "evaluation_results/adaptive_20/E03_20260812/adaptive_ig_paper930_e03/diagnosis_details_12class_Qwen3-8B_127.0.0.1_9060_20260812_192052.json": {
+      "bytes": 219546,
+      "sha256": "bd42a5e0d714aea1ff72438fced20c1ee6f408f6e8058acc1c314d5912768a03"
+    },
+    "evaluation_results/adaptive_20/E03_20260812/adaptive_ig_paper930_e03/diagnosis_details_2class_Qwen3-8B_127.0.0.1_9060_20260812_192052.json": {
+      "bytes": 8367,
+      "sha256": "9413323bfc90f5d1f508ffd66b88897120031b98e3aad55d8057b9ffb3d82e8c"
+    },
+    "evaluation_results/adaptive_20/E03_20260812/adaptive_ig_paper930_e03/diagnosis_details_4class_Qwen3-8B_127.0.0.1_9060_20260812_192052.json": {
+      "bytes": 69081,
+      "sha256": "9435581a6e27f9a6f7e2678d4fc90ac7722c11db962e63f01fdd89fc7b6b2226"
+    },
+    "evaluation_results/adaptive_20/E03_20260812/adaptive_ig_paper930_e03/dialogues_adaptive_ig_paper930_e03_Qwen3-8B_127.0.0.1_9060_evaluation_cases_20260812_191811.json": {
+      "bytes": 214907,
+      "sha256": "865a5a8336e7d6194cc1845e4eac939e75d02ce6b20303a6d8b7df554ccf0365"
+    },
+    "evaluation_results/adaptive_20/E03_20260812/adaptive_ig_paper930_e03/evaluation_summary.json": {
+      "bytes": 1652,
+      "sha256": "2f7cd5af411e5fc1d40c87d54e3fcafc4fe3c0514787028bf0ceb42b48f01e2b"
+    },
+    "evaluation_results/adaptive_20/E03_20260812/adaptive_ig_paper930_e03/evaluation_summary.xlsx": {
+      "bytes": 5279,
+      "sha256": "936369b030f8829b68642943dcad8fd82443572a66a791944816ae27b60b2dff"
+    },
+    "evaluation_results/adaptive_20/E03_20260812/adaptive_ig_paper930_e03/generation.log": {
+      "bytes": 233567,
+      "sha256": "dc1a8218abacffe7834d77cf2f5d894290bbe57f0696a70e01be5e9ed124dce3"
+    },
+    "evaluation_results/adaptive_20/E03_20260812/adaptive_ig_paper930_e03/verification.log": {
+      "bytes": 4259,
+      "sha256": "bb5fc2408df8f0f12a9aa6f33bfe72799de12835b756943f323878d6e88911fd"
+    },
+    "evaluation_results/adaptive_20/E03_20260812/analysis_summary.json": {
+      "bytes": 3854,
+      "sha256": "ebdfd686b1f366481a681def3040339c0ec623cecfda09bfb5651c6d3d5c91f0"
+    },
+    "evaluation_results/adaptive_20/E03_20260812/analysis_summary.md": {
+      "bytes": 824,
+      "sha256": "d251b0cf5c1d49e75e7afcc8468739252c0c683d830b0beba6ecac13034e8186"
+    },
+    "evaluation_results/adaptive_20/E03_20260812/case_metrics.csv": {
+      "bytes": 6894,
+      "sha256": "49aa88cefb3a60cc59d7ad72a49d676be574c04e8f26b361dc6dd91dc9090814"
+    },
+    "evaluation_results/adaptive_20/E03_20260812/execution_log.md": {
+      "bytes": 1318,
+      "sha256": "99ed8dc75a396c4d752ca78a1e926885c7678b39c07aee6367f3c0ec3239780e"
+    },
+    "evaluation_results/adaptive_20/E03_20260812/failure_mechanism.json": {
+      "bytes": 1214,
+      "sha256": "ed6ee004a831b1f1381594a259e2e743dd13f0c941b0f49cf3f6b50f11e83d63"
+    },
+    "evaluation_results/adaptive_20/E03_20260812/failure_mechanism.md": {
+      "bytes": 1291,
+      "sha256": "129243fe30a3408195ad3d6c3d3d27f55cdbf0aa88f67174ecec625044bbd050"
+    },
+    "evaluation_results/adaptive_20/E03_20260812/failure_mechanism_cases.csv": {
+      "bytes": 6114,
+      "sha256": "7865ed64eb578476ccb5e4d34dd3eb13405e7ace6debc86c7606eaf37f0218e0"
+    },
+    "evaluation_results/adaptive_20/E03_20260812/vllm.log": {
+      "bytes": 140369,
+      "sha256": "d296ff902e03e80953cbd618f2bb21c43616afbcd142fad263f58a8376bcf867"
+    }
+  },
+  "internal_holdout_used": false,
+  "test_split_used": false
+}

@@ -1,0 +1,229 @@
+{
+  "experiment_id": "E01",
+  "source_log": "evaluation_results/adaptive_20/E01_20260812/adaptive_ig_e01/generation.log",
+  "cases": 20,
+  "traces": 120,
+  "current_rule": {
+    "min_questions": 3,
+    "confidence_threshold": 0.85,
+    "best_information_gain_below": 0.02,
+    "eligible_cases": 0,
+    "eligible_ids": []
+  },
+  "per_turn": {
+    "1": {
+      "questions_observed_before_selection": 0,
+      "confidence_median": 0.36693548387096775,
+      "confidence_q25": 0.36693548387096775,
+      "confidence_q75": 0.36693548387096775,
+      "confidence_max": 0.36693548387096775,
+      "best_ig_median": 0.16075194378760704,
+      "best_ig_q25": 0.16075194378760704,
+      "best_ig_q75": 0.16075194378760704,
+      "best_ig_min": 0.16075194378760704,
+      "selected_topics": {
+        "depression": 20
+      }
+    },
+    "2": {
+      "questions_observed_before_selection": 1,
+      "confidence_median": 0.5899506981698789,
+      "confidence_q25": 0.5899506981698789,
+      "confidence_q75": 0.5899506981698789,
+      "confidence_max": 0.5899506981698789,
+      "best_ig_median": 0.0884340373974033,
+      "best_ig_q25": 0.0884340373974033,
+      "best_ig_q75": 0.0884340373974033,
+      "best_ig_min": 0.0884340373974033,
+      "selected_topics": {
+        "anxiety": 20
+      }
+    },
+    "3": {
+      "questions_observed_before_selection": 2,
+      "confidence_median": 0.6715213387379645,
+      "confidence_q25": 0.3340578539951553,
+      "confidence_q75": 0.6715213387379645,
+      "confidence_max": 0.6715213387379645,
+      "best_ig_median": 0.06129283764550575,
+      "best_ig_q25": 0.06129283764550575,
+      "best_ig_q75": 0.08413348045354807,
+      "best_ig_min": 0.050249580074340106,
+      "selected_topics": {
+        "compulsion": 12,
+        "psychosis": 8
+      }
+    },
+    "4": {
+      "questions_observed_before_selection": 3,
+      "confidence_median": 0.5087465936743513,
+      "confidence_q25": 0.36361756012849666,
+      "confidence_q75": 0.6972348440050122,
+      "confidence_max": 0.6972348440050122,
+      "best_ig_median": 0.052010846735016436,
+      "best_ig_q25": 0.051436172785941925,
+      "best_ig_q75": 0.058041059482686785,
+      "best_ig_min": 0.03511004523535277,
+      "selected_topics": {
+        "compulsion": 7,
+        "mania": 1,
+        "psychosis": 12
+      }
+    },
+    "5": {
+      "questions_observed_before_selection": 4,
+      "confidence_median": 0.45418600642604945,
+      "confidence_q25": 0.3725843811103387,
+      "confidence_q75": 0.6219438863400291,
+      "confidence_max": 0.7272385408341513,
+      "best_ig_median": 0.028690175345126967,
+      "best_ig_q25": 0.020315423691771528,
+      "best_ig_q75": 0.03617838907850279,
+      "best_ig_min": 0.01669004562263976,
+      "selected_topics": {
+        "course_history": 3,
+        "mania": 4,
+        "risk": 10,
+        "somatic": 3
+      }
+    },
+    "6": {
+      "questions_observed_before_selection": 5,
+      "confidence_median": 0.4376798972106244,
+      "confidence_q25": 0.38392075087066674,
+      "confidence_q75": 0.5272258591735608,
+      "confidence_max": 0.7510956249764038,
+      "best_ig_median": 0.023636875324099194,
+      "best_ig_q25": 0.016539904840294384,
+      "best_ig_q75": 0.030095933768399252,
+      "best_ig_min": 0.01392995713727907,
+      "selected_topics": {
+        "compulsion": 1,
+        "course_history": 2,
+        "mania": 3,
+        "somatic": 14
+      }
+    }
+  },
+  "counterfactual_threshold_grid": {
+    "confidence=0.60,ig<0.01": {
+      "mean_questions_counterfactual": 6.0,
+      "stopped_cases": 0,
+      "stopped_ids": []
+    },
+    "confidence=0.60,ig<0.02": {
+      "mean_questions_counterfactual": 5.5,
+      "stopped_cases": 5,
+      "stopped_ids": [
+        "301219386",
+        "364202902",
+        "320309899",
+        "326177305",
+        "344699340"
+      ]
+    },
+    "confidence=0.60,ig<0.03": {
+      "mean_questions_counterfactual": 5.5,
+      "stopped_cases": 5,
+      "stopped_ids": [
+        "301219386",
+        "364202902",
+        "320309899",
+        "326177305",
+        "344699340"
+      ]
+    },
+    "confidence=0.60,ig<0.05": {
+      "mean_questions_counterfactual": 5.5,
+      "stopped_cases": 5,
+      "stopped_ids": [
+        "301219386",
+        "364202902",
+        "320309899",
+        "326177305",
+        "344699340"
+      ]
+    },
+    "confidence=0.70,ig<0.01": {
+      "mean_questions_counterfactual": 6.0,
+      "stopped_cases": 0,
+      "stopped_ids": []
+    },
+    "confidence=0.70,ig<0.02": {
+      "mean_questions_counterfactual": 5.5,
+      "stopped_cases": 5,
+      "stopped_ids": [
+        "301219386",
+        "364202902",
+        "320309899",
+        "326177305",
+        "344699340"
+      ]
+    },
+    "confidence=0.70,ig<0.03": {
+      "mean_questions_counterfactual": 5.5,
+      "stopped_cases": 5,
+      "stopped_ids": [
+        "301219386",
+        "364202902",
+        "320309899",
+        "326177305",
+        "344699340"
+      ]
+    },
+    "confidence=0.70,ig<0.05": {
+      "mean_questions_counterfactual": 5.5,
+      "stopped_cases": 5,
+      "stopped_ids": [
+        "301219386",
+        "364202902",
+        "320309899",
+        "326177305",
+        "344699340"
+      ]
+    },
+    "confidence=0.80,ig<0.01": {
+      "mean_questions_counterfactual": 6.0,
+      "stopped_cases": 0,
+      "stopped_ids": []
+    },
+    "confidence=0.80,ig<0.02": {
+      "mean_questions_counterfactual": 6.0,
+      "stopped_cases": 0,
+      "stopped_ids": []
+    },
+    "confidence=0.80,ig<0.03": {
+      "mean_questions_counterfactual": 6.0,
+      "stopped_cases": 0,
+      "stopped_ids": []
+    },
+    "confidence=0.80,ig<0.05": {
+      "mean_questions_counterfactual": 6.0,
+      "stopped_cases": 0,
+      "stopped_ids": []
+    },
+    "confidence=0.85,ig<0.01": {
+      "mean_questions_counterfactual": 6.0,
+      "stopped_cases": 0,
+      "stopped_ids": []
+    },
+    "confidence=0.85,ig<0.02": {
+      "mean_questions_counterfactual": 6.0,
+      "stopped_cases": 0,
+      "stopped_ids": []
+    },
+    "confidence=0.85,ig<0.03": {
+      "mean_questions_counterfactual": 6.0,
+      "stopped_cases": 0,
+      "stopped_ids": []
+    },
+    "confidence=0.85,ig<0.05": {
+      "mean_questions_counterfactual": 6.0,
+      "stopped_cases": 0,
+      "stopped_ids": []
+    }
+  },
+  "warning": "The grid is descriptive development analysis, not a selected threshold and not diagnostic evidence.",
+  "internal_holdout_used": false,
+  "test_split_used": false
+}

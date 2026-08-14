@@ -1,0 +1,16 @@
+{
+  "experiment_id": "E02",
+  "date": "2026-08-12",
+  "timezone": "Asia/Shanghai",
+  "purpose": "deterministic verifier repeatability",
+  "experiment_seed": 20260812,
+  "model": "Qwen3-8B@127.0.0.1:9060",
+  "verifier_temperature_unchanged": 0.6,
+  "strategies": ["v2det", "adaptive_ig_e01"],
+  "repeats": 2,
+  "max_workers": 1,
+  "input_split": "E01 frozen 20-case development split",
+  "internal_holdout_used": false,
+  "test_split_used": false,
+  "success_criterion": "100% exact prediction agreement across repeats for every classification"
+}

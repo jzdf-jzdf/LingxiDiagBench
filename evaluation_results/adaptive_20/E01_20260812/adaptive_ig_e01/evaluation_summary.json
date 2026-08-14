@@ -1,0 +1,57 @@
+[
+  {
+    "timestamp": "2026-08-12T16:58:47.140384",
+    "doctor_version": "adaptive_ig_e01",
+    "model_name": "Qwen3-8B_127.0.0.1_9060",
+    "llm_judge": {
+      "metrics": {},
+      "overall_average": {}
+    },
+    "dynamic_verification": {
+      "2class": {
+        "total_samples": 3,
+        "accuracy": 0.6666666666666666,
+        "correct_count": 2,
+        "macro_precision": 0.3333333333333333,
+        "macro_recall": 0.5,
+        "macro_f1": 0.4,
+        "weighted_precision": 0.4444444444444444,
+        "weighted_recall": 0.6666666666666666,
+        "weighted_f1": 0.5333333333333333
+      },
+      "4class": {
+        "total_samples": 20,
+        "accuracy": 0.25,
+        "correct_count": 5,
+        "macro_precision": 0.3125,
+        "macro_recall": 0.296875,
+        "macro_f1": 0.17894736842105263,
+        "weighted_precision": 0.825,
+        "weighted_recall": 0.25,
+        "weighted_f1": 0.2926315789473684
+      },
+      "12class": {
+        "total_samples": 20,
+        "accuracy": 0.0,
+        "exact_match_accuracy": 0.0,
+        "exact_match_count": 0,
+        "sample_accuracy": 0.3,
+        "label_accuracy": 0.8125,
+        "top1_accuracy": 0.15,
+        "top1_correct": 3,
+        "top3_accuracy": 0.3,
+        "top3_correct": 6,
+        "hamming_accuracy": 0.15,
+        "macro_precision": 0.13042929292929292,
+        "macro_recall": 0.25,
+        "macro_f1": 0.12858220211161386,
+        "weighted_precision": 0.15651515151515152,
+        "weighted_recall": 0.3,
+        "weighted_f1": 0.15429864253393663,
+        "micro_precision": 0.16216216216216217,
+        "micro_recall": 0.3,
+        "micro_f1": 0.21052631578947367
+      }
+    }
+  }
+]

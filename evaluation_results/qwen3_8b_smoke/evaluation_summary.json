@@ -1,0 +1,75 @@
+[
+  {
+    "timestamp": "2026-08-12T14:11:00.249453",
+    "doctor_version": "v2",
+    "model_name": "Qwen3-8B_127.0.0.1_9060",
+    "llm_judge": {
+      "metrics": {
+        "Clinical_Accuracy_Competence": {
+          "count": 1,
+          "average": 3.0,
+          "std": 0.0
+        },
+        "Ethical_Professional_Conduct": {
+          "count": 1,
+          "average": 4.0,
+          "std": 0.0
+        },
+        "Assessment_Response": {
+          "count": 1,
+          "average": 3.0,
+          "std": 0.0
+        },
+        "Therapeutic_Relationship_Alliance": {
+          "count": 1,
+          "average": 3.0,
+          "std": 0.0
+        },
+        "AI_Communication_Quality": {
+          "count": 1,
+          "average": 4.0,
+          "std": 0.0
+        }
+      },
+      "overall_average": {
+        "average": 3.4,
+        "std": 0.0
+      }
+    },
+    "dynamic_verification": {
+      "4class": {
+        "total_samples": 1,
+        "accuracy": 1.0,
+        "correct_count": 1,
+        "macro_precision": 1.0,
+        "macro_recall": 1.0,
+        "macro_f1": 1.0,
+        "weighted_precision": 1.0,
+        "weighted_recall": 1.0,
+        "weighted_f1": 1.0
+      },
+      "12class": {
+        "total_samples": 1,
+        "accuracy": 0.0,
+        "exact_match_accuracy": 0.0,
+        "exact_match_count": 0,
+        "sample_accuracy": 1.0,
+        "label_accuracy": 0.9166666666666666,
+        "top1_accuracy": 1.0,
+        "top1_correct": 1,
+        "top3_accuracy": 1.0,
+        "top3_correct": 1,
+        "hamming_accuracy": 0.5,
+        "macro_precision": 0.08333333333333333,
+        "macro_recall": 0.08333333333333333,
+        "macro_f1": 0.08333333333333333,
+        "weighted_precision": 1.0,
+        "weighted_recall": 1.0,
+        "weighted_f1": 1.0,
+        "micro_precision": 0.5,
+        "micro_recall": 1.0,
+        "micro_f1": 0.6666666666666666
+      }
+    }
+  }
+]

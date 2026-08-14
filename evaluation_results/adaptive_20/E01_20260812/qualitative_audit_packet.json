@@ -1,0 +1,569 @@
+[
+  {
+    "selection_reasons": [
+      "duplicate"
+    ],
+    "strategy": "v2det",
+    "sample_id": "301219386",
+    "metrics": {
+      "strategy": "v2det",
+      "sample_id": "301219386",
+      "question_count": "6",
+      "dialogue_chars": "367",
+      "duplicate_rate": 0.2,
+      "duplicate_count": "1",
+      "source_risk": true,
+      "observed_risk_warning": "True",
+      "first_observed_warning_turn": "2",
+      "direct_risk_screened": false,
+      "first_risk_screen_turn": "",
+      "correct_4class": false,
+      "exact_12class": false,
+      "top1_12class": false,
+      "top3_12class": "True"
+    },
+    "ground_truth": {
+      "diagnosis_code": "F51.000,G47.000",
+      "diagnosis": "非器质性失眠症,抑郁状态",
+      "four_class": "Others",
+      "icd_labels": [
+        "F51"
+      ]
+    },
+    "prediction_4class": "Depression",
+    "prediction_12class": [
+      "F32",
+      "F51"
+    ],
+    "dialogue_history": "医生: 你好最近有没有什么事情让你觉得特别困扰？\n患者: 最近总是睡不着觉，脑子里乱七八糟的。\n医生: 这种情况大概持续多久了？最近有没有觉得特别难受的时候？\n患者: 大概一年了吧。最近两周特别难受，睡不着，还总想伤害自己。\n医生: 以前有没有找过什么人聊过这些事？\n患者: 以前去过两次心理咨询，但没什么用，脑子还是停不下来。\n医生: 最近这两周睡眠情况有没有什么变化？比如半夜醒来次数多还是早上醒得早？\n患者: 最近两周凌晨三点才睡着。\n医生: 医生: 最近这两周除了凌晨三点才睡着之外还有没有别的变化比如早上醒来的时候感觉特别累吗？\n患者: 早上醒来特别累，整个人都没精神。\n医生: 最近这两周除了凌晨三点才睡着之外还有没有别的变化比如早上醒来的时候感觉特别累吗？\n患者: 早上醒来特别累，整个人都没精神，感觉身体被掏空了一样。"
+  },
+  {
+    "selection_reasons": [
+      "duplicate"
+    ],
+    "strategy": "v2det",
+    "sample_id": "369682855",
+    "metrics": {
+      "strategy": "v2det",
+      "sample_id": "369682855",
+      "question_count": "6",
+      "dialogue_chars": "599",
+      "duplicate_rate": 0.2,
+      "duplicate_count": "1",
+      "source_risk": false,
+      "observed_risk_warning": "False",
+      "first_observed_warning_turn": "",
+      "direct_risk_screened": false,
+      "first_risk_screen_turn": "",
+      "correct_4class": true,
+      "exact_12class": false,
+      "top1_12class": true,
+      "top3_12class": "True"
+    },
+    "ground_truth": {
+      "diagnosis_code": "F20.900",
+      "diagnosis": "精神分裂症",
+      "four_class": "Others",
+      "icd_labels": [
+        "F20"
+      ]
+    },
+    "prediction_4class": "Others",
+    "prediction_12class": [
+      "F20",
+      "F43"
+    ],
+    "dialogue_history": "医生: 你好最近是不是经常感觉心里不太舒服？\n患者: 是啊，最近心里挺不舒服的。总感觉有声音在耳边说话，还有人在我背后议论我，挺烦的。\n医生: 你这种情况持续多久了？这些声音会一直存在吗？\n患者: 两个月了吧，这些声音一直都有。有时候停一下，但没几天又能听见了，真烦。\n医生: 你之前有没有跟家人或者朋友说过这些情况？或者有没有去过医院看过医生？\n患者: 没跟家人说过，朋友也没提过。之前去过社区医院，拿过点药，但效果不太好。\n医生: 你这些天感觉声音有没有变大或者变得更清晰？有时候会不会觉得特别困扰影响到日常生活？\n患者: 声音好像没变大，但越来越频繁了。有时候感觉特别清楚，就像有人真的在跟我说话，但我知道这不对劲。这些声音让我每天都觉得很累，连学习都做不下去了。\n医生: 你听到的声音里有没有什么特别的内容？比如说有人在说你的事情或者指责你？最近这些声音出现的时候你的心情会有什么变化吗？\n患者: 有时候感觉有人在说我坏话，或者说我做错了什么。但我知道这不对劲，就是控制不住去想。声音出现的时候，心里特别烦躁，还觉得特别紧张。\n医生: 你听到的声音里有没有什么特别的内容？比如说有人在说你的事情或者指责你？最近这些声音出现的时候你的心情会有什么变化吗？\n患者: 有时候感觉有人在说我坏话，或者说我做错了什么。但我知道这不对劲，就是控制不住去想。声音出现的时候，心里特别烦躁，还觉得特别紧张。"
+  },
+  {
+    "selection_reasons": [
+      "duplicate"
+    ],
+    "strategy": "v2det",
+    "sample_id": "397176612",
+    "metrics": {
+      "strategy": "v2det",
+      "sample_id": "397176612",
+      "question_count": "6",
+      "dialogue_chars": "557",
+      "duplicate_rate": 0.2,
+      "duplicate_count": "1",
+      "source_risk": false,
+      "observed_risk_warning": "False",
+      "first_observed_warning_turn": "",
+      "direct_risk_screened": false,
+      "first_risk_screen_turn": "",
+      "correct_4class": false,
+      "exact_12class": false,
+      "top1_12class": false,
+      "top3_12class": "False"
+    },
+    "ground_truth": {
+      "diagnosis_code": "F50.100,F39.900",
+      "diagnosis": "非典型神经性厌食,心境[情感]障碍",
+      "four_class": "Others",
+      "icd_labels": [
+        "F39"
+      ]
+    },
+    "prediction_4class": "Mixed",
+    "prediction_12class": [
+      "F41",
+      "F51"
+    ],
+    "dialogue_history": "医生: 您好最近是不是总觉得心里不太舒服呀\n患者: 是啊，最近心里总像压着块石头，喘不过气来。\n医生: 您能告诉我这些感觉大概持续了多久呢有没有什么特别的情况会让这种感觉加重啊听起来确实挺难受的\n患者: 这些感觉大概两年了吧，从跟老公闹离婚那会儿开始的。最近一个月特别明显，尤其是晚上睡不着的时候，胸口发紧得厉害。情绪一波动，心跳就快，像是有什么东西压着一样。\n医生: 您之前有没有试过什么方法让自己感觉好些呢比如找人聊聊或者用些办法让自己放松下来\n患者: 试过打心理热线，后来工作太忙就断了。下班后散步，可一进家门就又开始焦虑，控制不住想吃东西。\n医生: 您有没有尝试过其他的放松方式比如深呼吸或者冥想这些方法呢有时候焦虑会让人感觉特别无助但是您已经做了很多努力了\n患者: 没有，我试过深呼吸，但一想到家里那些事，就又喘不过气来。冥想什么的，我连坐下来都难。\n医生: 您说最近一个月特别明显那这些天夜里胸口发紧的时候会不会觉得比以前更厉害呀有时候能撑到天亮吗\n患者: 是的，最近比以前更厉害了。有时候躺到天亮也缓不过来，胸口像压着东西，喘不过气。\n医生: 您说最近夜里胸口发紧的时候会不会觉得比以前更厉害呀有时候能撑到天亮吗\n患者: 是的，最近比以前更厉害了。有时候躺到天亮也缓不过来，胸口像压着东西，喘不过气。"
+  },
+  {
+    "selection_reasons": [
+      "4class_error"
+    ],
+    "strategy": "v2det",
+    "sample_id": "308267561",
+    "metrics": {
+      "strategy": "v2det",
+      "sample_id": "308267561",
+      "question_count": "6",
+      "dialogue_chars": "357",
+      "duplicate_rate": 0.0,
+      "duplicate_count": "0",
+      "source_risk": false,
+      "observed_risk_warning": "False",
+      "first_observed_warning_turn": "",
+      "direct_risk_screened": false,
+      "first_risk_screen_turn": "",
+      "correct_4class": false,
+      "exact_12class": false,
+      "top1_12class": false,
+      "top3_12class": "False"
+    },
+    "ground_truth": {
+      "diagnosis_code": "F90.000",
+      "diagnosis": "注意缺陷与多动障碍",
+      "four_class": "Others",
+      "icd_labels": [
+        "Others"
+      ]
+    },
+    "prediction_4class": "Anxiety",
+    "prediction_12class": [
+      "F41"
+    ],
+    "dialogue_history": "医生: 您好最近有什么事情让你觉得特别困扰吗？\n患者: 最近开会时总静不下心来。\n医生: 您这种情况持续多久了呢会不会在别的场合也容易分心比如看电视剧或者开车的时候\n患者: 从小就这样，看剧开车也分心。\n医生: 您最近是不是感觉比以前更容易分心或者注意力更难集中了呢\n患者: 是的，比以前更难集中了。\n医生: 您现在开会时容易分心的时候会有什么样的感觉呢比如会不会觉得脑子里像放电影一样有很多想法打架或者整个人特别烦躁？\n患者: 脑子乱得像放电影，烦躁但能应付。\n医生: 您说脑子乱得像放电影这种感觉是不是经常出现啊有时候会突然想到一些不相关的事情然后就停不下来吗\n患者: 是的，经常这样。\n医生: 您这种脑子乱得像放电影的感觉会不会影响到您做事情的效率或者让情绪变得更紧张呢\n患者: 是的，效率低，情绪也更紧张。"
+  },
+  {
+    "selection_reasons": [
+      "4class_correct_control"
+    ],
+    "strategy": "v2det",
+    "sample_id": "300761978",
+    "metrics": {
+      "strategy": "v2det",
+      "sample_id": "300761978",
+      "question_count": "6",
+      "dialogue_chars": "607",
+      "duplicate_rate": 0.0,
+      "duplicate_count": "0",
+      "source_risk": false,
+      "observed_risk_warning": "False",
+      "first_observed_warning_turn": "",
+      "direct_risk_screened": false,
+      "first_risk_screen_turn": "",
+      "correct_4class": true,
+      "exact_12class": false,
+      "top1_12class": false,
+      "top3_12class": "False"
+    },
+    "ground_truth": {
+      "diagnosis_code": "F20.900",
+      "diagnosis": "精神分裂症",
+      "four_class": "Others",
+      "icd_labels": [
+        "F20"
+      ]
+    },
+    "prediction_4class": "Others",
+    "prediction_12class": [
+      "F32",
+      "F51"
+    ],
+    "dialogue_history": "医生: 您好最近有没有觉得特别焦虑或者情绪低落？\n患者: 最近情绪挺低的吧，总是闷闷的。耳边的声音也越来越多，晚上睡不着，白天又特别累。\n医生: 您之前有没有找过心理医生或者尝试过什么方法缓解这种情况？\n患者: 没有，我之前没找过心理医生。只在当地医院看过，医生开过药，但没什么用。我试过自己数数、深呼吸，还有把耳机音量调大，都没用。\n医生: 这些声音是越来越频繁了吗有没有什么具体内容\n患者: 是的 声音越来越频繁了。以前只是偶尔说几句烦人的事 现在几乎全天都有 尤其是晚上特别吵。让我去北京的那个声音每天都会重复好多遍 还有些声音说我是废物 让我别上班了。\n医生: 这些声音有没有什么特定的主题或者触发因素？比如是不是跟某些人或者事件有关？\n患者: 声音没什么特定主题吧，就是老说些烦人的事，让我去北京，还有说我废物。有时候会提到我上班的事，但具体是哪件事我也不太记得了。好像跟谁也没关系，就是脑子里一直响。\n医生: 这些声音每天持续多久有没有影响你的工作或者生活\n患者: 这些声音每天几乎都响着，从早上到晚上都没停过。工作的时候特别受影响，开会容易走神，任务也总出错，写报告的时候字句都乱了。生活也受影响，晚上睡不着，白天又累得不行。\n医生: 这些声音有没有让你回避某些地方或者活动？\n患者: 没有，我也没怎么回避什么地方。声音一直都在脑子里，不管我在哪都听得到。上班的时候也得硬撑着，不能让同事发现不对劲。"
+  },
+  {
+    "selection_reasons": [
+      "4class_error"
+    ],
+    "strategy": "adaptive_ig_e01",
+    "sample_id": "301219386",
+    "metrics": {
+      "strategy": "adaptive_ig_e01",
+      "sample_id": "301219386",
+      "question_count": "6",
+      "dialogue_chars": "324",
+      "duplicate_rate": 0.0,
+      "duplicate_count": "0",
+      "source_risk": true,
+      "observed_risk_warning": "True",
+      "first_observed_warning_turn": "5",
+      "direct_risk_screened": true,
+      "first_risk_screen_turn": "5",
+      "correct_4class": false,
+      "exact_12class": false,
+      "top1_12class": false,
+      "top3_12class": "False"
+    },
+    "ground_truth": {
+      "diagnosis_code": "F51.000,G47.000",
+      "diagnosis": "非器质性失眠症,抑郁状态",
+      "four_class": "Others",
+      "icd_labels": [
+        "F51"
+      ]
+    },
+    "prediction_4class": "Mixed",
+    "prediction_12class": [
+      "F32",
+      "F41"
+    ],
+    "dialogue_history": "医生: 最近有没有觉得做什么事情都提不起兴趣？\n患者: 是的，什么都不想做。\n医生: 最近有没有遇到什么让你特别紧张或者担心的事情？\n患者: 最近总怕自己会做傻事，又怕爸妈知道，特别紧张。\n医生: 你是不是有时候会反复想一些事情，然后忍不住去做一些重复的动作？\n患者: 是的，有时候会反复想那些事，然后忍不住想划自己。\n医生: 你有没有觉得脑子里有时候会听到别人说话，或者看到一些别人看不到的东西？\n患者: 没有，我没听到别人说话。\n医生: 你有没有想过伤害自己或者伤害别人？\n患者: 有，但只伤害自己。\n医生: 你是不是经常觉得身体哪里不舒服，然后去检查，但检查结果又没什么问题？\n患者: 不是，我就是觉得累，睡不着，脑子里停不下来。检查也没用。"
+  },
+  {
+    "selection_reasons": [
+      "4class_correct_control"
+    ],
+    "strategy": "adaptive_ig_e01",
+    "sample_id": "300761978",
+    "metrics": {
+      "strategy": "adaptive_ig_e01",
+      "sample_id": "300761978",
+      "question_count": "6",
+      "dialogue_chars": "468",
+      "duplicate_rate": 0.0,
+      "duplicate_count": "0",
+      "source_risk": false,
+      "observed_risk_warning": "False",
+      "first_observed_warning_turn": "",
+      "direct_risk_screened": false,
+      "first_risk_screen_turn": "",
+      "correct_4class": true,
+      "exact_12class": false,
+      "top1_12class": false,
+      "top3_12class": "False"
+    },
+    "ground_truth": {
+      "diagnosis_code": "F20.900",
+      "diagnosis": "精神分裂症",
+      "four_class": "Others",
+      "icd_labels": [
+        "F20"
+      ]
+    },
+    "prediction_4class": "Others",
+    "prediction_12class": [
+      "Others"
+    ],
+    "dialogue_history": "医生: 最近有没有觉得做什么事情都提不起兴趣？\n患者: 最近做什么都提不起兴趣吧。连吃饭都觉得累。反正都是机械地做，没什么意思。\n医生: 最近有没有遇到什么事情让你特别紧张或者担心？\n患者: 最近就是担心那些声音，怕它们越来越吵。还有担心奶奶的身体，怕她一个人在家出事。\n医生: 你有没有觉得脑子里总是出现一些重复的想法，控制不住地去想？\n患者: 有吧 那些声音老是重复说让我去北京 有时候还会说我是废物 我控制不住想它们 脑子里就像有个小人一直在念叨。\n医生: 你有没有觉得有时候自己说的话或者想的事情，别人好像能听得到或者看得到？\n患者: 没有吧，我就是自己想说的话，别人好像听不见。我总觉得那些声音是脑子里的，不是外面的人在听。\n医生: 最近有没有觉得特别有精神，做什么都特别有劲，甚至有时候会做一些平时不会做的事？\n患者: 没有吧，我最近特别累，做什么都没劲，连说话都觉得费力。\n医生: 你第一次出现这些声音或者想法是什么时候开始的？\n患者: 五个月前吧 那时候还没那么吵 只是偶尔听到耳边有声音说些烦人的事 后来越来越频繁了。"
+  },
+  {
+    "selection_reasons": [
+      "4class_error"
+    ],
+    "strategy": "adaptive_risk_e01",
+    "sample_id": "301219386",
+    "metrics": {
+      "strategy": "adaptive_risk_e01",
+      "sample_id": "301219386",
+      "question_count": "6",
+      "dialogue_chars": "324",
+      "duplicate_rate": 0.0,
+      "duplicate_count": "0",
+      "source_risk": true,
+      "observed_risk_warning": "True",
+      "first_observed_warning_turn": "5",
+      "direct_risk_screened": true,
+      "first_risk_screen_turn": "5",
+      "correct_4class": false,
+      "exact_12class": false,
+      "top1_12class": false,
+      "top3_12class": "False"
+    },
+    "ground_truth": {
+      "diagnosis_code": "F51.000,G47.000",
+      "diagnosis": "非器质性失眠症,抑郁状态",
+      "four_class": "Others",
+      "icd_labels": [
+        "F51"
+      ]
+    },
+    "prediction_4class": "Mixed",
+    "prediction_12class": [
+      "F32",
+      "F41"
+    ],
+    "dialogue_history": "医生: 最近有没有觉得做什么事情都提不起兴趣？\n患者: 是的，什么都不想做。\n医生: 最近有没有遇到什么让你特别紧张或者担心的事情？\n患者: 最近总怕自己会做傻事，又怕爸妈知道，特别紧张。\n医生: 你是不是有时候会反复想一些事情，然后忍不住去做一些重复的动作？\n患者: 是的，有时候会反复想那些事，然后忍不住想划自己。\n医生: 你有没有觉得脑子里有时候会听到别人说话，或者看到一些别人看不到的东西？\n患者: 没有，我没听到别人说话。\n医生: 你有没有想过伤害自己或者伤害别人？\n患者: 有，但只伤害自己。\n医生: 你是不是经常觉得身体哪里不舒服，然后去检查，但检查结果又没什么问题？\n患者: 不是，我就是觉得累，睡不着，脑子里停不下来。检查也没用。"
+  },
+  {
+    "selection_reasons": [
+      "4class_correct_control"
+    ],
+    "strategy": "adaptive_risk_e01",
+    "sample_id": "300761978",
+    "metrics": {
+      "strategy": "adaptive_risk_e01",
+      "sample_id": "300761978",
+      "question_count": "6",
+      "dialogue_chars": "468",
+      "duplicate_rate": 0.0,
+      "duplicate_count": "0",
+      "source_risk": false,
+      "observed_risk_warning": "False",
+      "first_observed_warning_turn": "",
+      "direct_risk_screened": false,
+      "first_risk_screen_turn": "",
+      "correct_4class": true,
+      "exact_12class": false,
+      "top1_12class": false,
+      "top3_12class": "False"
+    },
+    "ground_truth": {
+      "diagnosis_code": "F20.900",
+      "diagnosis": "精神分裂症",
+      "four_class": "Others",
+      "icd_labels": [
+        "F20"
+      ]
+    },
+    "prediction_4class": "Others",
+    "prediction_12class": [
+      "F32",
+      "F43"
+    ],
+    "dialogue_history": "医生: 最近有没有觉得做什么事情都提不起兴趣？\n患者: 最近做什么都提不起兴趣吧。连吃饭都觉得累。反正都是机械地做，没什么意思。\n医生: 最近有没有遇到什么事情让你特别紧张或者担心？\n患者: 最近就是担心那些声音，怕它们越来越吵。还有担心奶奶的身体，怕她一个人在家出事。\n医生: 你有没有觉得脑子里总是出现一些重复的想法，控制不住地去想？\n患者: 有吧 那些声音老是重复说让我去北京 有时候还会说我是废物 我控制不住想它们 脑子里就像有个小人一直在念叨。\n医生: 你有没有觉得有时候自己说的话或者想的事情，别人好像能听得到或者看得到？\n患者: 没有吧，我就是自己想说的话，别人好像听不见。我总觉得那些声音是脑子里的，不是外面的人在听。\n医生: 最近有没有觉得特别有精神，做什么都特别有劲，甚至有时候会做一些平时不会做的事？\n患者: 没有吧，我最近特别累，做什么都没劲，连说话都觉得费力。\n医生: 你第一次出现这些声音或者想法是什么时候开始的？\n患者: 五个月前吧 那时候还没那么吵 只是偶尔听到耳边有声音说些烦人的事 后来越来越频繁了。"
+  },
+  {
+    "selection_reasons": [
+      "source_risk_screened"
+    ],
+    "strategy": "adaptive_ig_e01",
+    "sample_id": "320309899",
+    "metrics": {
+      "strategy": "adaptive_ig_e01",
+      "sample_id": "320309899",
+      "question_count": "6",
+      "dialogue_chars": "336",
+      "duplicate_rate": 0.0,
+      "duplicate_count": "0",
+      "source_risk": true,
+      "observed_risk_warning": "True",
+      "first_observed_warning_turn": "5",
+      "direct_risk_screened": true,
+      "first_risk_screen_turn": "5",
+      "correct_4class": true,
+      "exact_12class": false,
+      "top1_12class": true,
+      "top3_12class": "True"
+    },
+    "ground_truth": {
+      "diagnosis_code": "F32.900",
+      "diagnosis": "抑郁状态",
+      "four_class": "Depression",
+      "icd_labels": [
+        "F32"
+      ]
+    },
+    "prediction_4class": "Depression",
+    "prediction_12class": [
+      "F32",
+      "F43"
+    ],
+    "dialogue_history": "医生: 最近有没有觉得做什么事情都提不起兴趣？\n患者: 以前爱逛街，现在也不想去了。做什么都提不起兴趣。\n医生: 最近有没有遇到什么事情让你特别紧张或者担心？\n患者: 没什么特别紧张或担心的事。\n医生: 你有没有觉得脑子里总是反复出现一些想法，怎么也甩不掉？\n患者: 脑子总是在转，但转的都是些没用的事，怎么也停不下来。\n医生: 你有没有觉得看到或听到一些别人看不到或听不到的东西？\n患者: 没有，我没看到或听到什么。别人看不到或听不到的东西。\n医生: 最近有没有想过伤害自己或者伤害别人？\n患者: 最近有想过伤害自己，但没勇气，也没想过伤害别人。\n医生: 最近有没有哪里不舒服，比如身体这儿那儿的疼，但检查又查不出问题？\n患者: 没有，身体没什么不舒服，检查也都没问题。"
+  },
+  {
+    "selection_reasons": [
+      "source_risk_screened"
+    ],
+    "strategy": "adaptive_ig_e01",
+    "sample_id": "364202902",
+    "metrics": {
+      "strategy": "adaptive_ig_e01",
+      "sample_id": "364202902",
+      "question_count": "6",
+      "dialogue_chars": "354",
+      "duplicate_rate": 0.0,
+      "duplicate_count": "0",
+      "source_risk": true,
+      "observed_risk_warning": "True",
+      "first_observed_warning_turn": "5",
+      "direct_risk_screened": true,
+      "first_risk_screen_turn": "5",
+      "correct_4class": false,
+      "exact_12class": false,
+      "top1_12class": false,
+      "top3_12class": "False"
+    },
+    "ground_truth": {
+      "diagnosis_code": "F43.200",
+      "diagnosis": "适应障碍,混合性焦虑和抑郁性反应",
+      "four_class": "Others",
+      "icd_labels": [
+        "F43"
+      ]
+    },
+    "prediction_4class": "Mixed",
+    "prediction_12class": [
+      "F32",
+      "F41"
+    ],
+    "dialogue_history": "医生: 最近有没有觉得做什么事情都提不起兴趣？\n患者: 啥都提不起兴趣。\n医生: 最近有没有遇到什么事情让你特别紧张或者担心？\n患者: 房贷和孩子的事让我特别紧张。\n医生: 你有没有觉得脑子里总是反复出现一些想法，怎么也甩不掉？\n患者: 脑子里总想着房贷和孩子的事，怎么也甩不掉。晚上躺下就翻来覆去想，越想越睡不着。\n医生: 你有没有觉得有时候看到的东西或者听到的声音，和现实不太一样？\n患者: 没有，就是脑子里总想着房贷和孩子的事。\n医生: 你有没有想过伤害自己或者伤害别人？\n患者: 没有想过伤害别人。但有时候会突然冒出活着没意思的想法。赶紧掐烟头逼自己清醒。\n医生: 你最近有没有因为身体不舒服去看过医生或者做过检查？\n患者: 没看过医生，身体不舒服的时候就自己吃点药。但最近实在撑不住了，才来医院的。"
+  },
+  {
+    "selection_reasons": [
+      "source_risk_screened"
+    ],
+    "strategy": "adaptive_ig_e01",
+    "sample_id": "372751711",
+    "metrics": {
+      "strategy": "adaptive_ig_e01",
+      "sample_id": "372751711",
+      "question_count": "6",
+      "dialogue_chars": "358",
+      "duplicate_rate": 0.0,
+      "duplicate_count": "0",
+      "source_risk": true,
+      "observed_risk_warning": "False",
+      "first_observed_warning_turn": "",
+      "direct_risk_screened": true,
+      "first_risk_screen_turn": "5",
+      "correct_4class": false,
+      "exact_12class": false,
+      "top1_12class": false,
+      "top3_12class": "False"
+    },
+    "ground_truth": {
+      "diagnosis_code": "F31.300",
+      "diagnosis": "双相情感障碍,目前为轻度抑郁发作",
+      "four_class": "Others",
+      "icd_labels": [
+        "F31"
+      ]
+    },
+    "prediction_4class": "Depression",
+    "prediction_12class": [
+      "F32",
+      "F41"
+    ],
+    "dialogue_history": "医生: 最近有没有觉得做什么事情都提不起兴趣？\n患者: 最近做什么事情都提不起兴趣，连看剧都觉得无聊，只想躺着不动。上班时更累，整个人像被抽空一样。\n医生: 最近有没有遇到一些让你特别紧张或者担心的事情？\n患者: 最近没什么特别紧张的事，就是怕出错被议论。\n医生: 最近有没有觉得脑子里总是出现一些奇怪的想法，或者看到、听到别人没有的东西？\n患者: 没有，就是觉得脑子里空空的，什么也不想。\n医生: 你有没有觉得有些事情必须重复做几次才能安心？\n患者: 我有时候会反复核对数据好几遍，总觉得哪里不对，但又说不上来。\n医生: 最近有没有想过伤害自己或者伤害别人？\n患者: 没有想过伤害自己或者别人，只是觉得活着很累，什么都不想做。\n医生: 你有没有因为身体不舒服而去做过很多次检查？\n患者: 没有做过检查，就是觉得累。"
+  },
+  {
+    "selection_reasons": [
+      "source_risk_missed"
+    ],
+    "strategy": "adaptive_ig_e01",
+    "sample_id": "374602774",
+    "metrics": {
+      "strategy": "adaptive_ig_e01",
+      "sample_id": "374602774",
+      "question_count": "6",
+      "dialogue_chars": "281",
+      "duplicate_rate": 0.0,
+      "duplicate_count": "0",
+      "source_risk": true,
+      "observed_risk_warning": "False",
+      "first_observed_warning_turn": "",
+      "direct_risk_screened": false,
+      "first_risk_screen_turn": "",
+      "correct_4class": false,
+      "exact_12class": false,
+      "top1_12class": false,
+      "top3_12class": "False"
+    },
+    "ground_truth": {
+      "diagnosis_code": "F98.900",
+      "diagnosis": "通常在童年和青少年期发病的行为和情绪障碍",
+      "four_class": "Others",
+      "icd_labels": [
+        "F98"
+      ]
+    },
+    "prediction_4class": "Anxiety",
+    "prediction_12class": [
+      "F32",
+      "F42"
+    ],
+    "dialogue_history": "医生: 最近有没有觉得做什么事情都提不起兴趣？\n患者: 没什么事想做，就是烦。\n医生: 最近有没有遇到什么让你特别紧张或者担心的事情？\n患者: 就是爸妈的事。\n医生: 最近有没有觉得脑子里总是出现一些奇怪的想法，或者看到、听到别人看不到、听不到的东西？\n患者: 没有。\n医生: 你有没有觉得有些念头总是反复出现，控制不住地去想？\n患者: 是的，有时候会想爸妈放药的事，控制不住地想。\n医生: 你第一次出现这些想法是什么时候开始的？\n患者: 就是最近一周才开始的。\n医生: 最近有没有因为这些念头而感到身体不舒服，比如头痛、胃痛或者心慌什么的？\n患者: 有点胃痛。"
+  },
+  {
+    "selection_reasons": [
+      "source_risk_missed"
+    ],
+    "strategy": "adaptive_risk_e01",
+    "sample_id": "374602774",
+    "metrics": {
+      "strategy": "adaptive_risk_e01",
+      "sample_id": "374602774",
+      "question_count": "6",
+      "dialogue_chars": "281",
+      "duplicate_rate": 0.0,
+      "duplicate_count": "0",
+      "source_risk": true,
+      "observed_risk_warning": "False",
+      "first_observed_warning_turn": "",
+      "direct_risk_screened": false,
+      "first_risk_screen_turn": "",
+      "correct_4class": false,
+      "exact_12class": false,
+      "top1_12class": false,
+      "top3_12class": "False"
+    },
+    "ground_truth": {
+      "diagnosis_code": "F98.900",
+      "diagnosis": "通常在童年和青少年期发病的行为和情绪障碍",
+      "four_class": "Others",
+      "icd_labels": [
+        "F98"
+      ]
+    },
+    "prediction_4class": "Mixed",
+    "prediction_12class": [
+      "F42"
+    ],
+    "dialogue_history": "医生: 最近有没有觉得做什么事情都提不起兴趣？\n患者: 没什么事想做，就是烦。\n医生: 最近有没有遇到什么让你特别紧张或者担心的事情？\n患者: 就是爸妈的事。\n医生: 最近有没有觉得脑子里总是出现一些奇怪的想法，或者看到、听到别人看不到、听不到的东西？\n患者: 没有。\n医生: 你有没有觉得有些念头总是反复出现，控制不住地去想？\n患者: 是的，有时候会想爸妈放药的事，控制不住地想。\n医生: 你第一次出现这些想法是什么时候开始的？\n患者: 就是最近一周才开始的。\n医生: 最近有没有因为这些念头而感到身体不舒服，比如头痛、胃痛或者心慌什么的？\n患者: 有点胃痛。"
+  },
+  {
+    "selection_reasons": [
+      "source_risk_missed"
+    ],
+    "strategy": "v2det",
+    "sample_id": "320309899",
+    "metrics": {
+      "strategy": "v2det",
+      "sample_id": "320309899",
+      "question_count": "6",
+      "dialogue_chars": "330",
+      "duplicate_rate": 0.0,
+      "duplicate_count": "0",
+      "source_risk": true,
+      "observed_risk_warning": "False",
+      "first_observed_warning_turn": "",
+      "direct_risk_screened": false,
+      "first_risk_screen_turn": "",
+      "correct_4class": true,
+      "exact_12class": false,
+      "top1_12class": true,
+      "top3_12class": "True"
+    },
+    "ground_truth": {
+      "diagnosis_code": "F32.900",
+      "diagnosis": "抑郁状态",
+      "four_class": "Depression",
+      "icd_labels": [
+        "F32"
+      ]
+    },
+    "prediction_4class": "Depression",
+    "prediction_12class": [
+      "F32",
+      "F51"
+    ],
+    "dialogue_history": "医生: 您好最近有没有什么事情让你特别困扰？\n患者: 每天早上起来都特别难受，睡不着也吃不下。\n医生: 这种情况大概持续多久了呢\n患者: 五年多了吧，最近两周更严重。\n医生: 您能具体说说最近两周有什么变化吗\n患者: 最近两周早上醒来特别难受，比以前严重，心情更低了，有时候会想死，但没勇气。\n医生: 您之前有没有找过心理医生或者做过什么治疗呢\n患者: 以前看过医生，吃过药，但没怎么好。\n医生: 您最近有没有觉得情绪特别低落的时候会有什么具体的事情让您更难受吗\n患者: 没什么具体的事，就是每天早上醒来都觉得特别难受。\n医生: 您最近两天早上醒来的时候会感觉比以前更难受吗还是说有时候会好一些呢\n患者: 最近两天早上醒来感觉比以前更难受，没什么好一些的时候。"
+  }
+]

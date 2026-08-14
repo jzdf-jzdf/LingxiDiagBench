@@ -1,0 +1,16 @@
+{
+  "experiment_id": "E02b",
+  "date": "2026-08-12",
+  "timezone": "Asia/Shanghai",
+  "purpose": "greedy verifier repeatability after seeded sampling failed",
+  "experiment_seed": 20260812,
+  "model": "Qwen3-8B@127.0.0.1:9060",
+  "verifier_temperature": 0.0,
+  "verifier_max_tokens": 4096,
+  "strategies": ["v2det", "adaptive_ig_e01"],
+  "repeats": 2,
+  "max_workers": 1,
+  "internal_holdout_used": false,
+  "test_split_used": false,
+  "success_criterion": "100% exact prediction agreement across repeats for every classification"
+}

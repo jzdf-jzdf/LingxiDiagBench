@@ -1,0 +1,61 @@
+{
+  "experiment_id": "E03b1",
+  "overall_pass": false,
+  "gate": {
+    "all_parse_valid": true,
+    "all_raw_evidence_grounded": false,
+    "all_consumed_positives_grounded": true,
+    "raw_state_agreement_100pct": true,
+    "canonical_state_agreement_100pct": false,
+    "positive_set_agreement_100pct": false,
+    "zero_canonicalizations": false,
+    "controls_correct_both_repeats": true,
+    "semantic_coverage_not_below_lexical": true,
+    "lexical_empty_recovery_at_least_4_of_6": true,
+    "mean_positive_topics_at_most_3": true,
+    "no_case_over_5_positive_topics": false
+  },
+  "secondary_non_gating": {
+    "raw_json_agreement": 31,
+    "raw_json_total": 35,
+    "rationale": "Evidence-span spelling is audit-only and is not consumed downstream; state maps and positive sets remain exact-agreement gates."
+  },
+  "counts": {
+    "items": 35,
+    "development": 20,
+    "controls": 15,
+    "parse_valid_both": 35,
+    "raw_grounded_both": 34,
+    "consumed_positive_grounded_both": 35,
+    "raw_json_agreement_secondary": 31,
+    "raw_state_agreement": 35,
+    "canonical_state_agreement": 34,
+    "positive_set_agreement": 34,
+    "canonicalizations_across_repeats": 1,
+    "control_correct_r1": 15,
+    "control_correct_r2": 15,
+    "lexical_coverage": 14,
+    "semantic_coverage": 18,
+    "lexical_empty": 6,
+    "lexical_empty_recovered": 5,
+    "mean_semantic_positive_topics": 2.35,
+    "cases_over_5_positive_topics": 2
+  },
+  "lexical_empty_ids": [
+    "dev_308267561",
+    "dev_320309899",
+    "dev_324767336",
+    "dev_344699340",
+    "dev_372751711",
+    "dev_374602774"
+  ],
+  "recovered_ids": [
+    "dev_308267561",
+    "dev_320309899",
+    "dev_324767336",
+    "dev_344699340",
+    "dev_372751711"
+  ],
+  "internal_holdout_used": false,
+  "test_split_used": false
+}

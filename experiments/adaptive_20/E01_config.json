@@ -1,0 +1,23 @@
+{
+  "experiment_id": "E01",
+  "status": "running",
+  "split": "validation",
+  "evaluation_file": "experiments/adaptive_20/evaluation_cases.json",
+  "policy_statistics": "experiments/adaptive_20/policy_stats.json",
+  "evaluation_samples": 20,
+  "statistics_samples": 980,
+  "sampling_seed": 42,
+  "experiment_seed": 20260812,
+  "strategies": ["v2det", "adaptive_ig", "adaptive_risk"],
+  "doctor_model": "Qwen3-8B@127.0.0.1:9060",
+  "patient_model": "Qwen3-8B@127.0.0.1:9060",
+  "patient_version": "v3det",
+  "verifier_model": "Qwen3-8B@127.0.0.1:9060",
+  "judge_enabled": false,
+  "max_turns": 6,
+  "max_workers": 1,
+  "vllm_version": "0.14.1",
+  "model_precision": "bfloat16",
+  "model_max_context": 20480,
+  "test_split_used": false
+}

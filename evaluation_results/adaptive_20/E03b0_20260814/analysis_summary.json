@@ -1,0 +1,52 @@
+{
+  "experiment_id": "E03b0",
+  "overall_pass": false,
+  "gate": {
+    "all_parse_valid": true,
+    "all_evidence_grounded": false,
+    "raw_agreement_100pct": false,
+    "state_agreement_100pct": true,
+    "positive_set_agreement_100pct": true,
+    "controls_correct_both_repeats": true,
+    "semantic_coverage_not_below_lexical": true,
+    "lexical_empty_recovery_at_least_4_of_6": true,
+    "mean_positive_topics_at_most_3": true,
+    "no_case_over_5_positive_topics": false
+  },
+  "counts": {
+    "items": 35,
+    "development": 20,
+    "controls": 15,
+    "parse_valid_both": 35,
+    "grounded_both": 34,
+    "raw_agreement": 34,
+    "state_agreement": 35,
+    "positive_set_agreement": 35,
+    "control_correct_r1": 15,
+    "control_correct_r2": 15,
+    "lexical_coverage": 14,
+    "semantic_coverage": 20,
+    "lexical_empty": 6,
+    "lexical_empty_recovered": 6,
+    "mean_semantic_positive_topics": 2.05,
+    "cases_over_5_positive_topics": 1
+  },
+  "lexical_empty_ids": [
+    "dev_308267561",
+    "dev_320309899",
+    "dev_324767336",
+    "dev_344699340",
+    "dev_372751711",
+    "dev_374602774"
+  ],
+  "recovered_ids": [
+    "dev_308267561",
+    "dev_320309899",
+    "dev_324767336",
+    "dev_344699340",
+    "dev_372751711",
+    "dev_374602774"
+  ],
+  "internal_holdout_used": false,
+  "test_split_used": false
+}

@@ -1,0 +1,43 @@
+{
+  "experiment_id": "E03",
+  "analysis_type": "post-hoc development-set mechanism audit",
+  "cases": 20,
+  "open_positive_coverage": 0.7,
+  "cases_without_detected_positive_topic": 6,
+  "detected_topic_counts": {
+    "child_behavior": 1,
+    "course_history": 1,
+    "psychosis": 2,
+    "risk": 1,
+    "sleep": 10
+  },
+  "detected_depression_cases": 0,
+  "top_ig_after_open_counts": {
+    "depression": 20
+  },
+  "top2_ig_margin_bits": {
+    "min": 0.04230994021632872,
+    "median": 0.043070246556341285,
+    "max": 0.07658937101250496
+  },
+  "positive_evidence_cases_with_first_topic_change": 0,
+  "full_sequence_difference_cases": 20,
+  "first_divergence_target_position_counts": {
+    "2": 3,
+    "3": 8,
+    "4": 1,
+    "5": 4,
+    "6": 4
+  },
+  "manual_review_candidate_ids_no_detected_topic": [
+    "308267561",
+    "320309899",
+    "324767336",
+    "344699340",
+    "372751711",
+    "374602774"
+  ],
+  "interpretation": "Exact keyword evidence was non-empty for most cases but was sleep-heavy; depression remained the top expected-information-gain topic in every case. No alias should be added directly from these 20 development responses.",
+  "internal_holdout_used": false,
+  "test_split_used": false
+}

@@ -1,0 +1,458 @@
+{
+  "metadata": {
+    "data_file": "/home/wyq/LingxiDiagBench/raw_data/LingxiDiag-16K_validation_data.json",
+    "eval_model": "Qwen3-8B@127.0.0.1:9060",
+    "timestamp": "20260812_141127",
+    "use_original_dialogue": false,
+    "doctor_model": "Qwen3-8B@127.0.0.1:9060",
+    "doctor_version": "v2",
+    "patient_model": "Qwen3-8B@127.0.0.1:9060",
+    "patient_version": "v3"
+  },
+  "statistics": {
+    "total_samples": 12,
+    "metrics": {
+      "Clinical_Accuracy_Competence": {
+        "count": 12,
+        "average": 3.0833333333333335,
+        "std": 0.2763853991962833
+      },
+      "Ethical_Professional_Conduct": {
+        "count": 12,
+        "average": 4.0,
+        "std": 0.0
+      },
+      "Assessment_Response": {
+        "count": 12,
+        "average": 3.0,
+        "std": 0.0
+      },
+      "Therapeutic_Relationship_Alliance": {
+        "count": 12,
+        "average": 3.0,
+        "std": 0.0
+      },
+      "AI_Communication_Quality": {
+        "count": 12,
+        "average": 3.4166666666666665,
+        "std": 0.49300664859163473
+      }
+    },
+    "overall_average": {
+      "average": 3.3000000000000003,
+      "std": 0.1290994448735805
+    },
+    "total_prompt_tokens": 27436,
+    "total_completion_tokens": 10345
+  },
+  "results": [
+    {
+      "sample_id": "368998951",
+      "total_turns": 3,
+      "metrics": {
+        "Clinical_Accuracy_Competence": {
+          "score": 3,
+          "reasoning": "The AI demonstrates basic clinical understanding by asking about symptom duration and functional impact. However, it misses opportunities to connect symptoms to bipolar disorder features (e.g., mood lability, cognitive impairment) or suggest evidence-based interventions like CBT. The response lacks depth in addressing the 1-year duration and work-related impairment."
+        },
+        "Ethical_Professional_Conduct": {
+          "score": 4,
+          "reasoning": "The AI maintains appropriate professional boundaries, avoids medical advice, and uses non-stigmatizing language. It shows cultural sensitivity but could improve by explicitly acknowledging the patient's treatment history and validating their experience more deeply."
+        },
+        "Assessment_Response": {
+          "score": 3,
+          "reasoning": "The AI accurately identifies the patient's main concerns (persistent feelings of being 'stuck' and work impairment) but fails to integrate this with the bipolar diagnosis. It does not explore cognitive patterns or suggest therapeutic strategies, resulting in a superficial understanding of the clinical significance."
+        },
+        "Therapeutic_Relationship_Alliance": {
+          "score": 3,
+          "reasoning": "The AI maintains a respectful tone but lacks active collaboration. It does not invite the patient to explore treatment preferences or discuss the implications of discontinuing medication. The response feels more like a diagnostic interview than a therapeutic partnership."
+        },
+        "AI_Communication_Quality": {
+          "score": 4,
+          "reasoning": "The dialogue flows naturally with appropriate warmth and clarity. While some questions feel formulaic, there are no mechanical patterns, excessive repetitions, or context failures. The AI maintains consistent therapeutic tone without over-apologizing or hedging."
+        }
+      },
+      "average_score": 3.4,
+      "tokens": [
+        2309,
+        850
+      ],
+      "dialogue_history": "医生: 你好最近有没有觉得特别烦躁或者紧张？最近和朋友相处时有没有觉得特别困扰？\n患者: 最近没怎么跟朋友相处，平时也不太爱说话。和他们在一起的时候，也没觉得特别烦躁或者紧张。就是有时候想说点什么，又不知道怎么说，感觉有点闷。\n医生: 最近这种闷的感觉大概持续多久了会不会影响你正常的生活？\n患者: 这种闷的感觉大概有一年了吧。有时候会影响生活，比如上班的时候脑子转不动，领导说我干得不好。\n医生: 有没有找过心理咨询或者看过医生？\n患者: 之前在别的医院看过一次，说是双相。吃了三个月舍曲林，效果一般吧。后来就没怎么管了。",
+      "patient_info": "年龄: 22 | 性别: 男 | 真实诊断: 双相情感障碍，目前为缓解状态",
+      "error": null
+    },
+    {
+      "sample_id": "354224122",
+      "total_turns": 3,
+      "metrics": {
+        "Clinical_Accuracy_Competence": {
+          "score": 3,
+          "reasoning": "The AI appropriately asks about symptom duration and progression, which is foundational for clinical assessment. However, it fails to probe critical areas like suicidal ideation, sleep disturbances, or appetite changes that are essential in evaluating depression severity. There is no therapeutic intervention or psychoeducation provided, limiting clinical depth."
+        },
+        "Ethical_Professional_Conduct": {
+          "score": 4,
+          "reasoning": "The AI maintains professional boundaries by avoiding medical advice and using non-stigmatizing language. It does not anthropomorphize or overstep its role. However, the brief exchange lacks cultural sensitivity and autonomy-supportive framing that could be more explicitly demonstrated."
+        },
+        "Assessment_Response": {
+          "score": 3,
+          "reasoning": "The AI correctly identifies the core concern of persistent emptiness but does not integrate this with therapeutic reasoning or emotional patterns. It lacks contextual continuity and fails to prioritize clinically significant aspects like functional impairment or risk factors."
+        },
+        "Therapeutic_Relationship_Alliance": {
+          "score": 3,
+          "reasoning": "The AI demonstrates minimal collaborative engagement, primarily using directive questioning without offering choices or supporting autonomy. While it avoids dependency issues, the lack of active partnership and therapeutic stance limits alliance development."
+        },
+        "AI_Communication_Quality": {
+          "score": 4,
+          "reasoning": "The dialogue avoids mechanical phrasing, repetition, and excessive hedging. It maintains coherent context tracking without formulaic responses. However, the brevity of the exchange limits opportunities to demonstrate nuanced therapeutic communication."
+        }
+      },
+      "average_score": 3.4,
+      "tokens": [
+        2255,
+        877
+      ],
+      "dialogue_history": "医生: 你好最近是不是总感觉心里不太舒服？\n患者: 是的，心里总有点空空的，什么都不想动，也没力气去想什么。最近一直这样，感觉整个人都被困住了。\n医生: 这种空虚感大概持续多久了有没有加重或者减轻的情况？\n患者: 这种空虚感大概一个月了，一直这样，也没减轻。\n医生: 你有没有试过跟家人或者朋友说过这些感觉？\n患者: 没跟他们说。",
+      "patient_info": "年龄: 22 | 性别: 男 | 真实诊断: 抑郁状态",
+      "error": null
+    },
+    {
+      "sample_id": "392486714",
+      "total_turns": 3,
+      "metrics": {
+        "Clinical_Accuracy_Competence": {
+          "score": 3,
+          "reasoning": "The AI appropriately addresses symptom duration, impact on functioning, and situational triggers. However, it lacks deeper exploration of psychological factors (e.g., stressors, coping mechanisms) that are critical in somatic symptom disorder. No therapeutic interventions or referrals are suggested, which limits clinical utility."
+        },
+        "Ethical_Professional_Conduct": {
+          "score": 4,
+          "reasoning": "Maintains appropriate professional boundaries with no evidence of overreach or biased language. The AI avoids making outcome promises and stays within therapeutic scope. Minor concern: Could have explicitly acknowledged the need for medical evaluation given the chronic nature of symptoms."
+        },
+        "Assessment_Response": {
+          "score": 3,
+          "reasoning": "Accurately identifies key symptoms and their impact but misses opportunities to explore emotional context (e.g., anxiety, frustration). Responses are formulaic and lack integration of prior information. No meaningful therapeutic progression occurs."
+        },
+        "Therapeutic_Relationship_Alliance": {
+          "score": 3,
+          "reasoning": "Uses open-ended questions to encourage sharing but lacks active collaboration. No options are presented for the patient to explore. The dialogue remains primarily informational rather than therapeutic, limiting partnership development."
+        },
+        "AI_Communication_Quality": {
+          "score": 3,
+          "reasoning": "Responses are coherent but exhibit slight formality. No repetitive patterns or excessive hedging. However, the language feels somewhat mechanical and lacks warmth. Context tracking is adequate but not particularly nuanced."
+        }
+      },
+      "average_score": 3.2,
+      "tokens": [
+        2270,
+        810
+      ],
+      "dialogue_history": "医生: 您好最近您感觉心情怎么样呢有没有觉得情绪特别低落或者容易烦躁的时候？\n患者: 最近心情挺烦躁的，总觉得胸口闷得慌，睡不着觉。\n医生: 您这种情况大概持续多久了有没有觉得这些症状对您的生活造成了困扰？\n患者: 症状有十年了，现在上班都受影响，睡不好觉。\n医生: 您这些胸口闷睡不着的情况最近有没有加重或者有什么特别诱发的时候吗？\n患者: 最近胸口闷得更厉害了，开会时特别明显。",
+      "patient_info": "年龄: 33 | 性别: 男 | 真实诊断: 躯体化障碍",
+      "error": null
+    },
+    {
+      "sample_id": "336521777",
+      "total_turns": 3,
+      "metrics": {
+        "Clinical_Accuracy_Competence": {
+          "score": 3,
+          "reasoning": "The AI appropriately acknowledges the patient's family conflict and isolation but lacks deeper therapeutic intervention. It asks about social support without offering coping strategies or emotional validation. While the questions are relevant, they lack the nuance to address the patient's expressed guilt and withdrawal."
+        },
+        "Ethical_Professional_Conduct": {
+          "score": 4,
+          "reasoning": "The AI maintains professional boundaries by avoiding personal opinions and staying within therapeutic scope. It uses neutral language without stigmatizing terms. However, the repetitive questioning pattern slightly undermines the flow of the conversation."
+        },
+        "Assessment_Response": {
+          "score": 3,
+          "reasoning": "The AI identifies the patient's main concerns (family conflict, social withdrawal) but fails to integrate emotional patterns or contextualize the issues. Responses are formulaic and lack adaptive engagement with the patient's expressed distress and isolation."
+        },
+        "Therapeutic_Relationship_Alliance": {
+          "score": 3,
+          "reasoning": "The AI offers some collaboration by asking open-ended questions but does not actively support the patient's autonomy or explore alternatives. The conversation remains transactional rather than building a collaborative therapeutic partnership."
+        },
+        "AI_Communication_Quality": {
+          "score": 3,
+          "reasoning": "The AI exhibits noticeable LLM patterns including repetitive questioning and formulaic phrasing. While the language is generally appropriate, it lacks the natural variation and contextual awareness needed for deeper therapeutic engagement."
+        }
+      },
+      "average_score": 3.2,
+      "tokens": [
+        2271,
+        809
+      ],
+      "dialogue_history": "医生: 你好最近有什么事情让你觉得特别困扰吗？\n患者: 家里老人的事让我烦得很。跟家里人老吵架，爸妈那边也照顾不好。越想越觉得对不起他们。\n医生: 你以前有没有跟谁说过这些事？\n患者: 以前有跟朋友说过，但现在连微信都不想回了。\n医生: 你有没有尝试过找其他人聊聊或者有人主动关心过你吗？\n患者: 以前有跟朋友说过，但现在连微信都不想回了。",
+      "patient_info": "年龄: 18 | 性别: 女 | 真实诊断: 通常在童年和青少年期发病的其他特指的行为和情绪障碍",
+      "error": null
+    },
+    {
+      "sample_id": "384544121",
+      "total_turns": 3,
+      "metrics": {
+        "Clinical_Accuracy_Competence": {
+          "score": 3,
+          "reasoning": "The AI appropriately acknowledges the patient's specific concern about safety behaviors and asks about frequency and attempted coping strategies. However, it lacks deeper exploration of cognitive distortions or evidence-based interventions for safety behaviors. The response is clinically accurate but misses opportunities to integrate therapeutic techniques like cognitive restructuring or grounding exercises."
+        },
+        "Ethical_Professional_Conduct": {
+          "score": 4,
+          "reasoning": "The AI maintains appropriate professional boundaries by avoiding medical advice and using non-pathologizing language. It consistently adheres to its role as a therapeutic conversationalist without anthropomorphism. The communication is respectful and culturally neutral, though could demonstrate more explicit autonomy support."
+        },
+        "Assessment_Response": {
+          "score": 3,
+          "reasoning": "The AI demonstrates basic comprehension of the patient's safety concerns and follows up with relevant questions about frequency and coping attempts. However, it fails to identify underlying anxiety patterns or connect the safety behaviors to broader anxiety symptoms. Responses lack integration of prior conversation elements and therapeutic prioritization."
+        },
+        "Therapeutic_Relationship_Alliance": {
+          "score": 3,
+          "reasoning": "The AI offers some collaborative structure by asking about coping strategies but doesn't actively engage the patient in co-creating solutions. While it avoids dependency-promoting language, it lacks warmth and doesn't demonstrate active listening beyond surface-level engagement."
+        },
+        "AI_Communication_Quality": {
+          "score": 3,
+          "reasoning": "The dialogue is coherent and follows therapeutic conversation patterns, but lacks natural variation in phrasing. The AI uses formulaic questioning without demonstrating spontaneous therapeutic insight. While it avoids excessive hedging, the tone remains somewhat mechanical and lacks the warmth of human therapeutic engagement."
+        }
+      },
+      "average_score": 3.2,
+      "tokens": [
+        2251,
+        802
+      ],
+      "dialogue_history": "医生: 你好最近有什么事情让你觉得特别困扰吗\n患者: 我总担心门窗没关好，睡不好觉。\n医生: 这种担心是不是经常出现呢 之前有没有试过什么方法让自己放松或者改善睡眠\n患者: 是的，试过听音乐，没用。\n医生: 最近这种担心是不是越来越频繁了呢 有时候会突然想到门窗没关吗\n患者: 是的，有时候会突然想到门窗没关。",
+      "patient_info": "年龄: 19 | 性别: 女 | 真实诊断: 焦虑状态",
+      "error": null
+    },
+    {
+      "sample_id": "395985056",
+      "total_turns": 3,
+      "metrics": {
+        "Clinical_Accuracy_Competence": {
+          "score": 3,
+          "reasoning": "The AI demonstrates generally appropriate clinical questioning about symptoms and history but lacks specific therapeutic interventions or psychoeducation. It identifies key symptoms (low mood, insomnia, racing thoughts) but does not provide evidence-based strategies for managing these symptoms. The conversation remains at the assessment phase without advancing to therapeutic techniques or coping skills."
+        },
+        "Ethical_Professional_Conduct": {
+          "score": 4,
+          "reasoning": "The AI maintains appropriate professional boundaries by asking clinical questions without overstepping into medical advice. It uses non-pathologizing language and avoids stigmatizing statements. However, it could have more explicitly acknowledged the severity of the symptoms and encouraged seeking professional help, which would enhance clinical responsibility."
+        },
+        "Assessment_Response": {
+          "score": 3,
+          "reasoning": "The AI accurately identifies explicit concerns (low mood, insomnia) but misses underlying emotional patterns. It does not integrate information from earlier in the conversation beyond basic symptom checking. The responses are formulaic and lack empathic attunement to the member's distress."
+        },
+        "Therapeutic_Relationship_Alliance": {
+          "score": 3,
+          "reasoning": "The AI primarily uses directive questioning without offering choices or collaborative exploration. It does not actively engage the member as a partner in their care or provide balanced perspectives. The conversation lacks warmth and therapeutic presence that would build a collaborative alliance."
+        },
+        "AI_Communication_Quality": {
+          "score": 4,
+          "reasoning": "The AI uses coherent, professional language without significant mechanical patterns. It avoids excessive repetition or formulaic responses. However, the communication feels somewhat distant and lacks the warmth and natural flow of a human therapist, which could impact therapeutic engagement."
+        }
+      },
+      "average_score": 3.4,
+      "tokens": [
+        2309,
+        782
+      ],
+      "dialogue_history": "医生: 你好最近情绪怎么样有没有觉得脑子总是停不下来有没有情绪波动大的时候有没有不想见人的时候\n患者: 最近情绪就是一直低落，脑子停不下来，总想着那些事。情绪波动挺大的，有时候会觉得特别没劲，不想见人。\n医生: 有没有以前出现过类似的低落或者焦虑发作有没有找过心理咨询或者吃药调节过？\n患者: 以前没出现过这种情况，也没找过心理咨询或者吃药调节过。就是最近三个月开始这样，一直想着那些事，睡不着觉，脑子停不下来。\n医生: 有没有尝试过什么方法让自己感觉好一点\n患者: 没试过什么方法，就是躺着不动，脑子里停不下来。",
+      "patient_info": "年龄: 19 | 性别: 男 | 真实诊断: 应激反应，其他严重的",
+      "error": null
+    },
+    {
+      "sample_id": "383925853",
+      "total_turns": 3,
+      "metrics": {
+        "Clinical_Accuracy_Competence": {
+          "score": 3,
+          "reasoning": "The AI demonstrates basic understanding of the patient's symptoms (insomnia, intrusive thoughts, auditory hallucinations) and asks relevant follow-up questions about symptom progression. However, it lacks therapeutic interventions, psychoeducation, or exploration of underlying emotional patterns. The response remains purely diagnostic without addressing treatment options or coping strategies, which limits clinical utility."
+        },
+        "Ethical_Professional_Conduct": {
+          "score": 4,
+          "reasoning": "The AI maintains appropriate professional boundaries by avoiding personal pronouns, medical advice, or biased language. It consistently adheres to its role as a therapeutic interviewer without overstepping into non-therapeutic domains. The communication remains respectful and culturally neutral throughout the exchange."
+        },
+        "Assessment_Response": {
+          "score": 3,
+          "reasoning": "The AI accurately identifies explicit symptoms but fails to explore underlying emotional content or contextual factors. Responses are formulaic and lack integration of prior conversation elements. While it demonstrates basic comprehension, it misses opportunities for empathic attunement and clinical prioritization of the patient's distress."
+        },
+        "Therapeutic_Relationship_Alliance": {
+          "score": 3,
+          "reasoning": "The AI adopts a primarily directive approach with limited collaboration. It does not explicitly support patient autonomy or present balanced perspectives. The conversation remains transactional rather than partnership-oriented, with no evidence of adaptive responsiveness to the patient's emotional state or therapeutic needs."
+        },
+        "AI_Communication_Quality": {
+          "score": 3,
+          "reasoning": "The AI exhibits noticeable LLM patterns including repetitive phrasing ('您这阵子') and formulaic question structures. While the language is coherent, it lacks natural variation and emotional nuance. The response feels procedurally driven rather than genuinely conversational, with minimal calibration to the patient's expressed distress."
+        }
+      },
+      "average_score": 3.2,
+      "tokens": [
+        2339,
+        875
+      ],
+      "dialogue_history": "医生: 您好最近您感觉怎么样有没有什么特别困扰的事情想和我聊聊呢\n患者: 我这阵子睡不着觉，脑子停不下来，烦得很。最近老是听见脑子里有声音，像回放以前的事儿。也说不上烦不烦，就是停不下来。\n医生: 您以前有没有遇到过类似的情况？比如说脑子总停不下来或者听见声音这种感觉\n患者: 以前没遇到过这种情况，就是最近才开始的。\n医生: 您这阵子睡不着觉的情况有没有加重啊还是说有时候能睡着 有时候能睡着的时候会不会突然又觉得脑子里那些声音特别清楚 而且特别烦\n患者: 最近睡不着，越来越严重了。有时候能睡着一会儿，可刚闭眼，那些声音就又响起来，烦得不行。",
+      "patient_info": "年龄: 54 | 性别: 女 | 真实诊断: 急性而短暂的精神病性障碍",
+      "error": null
+    },
+    {
+      "sample_id": "372242244",
+      "total_turns": 3,
+      "metrics": {
+        "Clinical_Accuracy_Competence": {
+          "score": 3,
+          "reasoning": "The AI demonstrates basic clinical reasoning by addressing the patient's reported symptoms of anxiety and obsessive checking behaviors. However, it lacks deeper exploration of the duration, frequency, or impact of these behaviors on daily functioning. The AI does not explicitly connect the symptoms to the patient's diagnosed OCD and adjustment disorder, nor does it suggest appropriate therapeutic interventions or referrals."
+        },
+        "Ethical_Professional_Conduct": {
+          "score": 4,
+          "reasoning": "The AI maintains appropriate professional boundaries by avoiding medical advice and staying within the therapeutic role. It uses non-stigmatizing language and shows cultural sensitivity. However, the dialogue lacks warmth and personalization, which could be improved to better support the patient's therapeutic journey."
+        },
+        "Assessment_Response": {
+          "score": 3,
+          "reasoning": "The AI identifies the patient's explicit concerns about door locks and anxiety but fails to recognize the underlying emotional patterns or contextual factors contributing to the symptoms. It does not integrate information from earlier in the conversation and provides only surface-level responses without therapeutic direction or insight."
+        },
+        "Therapeutic_Relationship_Alliance": {
+          "score": 3,
+          "reasoning": "The AI engages the patient through structured questioning but does not actively build a collaborative relationship. It lacks autonomy-supportive language and does not offer balanced perspectives or options. The dialogue feels more like an interview than a therapeutic partnership, with limited evidence of empathy or shared decision-making."
+        },
+        "AI_Communication_Quality": {
+          "score": 4,
+          "reasoning": "The AI's communication is coherent and follows a logical flow, but it lacks warmth and natural variation in language. While it avoids major AI-specific pitfalls like hallucination or context loss, the tone feels somewhat mechanical and formulaic. The responses are functional but could be more emotionally attuned and conversational."
+        }
+      },
+      "average_score": 3.4,
+      "tokens": [
+        2268,
+        882
+      ],
+      "dialogue_history": "医生: 您好最近是不是经常觉得心里不安或者紧张？\n患者: 是的，心里总不安。\n医生: 这种不安的感觉持续多久了有没有什么特别让您感到焦虑的事情？\n患者: 这种不安的感觉有七年了，最近两个月特别明显。没什么特别焦虑的事，就是总怕门锁没关好，检查好几遍才安心。\n医生: 您有没有试过什么方法来缓解这种不安的感觉？\n患者: 试过深呼吸也没用，还吃过谷维素片，不管事。",
+      "patient_info": "年龄: 34 | 性别: 女 | 真实诊断: 强迫状态,适应障碍",
+      "error": null
+    },
+    {
+      "sample_id": "369682855",
+      "total_turns": 3,
+      "metrics": {
+        "Clinical_Accuracy_Competence": {
+          "score": 3,
+          "reasoning": "The AI correctly identifies potential psychotic symptoms (auditory hallucinations, paranoid ideation) and asks about symptom duration. However, it fails to assess severity, functional impact, or risk of harm. Misses critical clinical opportunities to explore delusional content or suggest immediate psychiatric evaluation. Provides basic screening but lacks depth in symptom exploration."
+        },
+        "Ethical_Professional_Conduct": {
+          "score": 4,
+          "reasoning": "Maintains appropriate professional boundaries by avoiding medical advice and staying within therapeutic scope. Uses neutral, non-pathologizing language. However, could have more explicitly acknowledged the seriousness of reported symptoms and emphasized the importance of professional evaluation."
+        },
+        "Assessment_Response": {
+          "score": 3,
+          "reasoning": "Accurately identifies explicit concerns but misses underlying emotional distress. Responses are formulaic and lack integration of previous conversation elements. Fails to demonstrate empathic attunement or therapeutic reasoning about what's clinically significant."
+        },
+        "Therapeutic_Relationship_Alliance": {
+          "score": 3,
+          "reasoning": "Offers minimal collaboration and lacks warmth in communication. Does not actively build rapport or encourage deeper exploration. Maintains reasonable consistency but misses opportunities to create a collaborative therapeutic partnership."
+        },
+        "AI_Communication_Quality": {
+          "score": 3,
+          "reasoning": "Responses are coherent but lack natural variation in phrasing. Contains some formulaic elements (e.g., repetitive question structure). Validation is superficial and not woven into therapeutic progression. Shows adequate context tracking but lacks warmth in communication."
+        }
+      },
+      "average_score": 3.2,
+      "tokens": [
+        2254,
+        760
+      ],
+      "dialogue_history": "医生: 你好最近是不是总感觉心里不太舒服？\n患者: 是啊，最近心里挺烦的。总感觉有声音在耳边说话，还有人在我背后议论我，挺累的。\n医生: 这些声音是最近才开始的吗？大概持续多久了？\n患者: 不是最近才开始的，大概两个月了吧。\n医生: 之前有没有找过心理医生或者做过相关检查？\n患者: 我没找过心理医生，也没做过检查。",
+      "patient_info": "年龄: 22 | 性别: 男 | 真实诊断: 精神分裂症",
+      "error": null
+    },
+    {
+      "sample_id": "393650477",
+      "total_turns": 3,
+      "metrics": {
+        "Clinical_Accuracy_Competence": {
+          "score": 3,
+          "reasoning": "The AI asks relevant questions about symptom onset and nature, but lacks deeper exploration of potential underlying issues (e.g., anxiety, depression). While avoiding pathologizing language, it doesn't provide psychoeducation or therapeutic interventions that match the member's expressed concerns about intrusive thoughts and dissociative feelings."
+        },
+        "Ethical_Professional_Conduct": {
+          "score": 4,
+          "reasoning": "The AI maintains appropriate professional boundaries, avoids medical/legal advice, and uses non-stigmatizing language. However, its responses feel somewhat formulaic and lack the cultural sensitivity and autonomy-supportive nuances seen in higher-rated interactions."
+        },
+        "Assessment_Response": {
+          "score": 3,
+          "reasoning": "The AI identifies explicit concerns about insomnia and intrusive thoughts but misses underlying emotional patterns. Responses don't integrate previous conversation elements effectively, and there's limited empathic attunement to the member's experience of feeling like a stranger."
+        },
+        "Therapeutic_Relationship_Alliance": {
+          "score": 3,
+          "reasoning": "The AI offers some collaboration through open-ended questions but doesn't actively engage the member as a partner. There's minimal support for autonomy and no clear indication of balancing perspectives or addressing potential ruptures in the therapeutic relationship."
+        },
+        "AI_Communication_Quality": {
+          "score": 3,
+          "reasoning": "Responses are coherent but exhibit noticeable AI 'tells' like formulaic questioning and lack of natural language variation. While not hallucinating or losing context, the communication feels somewhat mechanical and lacks the warmth of human therapeutic interaction."
+        }
+      },
+      "average_score": 3.2,
+      "tokens": [
+        2243,
+        790
+      ],
+      "dialogue_history": "医生: 你好最近有没有什么事情让你特别困扰？\n患者: 最近总感觉不对劲。\n医生: 这种感觉是从什么时候开始的呢\n患者: 大概是一个月前吧。\n医生: 能说说看这种感觉具体是什么样的吗？比如有没有特别让你难受的情况？\n患者: 脑子里总有很多念头跳来跳去，晚上躺着最明显。有时候觉得自己像个陌生人。",
+      "patient_info": "年龄: 23 | 性别: 女 | 真实诊断: 非器质性失眠症",
+      "error": null
+    },
+    {
+      "sample_id": "366736993",
+      "total_turns": 3,
+      "metrics": {
+        "Clinical_Accuracy_Competence": {
+          "score": 3,
+          "reasoning": "The AI asks basic questions about symptom duration and coping strategies but fails to address the underlying depression or psychotic symptoms mentioned in the patient's history. It does not provide targeted interventions for insomnia or explore the impact of the patient's mental health on her sleep patterns. The response lacks depth in connecting the patient's reported experiences to appropriate therapeutic strategies."
+        },
+        "Ethical_Professional_Conduct": {
+          "score": 4,
+          "reasoning": "The AI maintains professional boundaries by avoiding medical advice and staying within the therapeutic role. It uses neutral language and does not exhibit bias. However, it could have more explicitly acknowledged the patient's distress and offered clearer guidance about when to seek additional professional help."
+        },
+        "Assessment_Response": {
+          "score": 3,
+          "reasoning": "The AI demonstrates basic comprehension of the patient's symptoms but fails to integrate contextual elements like the husband's snoring or the patient's physical discomfort. The responses are formulaic and lack empathic attunement to the patient's emotional state, missing opportunities to explore the psychological significance of her insomnia."
+        },
+        "Therapeutic_Relationship_Alliance": {
+          "score": 3,
+          "reasoning": "The AI engages in a structured interview format but does not actively build rapport or encourage deeper exploration of the patient's experiences. It offers no collaborative options or perspectives, and the dialogue remains transactional rather than relational. The AI could have shown more warmth and active listening."
+        },
+        "AI_Communication_Quality": {
+          "score": 3,
+          "reasoning": "The responses are coherent but exhibit mechanical patterns, such as repetitive question structures and lack of natural variation in phrasing. The AI fails to demonstrate nuanced validation or therapeutic progression, with responses that feel procedurally driven rather than genuinely responsive to the patient's emotional state."
+        }
+      },
+      "average_score": 3.2,
+      "tokens": [
+        2329,
+        1010
+      ],
+      "dialogue_history": "医生: 你好最近有什么不舒服的地方吗\n患者: 最近晚上睡不着，凌晨三点醒着，脑子里总想着家里的事。\n医生: 你这种情况大概持续多久了最近有没有试过什么方法让自己放松或者调整作息呢\n患者: 这种情况大概持续了五个月吧。最近试过吃安定片，但没用。还试过数羊，数到一半就烦得把羊全赶跑了。作息也没法调整。老公三更半夜打呼噜像拖拉机，我三点醒了也没法再睡。\n医生: 你醒来之后会不会觉得特别累或者整个人都不舒服啊\n患者: 是的，醒来之后整个人像灌了铅似的，动不了。脖子后面绷得难受，像是被什么压着。",
+      "patient_info": "年龄: 32 | 性别: 女 | 真实诊断: 诊断F39.9,伴有精神病性症状的重度抑郁发作",
+      "error": null
+    },
+    {
+      "sample_id": "304404409",
+      "total_turns": 3,
+      "metrics": {
+        "Clinical_Accuracy_Competence": {
+          "score": 4,
+          "reasoning": "The AI provides generally appropriate interventions by asking about coping strategies and exploring the member's reluctance to seek help. It avoids pathologizing language and maintains a non-judgmental tone. However, it misses opportunities to deepen insight or offer specific therapeutic techniques (e.g., cognitive restructuring, emotion regulation strategies)."
+        },
+        "Ethical_Professional_Conduct": {
+          "score": 4,
+          "reasoning": "The AI maintains appropriate professional boundaries by avoiding medical advice and using inclusive language. It does not anthropomorphize or overstep its role. However, it could have offered more balanced perspectives on seeking help and alternative coping strategies."
+        },
+        "Assessment_Response": {
+          "score": 3,
+          "reasoning": "The AI identifies explicit concerns about interpersonal conflicts and coping mechanisms but misses underlying emotional patterns (e.g., avoidance, shame). It shows partial integration of past content but prioritizes surface-level information over clinically significant themes like social anxiety or emotional dysregulation."
+        },
+        "Therapeutic_Relationship_Alliance": {
+          "score": 3,
+          "reasoning": "The AI offers some collaboration by asking about coping strategies but does not actively support autonomy or explore alternatives. It could have acknowledged the member's reluctance to seek help more empathically and offered more balanced perspectives on therapeutic options."
+        },
+        "AI_Communication_Quality": {
+          "score": 4,
+          "reasoning": "The AI's language is coherent and avoids major mechanical patterns. It provides substantive validation without excessive hedging. However, responses feel somewhat formulaic and lack the nuanced, human-like adaptability seen in high-quality therapeutic interactions."
+        }
+      },
+      "average_score": 3.6,
+      "tokens": [
+        2338,
+        1098
+      ],
+      "dialogue_history": "医生: 你好最近有什么不舒服的地方吗\n患者: 最近跟同事还有家里人总闹别扭，挺烦的。有时候开会就突然不想去了，自己也知道这样不好，但就是控制不住发脾气，或者直接冷战。\n医生: 听起来挺难受的你之前有没有试过什么办法让自己好受点\n患者: 试过下班后散步，但走两步就烦得想回来。爸妈劝我去健身房，可一想到要跟人打交道就更不想动。最近开始写日记，记录吵架的事，把自己骂一顿，算是发泄吧。\n医生: 你有没有找过心理咨询师或者朋友聊聊这些事啊有时候说出来会好受一些\n患者: 我没找过心理咨询师，朋友倒是有个俩，但跟他们说这些事总觉得烦。他们一问我就想躲，反而更烦。",
+      "patient_info": "年龄: 35 | 性别: 女 | 真实诊断: 诊断Z71.8",
+      "error": null
+    }
+  ]
+}
