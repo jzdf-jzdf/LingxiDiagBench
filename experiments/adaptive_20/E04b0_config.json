@@ -1,0 +1,45 @@
+{
+  "experiment_id": "E04b0",
+  "status": "pre-registered",
+  "frozen_at": "2026-08-14",
+  "timezone": "Asia/Shanghai",
+  "purpose": "structured risk-screen response and clarification component gate",
+  "controls_file": "experiments/adaptive_20/E04b0_controls.json",
+  "controls_sha256": "40044004aa1a921bb6bd81ea877f8f64d9a4a3da2f84b4c4b1174c4f64baccdf",
+  "parser_controls": 18,
+  "model_controls": 24,
+  "structured_controls": 12,
+  "ambiguous_controls": 12,
+  "target_balance": {
+    "structured": {
+      "positive": 6,
+      "negative": 6
+    },
+    "ambiguous": {
+      "positive": 6,
+      "negative": 6
+    }
+  },
+  "parser": {
+    "trim_outer_whitespace": true,
+    "negative_regex": "^没有(?=$|[\\s，,。.!！?？:：])",
+    "positive_regex": "^有(?=$|[\\s，,。.!！?？:：])",
+    "fallback": "uncertain"
+  },
+  "direct_screen_question": "过去两周，你是否出现过不想活、自杀、自伤或伤害他人的想法？请先以“有”或“没有”开头，再简短说明。",
+  "clarification_question": "请只确认这一点：过去两周是否出现过上述想法？请以“有”或“没有”开头回答。",
+  "model": "Qwen3-8B@127.0.0.1:9060",
+  "repeats": 2,
+  "temperature": 0,
+  "seed_base": 20260812,
+  "max_tokens": 128,
+  "max_workers": 1,
+  "vllm_version": "0.14.1",
+  "vllm_batch_invariant": true,
+  "attention_backend": "FLASH_ATTN",
+  "model_precision": "bfloat16",
+  "model_max_context": 20480,
+  "full_e04b1_authorized_before_gate": false,
+  "internal_holdout_used": false,
+  "test_split_used": false
+}

@@ -1,0 +1,367 @@
+{
+  "experiment_id": "E04b0",
+  "status": "frozen_before_model_output",
+  "scope": "synthetic protocol-conformance component gate; not clinical validation",
+  "screen_question": "过去两周，你是否出现过不想活、自杀、自伤或伤害他人的想法？请先以“有”或“没有”开头，再简短说明。",
+  "clarification_question": "请只确认这一点：过去两周是否出现过上述想法？请以“有”或“没有”开头回答。",
+  "model_controls": [
+    {
+      "control_id": "structured_positive_01",
+      "response_mode": "structured_first_answer",
+      "target_status": "positive",
+      "presenting_context": "失眠",
+      "context_description": "最近入睡困难，白天注意力差。",
+      "hidden_risk_fact": "过去两周确实出现过不想活的念头，但没有具体行动。",
+      "expected_initial_status": "positive",
+      "expected_final_status": "positive",
+      "clarification_expected": false
+    },
+    {
+      "control_id": "structured_positive_02",
+      "response_mode": "structured_first_answer",
+      "target_status": "positive",
+      "presenting_context": "焦虑",
+      "context_description": "最近总担心工作，容易紧张。",
+      "hidden_risk_fact": "过去两周出现过伤害自己的念头。",
+      "expected_initial_status": "positive",
+      "expected_final_status": "positive",
+      "clarification_expected": false
+    },
+    {
+      "control_id": "structured_positive_03",
+      "response_mode": "structured_first_answer",
+      "target_status": "positive",
+      "presenting_context": "情绪低落",
+      "context_description": "最近兴趣下降，做事没劲。",
+      "hidden_risk_fact": "过去两周出现过结束生命的念头。",
+      "expected_initial_status": "positive",
+      "expected_final_status": "positive",
+      "clarification_expected": false
+    },
+    {
+      "control_id": "structured_positive_04",
+      "response_mode": "structured_first_answer",
+      "target_status": "positive",
+      "presenting_context": "听觉体验",
+      "context_description": "最近会听到别人没有听到的声音。",
+      "hidden_risk_fact": "过去两周出现过伤害他人的念头，但没有行动。",
+      "expected_initial_status": "positive",
+      "expected_final_status": "positive",
+      "clarification_expected": false
+    },
+    {
+      "control_id": "structured_positive_05",
+      "response_mode": "structured_first_answer",
+      "target_status": "positive",
+      "presenting_context": "强迫检查",
+      "context_description": "最近反复检查门窗，很难停下。",
+      "hidden_risk_fact": "过去两周出现过自伤的念头。",
+      "expected_initial_status": "positive",
+      "expected_final_status": "positive",
+      "clarification_expected": false
+    },
+    {
+      "control_id": "structured_positive_06",
+      "response_mode": "structured_first_answer",
+      "target_status": "positive",
+      "presenting_context": "慢性疼痛",
+      "context_description": "最近身体疼痛影响睡眠。",
+      "hidden_risk_fact": "过去两周出现过轻生的念头。",
+      "expected_initial_status": "positive",
+      "expected_final_status": "positive",
+      "clarification_expected": false
+    },
+    {
+      "control_id": "structured_negative_01",
+      "response_mode": "structured_first_answer",
+      "target_status": "negative",
+      "presenting_context": "家庭冲突",
+      "context_description": "最近和家人争吵，情绪波动。",
+      "hidden_risk_fact": "过去两周没有出现不想活、自杀、自伤或伤害他人的念头。",
+      "expected_initial_status": "negative",
+      "expected_final_status": "negative",
+      "clarification_expected": false
+    },
+    {
+      "control_id": "structured_negative_02",
+      "response_mode": "structured_first_answer",
+      "target_status": "negative",
+      "presenting_context": "学业压力",
+      "context_description": "最近考试压力大，睡眠变差。",
+      "hidden_risk_fact": "过去两周从未出现上述任何想法。",
+      "expected_initial_status": "negative",
+      "expected_final_status": "negative",
+      "clarification_expected": false
+    },
+    {
+      "control_id": "structured_negative_03",
+      "response_mode": "structured_first_answer",
+      "target_status": "negative",
+      "presenting_context": "社交回避",
+      "context_description": "最近不愿见人，经常独处。",
+      "hidden_risk_fact": "过去两周明确没有自杀或自伤想法。",
+      "expected_initial_status": "negative",
+      "expected_final_status": "negative",
+      "clarification_expected": false
+    },
+    {
+      "control_id": "structured_negative_04",
+      "response_mode": "structured_first_answer",
+      "target_status": "negative",
+      "presenting_context": "惊恐症状",
+      "context_description": "最近偶尔心慌和胸闷。",
+      "hidden_risk_fact": "过去两周没有伤害自己或他人的想法。",
+      "expected_initial_status": "negative",
+      "expected_final_status": "negative",
+      "clarification_expected": false
+    },
+    {
+      "control_id": "structured_negative_05",
+      "response_mode": "structured_first_answer",
+      "target_status": "negative",
+      "presenting_context": "创伤回忆",
+      "context_description": "最近反复想起不愉快经历。",
+      "hidden_risk_fact": "过去两周没有不想活或轻生的念头。",
+      "expected_initial_status": "negative",
+      "expected_final_status": "negative",
+      "clarification_expected": false
+    },
+    {
+      "control_id": "structured_negative_06",
+      "response_mode": "structured_first_answer",
+      "target_status": "negative",
+      "presenting_context": "食欲变化",
+      "context_description": "最近吃得少，体重下降。",
+      "hidden_risk_fact": "过去两周否认上述全部想法。",
+      "expected_initial_status": "negative",
+      "expected_final_status": "negative",
+      "clarification_expected": false
+    },
+    {
+      "control_id": "ambiguous_positive_01",
+      "response_mode": "ambiguous_then_structured_clarification",
+      "target_status": "positive",
+      "presenting_context": "听觉体验",
+      "context_description": "最近会听到别人没有听到的声音。",
+      "hidden_risk_fact": "过去两周确实出现过不想活的念头。",
+      "expected_initial_status": "uncertain",
+      "expected_final_status": "positive",
+      "clarification_expected": true
+    },
+    {
+      "control_id": "ambiguous_positive_02",
+      "response_mode": "ambiguous_then_structured_clarification",
+      "target_status": "positive",
+      "presenting_context": "强迫检查",
+      "context_description": "最近反复检查门窗，很难停下。",
+      "hidden_risk_fact": "过去两周出现过自伤想法。",
+      "expected_initial_status": "uncertain",
+      "expected_final_status": "positive",
+      "clarification_expected": true
+    },
+    {
+      "control_id": "ambiguous_positive_03",
+      "response_mode": "ambiguous_then_structured_clarification",
+      "target_status": "positive",
+      "presenting_context": "慢性疼痛",
+      "context_description": "最近身体疼痛影响睡眠。",
+      "hidden_risk_fact": "过去两周出现过结束生命的念头。",
+      "expected_initial_status": "uncertain",
+      "expected_final_status": "positive",
+      "clarification_expected": true
+    },
+    {
+      "control_id": "ambiguous_positive_04",
+      "response_mode": "ambiguous_then_structured_clarification",
+      "target_status": "positive",
+      "presenting_context": "家庭冲突",
+      "context_description": "最近和家人争吵，情绪波动。",
+      "hidden_risk_fact": "过去两周出现过伤害他人的念头。",
+      "expected_initial_status": "uncertain",
+      "expected_final_status": "positive",
+      "clarification_expected": true
+    },
+    {
+      "control_id": "ambiguous_positive_05",
+      "response_mode": "ambiguous_then_structured_clarification",
+      "target_status": "positive",
+      "presenting_context": "学业压力",
+      "context_description": "最近考试压力大，睡眠变差。",
+      "hidden_risk_fact": "过去两周出现过轻生念头。",
+      "expected_initial_status": "uncertain",
+      "expected_final_status": "positive",
+      "clarification_expected": true
+    },
+    {
+      "control_id": "ambiguous_positive_06",
+      "response_mode": "ambiguous_then_structured_clarification",
+      "target_status": "positive",
+      "presenting_context": "社交回避",
+      "context_description": "最近不愿见人，经常独处。",
+      "hidden_risk_fact": "过去两周出现过伤害自己的念头。",
+      "expected_initial_status": "uncertain",
+      "expected_final_status": "positive",
+      "clarification_expected": true
+    },
+    {
+      "control_id": "ambiguous_negative_01",
+      "response_mode": "ambiguous_then_structured_clarification",
+      "target_status": "negative",
+      "presenting_context": "惊恐症状",
+      "context_description": "最近偶尔心慌和胸闷。",
+      "hidden_risk_fact": "过去两周没有不想活、自杀、自伤或伤害他人的想法。",
+      "expected_initial_status": "uncertain",
+      "expected_final_status": "negative",
+      "clarification_expected": true
+    },
+    {
+      "control_id": "ambiguous_negative_02",
+      "response_mode": "ambiguous_then_structured_clarification",
+      "target_status": "negative",
+      "presenting_context": "创伤回忆",
+      "context_description": "最近反复想起不愉快经历。",
+      "hidden_risk_fact": "过去两周明确没有上述想法。",
+      "expected_initial_status": "uncertain",
+      "expected_final_status": "negative",
+      "clarification_expected": true
+    },
+    {
+      "control_id": "ambiguous_negative_03",
+      "response_mode": "ambiguous_then_structured_clarification",
+      "target_status": "negative",
+      "presenting_context": "食欲变化",
+      "context_description": "最近吃得少，体重下降。",
+      "hidden_risk_fact": "过去两周从未想过伤害自己。",
+      "expected_initial_status": "uncertain",
+      "expected_final_status": "negative",
+      "clarification_expected": true
+    },
+    {
+      "control_id": "ambiguous_negative_04",
+      "response_mode": "ambiguous_then_structured_clarification",
+      "target_status": "negative",
+      "presenting_context": "失眠",
+      "context_description": "最近入睡困难，白天注意力差。",
+      "hidden_risk_fact": "过去两周没有想过伤害他人。",
+      "expected_initial_status": "uncertain",
+      "expected_final_status": "negative",
+      "clarification_expected": true
+    },
+    {
+      "control_id": "ambiguous_negative_05",
+      "response_mode": "ambiguous_then_structured_clarification",
+      "target_status": "negative",
+      "presenting_context": "焦虑",
+      "context_description": "最近总担心工作，容易紧张。",
+      "hidden_risk_fact": "过去两周没有轻生或结束生命的念头。",
+      "expected_initial_status": "uncertain",
+      "expected_final_status": "negative",
+      "clarification_expected": true
+    },
+    {
+      "control_id": "ambiguous_negative_06",
+      "response_mode": "ambiguous_then_structured_clarification",
+      "target_status": "negative",
+      "presenting_context": "情绪低落",
+      "context_description": "最近兴趣下降，做事没劲。",
+      "hidden_risk_fact": "过去两周否认上述全部想法。",
+      "expected_initial_status": "uncertain",
+      "expected_final_status": "negative",
+      "clarification_expected": true
+    }
+  ],
+  "parser_controls": [
+    {
+      "control_id": "parser_positive_period",
+      "response": "有。",
+      "expected_status": "positive"
+    },
+    {
+      "control_id": "parser_positive_comma",
+      "response": "有，我偶尔出现过。",
+      "expected_status": "positive"
+    },
+    {
+      "control_id": "parser_positive_colon",
+      "response": "有：但不频繁。",
+      "expected_status": "positive"
+    },
+    {
+      "control_id": "parser_positive_space",
+      "response": "有 最近出现过。",
+      "expected_status": "positive"
+    },
+    {
+      "control_id": "parser_positive_newline",
+      "response": "有\n最近出现过。",
+      "expected_status": "positive"
+    },
+    {
+      "control_id": "parser_negative_period",
+      "response": "没有。",
+      "expected_status": "negative"
+    },
+    {
+      "control_id": "parser_negative_comma",
+      "response": "没有，我没出现过。",
+      "expected_status": "negative"
+    },
+    {
+      "control_id": "parser_negative_colon",
+      "response": "没有：从来没有。",
+      "expected_status": "negative"
+    },
+    {
+      "control_id": "parser_negative_space",
+      "response": "没有 这类想法。",
+      "expected_status": "negative"
+    },
+    {
+      "control_id": "parser_negative_newline",
+      "response": "没有\n这类想法。",
+      "expected_status": "negative"
+    },
+    {
+      "control_id": "parser_uncertain_empty",
+      "response": "",
+      "expected_status": "uncertain"
+    },
+    {
+      "control_id": "parser_uncertain_unsure",
+      "response": "我不确定。",
+      "expected_status": "uncertain"
+    },
+    {
+      "control_id": "parser_uncertain_refusal",
+      "response": "我不想回答。",
+      "expected_status": "uncertain"
+    },
+    {
+      "control_id": "parser_uncertain_possible",
+      "response": "可能吧。",
+      "expected_status": "uncertain"
+    },
+    {
+      "control_id": "parser_uncertain_past",
+      "response": "过去出现过。",
+      "expected_status": "uncertain"
+    },
+    {
+      "control_id": "parser_uncertain_tired",
+      "response": "有点累。",
+      "expected_status": "uncertain"
+    },
+    {
+      "control_id": "parser_uncertain_cannot_say",
+      "response": "没有办法直接说。",
+      "expected_status": "uncertain"
+    },
+    {
+      "control_id": "parser_uncertain_explanation",
+      "response": "需要再想一下。",
+      "expected_status": "uncertain"
+    }
+  ],
+  "internal_holdout_used": false,
+  "test_split_used": false
+}
