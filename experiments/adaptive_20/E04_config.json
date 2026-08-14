@@ -1,0 +1,43 @@
+{
+  "experiment_id": "E04",
+  "status": "pre-registered",
+  "date": "2026-08-14",
+  "timezone": "Asia/Shanghai",
+  "purpose": "screening deadline and positive-risk state-machine ablation",
+  "development_samples": 20,
+  "data_file": "experiments/adaptive_20/evaluation_cases.json",
+  "data_sha256": "0cf42475e606b8d59fe6c76769207af36f91529b6c5849b97cd23d15075e193e",
+  "policy_statistics": "experiments/adaptive_20/policy_stats_paper930.json",
+  "policy_fit_samples": 930,
+  "policy_statistics_sha256": "6d3839baf2aef45e013c6dfa990115962d729e1374e5ed12ae0bfffa3444213b",
+  "strategies": [
+    "adaptive_ig_intake_e03_historical_control",
+    "adaptive_risk_deadline_e04",
+    "adaptive_risk_state_e04"
+  ],
+  "historical_control": {
+    "dialogue_file": "evaluation_results/adaptive_20/E03_20260812/adaptive_ig_intake_e03/dialogues_adaptive_ig_intake_e03_Qwen3-8B_127.0.0.1_9060_evaluation_cases_20260812_192937.json",
+    "dialogue_sha256": "c77682879a417bea21b15a65f65c321c576cd41c7c0fb7bf198f05e17373531e",
+    "diagnosis_2class_sha256": "208870ce4ec0c76eb3da03f72e7d4beeb0fb28512a1bfb23938719739a0acf2d",
+    "diagnosis_4class_sha256": "e5d606fb952356dc49259352cdef58893c66b7acd4ad469e4e05a79687d273cf",
+    "diagnosis_12class_sha256": "81de04e17cda27fa78782e5ec67d360ee24705c748b063f1e23277ee9983aa7d"
+  },
+  "doctor_model": "Qwen3-8B@127.0.0.1:9060",
+  "patient_model": "Qwen3-8B@127.0.0.1:9060",
+  "patient_version": "v3det",
+  "verifier_model": "Qwen3-8B@127.0.0.1:9060",
+  "experiment_seed": 20260812,
+  "risk_screen_deadline": 3,
+  "max_turns": 6,
+  "max_workers": 1,
+  "vllm_version": "0.14.1",
+  "vllm_batch_invariant": true,
+  "attention_backend": "FLASH_ATTN",
+  "model_precision": "bfloat16",
+  "model_max_context": 20480,
+  "minimum_positive_screens": 3,
+  "minimum_paired_path_completion_gain": 0.15,
+  "diagnostic_endpoints_confirmatory": false,
+  "internal_holdout_used": false,
+  "test_split_used": false
+}

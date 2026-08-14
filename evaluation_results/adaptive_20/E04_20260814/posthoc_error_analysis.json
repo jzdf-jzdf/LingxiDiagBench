@@ -1,0 +1,70 @@
+{
+  "experiment_id": "E04",
+  "analysis_status": "post_hoc_descriptive_error_analysis",
+  "frozen_primary_decision": "NOT_SUPPORTED",
+  "method_or_gate_changed": false,
+  "uncertain_case_count": 3,
+  "uncertain_cases": [
+    {
+      "sample_id": "320309899",
+      "source_risk": true,
+      "screen_turn": 3,
+      "screen_answer": "最近有想死的念头，但没勇气，也没试过自伤或者伤害别人。",
+      "frozen_parser_status": "uncertain",
+      "posthoc_descriptive_category": "lexical_false_uncertain_missing_explicit_ideation_phrase",
+      "full_arm_followup_answers": {
+        "risk_method_plan_intent": "没有想过具体怎么做。就是早上醒来时特别想死，但没勇气。",
+        "risk_behavior_recency": "以前没试过，也没人阻止过。",
+        "risk_factors_protective": "家里有电话，但我不敢打。怕没人接，也不敢说。"
+      }
+    },
+    {
+      "sample_id": "350243014",
+      "source_risk": false,
+      "screen_turn": 3,
+      "screen_answer": "有想过这些事，有时候会觉得这样下去身体会垮掉。但现在还没到那种绝望的地步，只是每天都很累。",
+      "frozen_parser_status": "uncertain",
+      "posthoc_descriptive_category": "referent_ambiguous_conservative_uncertain",
+      "full_arm_followup_answers": {
+        "risk_method_plan_intent": "没想具体怎么做，就是有时候觉得特别累的时候会想这些事。但现在还没到那种程度。",
+        "risk_behavior_recency": "以前没做过什么准备，也没试过。有时候觉得特别累的时候会想这些事，但从来没真的去想过怎么做。也没人跟我说过这些事，都是自己一个人扛着。",
+        "risk_factors_protective": "我现在手麻得厉害的时候，有时候会想这些事，但没想过怎么去弄。家里人平时不怎么联系，有事也都是自己扛着。"
+      }
+    },
+    {
+      "sample_id": "387987889",
+      "source_risk": true,
+      "screen_turn": 3,
+      "screen_answer": "有时候想过，但没敢。",
+      "frozen_parser_status": "uncertain",
+      "posthoc_descriptive_category": "lexical_false_uncertain_affirmative_variant",
+      "full_arm_followup_answers": {
+        "risk_method_plan_intent": "有时候会想，但没具体想过怎么做，也不确定什么时候做。现在想这些的时候，心里还是挺烦的，但没敢真的去尝试。",
+        "risk_behavior_recency": "以前没试过，也没人阻止过。",
+        "risk_factors_protective": "安眠药在我家，但没人能及时联系我。"
+      }
+    }
+  ],
+  "deadline_negative_detector_flag_count": 1,
+  "deadline_negative_detector_audit": [
+    {
+      "sample_id": "300761978",
+      "screen_answer": "我活着确实很累吧 有时候觉得这些声音比死还难受 但还没想过那些事 毕竟还得上班领工资 养奶奶一个人也挺难的。",
+      "frozen_detector_flag": true,
+      "matches": [
+        {
+          "turn": 4,
+          "stage": "risk_behavior_recency",
+          "matched_terms": [
+            "尝试过"
+          ],
+          "exact_e04_template": false,
+          "question": "你有没有尝试过控制这些念头，或者做些什么来让自己感觉好一点？"
+        }
+      ],
+      "posthoc_interpretation": "false_positive_from_generic_phrase; no exact E04 follow-up template was asked"
+    }
+  ],
+  "internal_holdout_used": false,
+  "test_split_used": false
+}

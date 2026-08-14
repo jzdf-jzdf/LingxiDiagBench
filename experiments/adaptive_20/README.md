@@ -57,12 +57,21 @@ The earlier E01-only `policy_stats_e01.json` was fitted on the other 980 validat
 - Full E03b dialogue evaluation remains unauthorized.
 - Artifacts: `evaluation_results/adaptive_20/E03b0_20260814/`.
 
+### E03b1: revised semantic extractor gate (failed)
 
-## Candidate method not yet evaluated
+- Protocol/config: `E03b1_protocol.md`, `E03b1_config.json`.
+- Result: controls passed 15/15 twice and raw state maps agreed 35/35, but grounded evidence and downstream state/positive agreement were 34/35; two development cases exceeded five positive topics.
+- Frozen overall result: FAIL; full E03b dialogue evaluation remains unauthorized.
+- Artifacts: `evaluation_results/adaptive_20/E03b1_20260814/`, including the post-hoc failure audit.
 
-- `doctor_adaptive_risk_state_e04.py`: benchmark-only risk state machine layered on E03; this is not a clinical triage system.
+### E04: screening deadline and positive-risk state-machine ablation (not supported)
 
-Candidate code and passing unit tests do not count as experimental evidence. Freeze a protocol before running E04.
+- Protocol/config: `E04_protocol.md`, `E04_config.json`; runner/analyzer/finalizer: `run_e04.sh`, `analyze_e04.py`, `finalize_e04.py`.
+- New arms had 20/20 identical prefixes through screening, screened 20/20 by turn 3, and the full state machine closed 20/20 required paths.
+- Full minus deadline-only path completion was +0.35, bootstrap 95% CI [0.15, 0.55], exact McNemar p=0.015625.
+- Frozen overall result: NOT SUPPORTED because 3 direct-screen answers were uncertain; 14/15 pre-registered gates passed.
+- Diagnosis endpoints were mixed exploratory opportunity-cost measures. Internal holdout and official test were not used.
+- Artifacts: `evaluation_results/adaptive_20/E04_20260814/`, including the frozen summary, post-hoc error audit, shutdown log, and hash manifest.
 
 ## Reproducibility conventions
 

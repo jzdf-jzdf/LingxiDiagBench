@@ -1,0 +1,192 @@
+{
+  "experiment_id": "E04",
+  "finalized_at": "2026-08-14T12:09:38.673097+08:00",
+  "overall_process_support": false,
+  "git_commit": {
+    "command": [
+      "git",
+      "rev-parse",
+      "HEAD"
+    ],
+    "exit_code": 0,
+    "stdout": "0fac3bd33bd375a28220b4c00ce6429f0f8591ec",
+    "stderr": ""
+  },
+  "git_status": {
+    "command": [
+      "git",
+      "status",
+      "--short"
+    ],
+    "exit_code": 0,
+    "stdout": "M src/doctor/adaptive_policy_risk_state_e04.py\n M tests/test_adaptive_policy_risk_state_e04.py\n?? evaluation_results/adaptive_20/E04_20260814/\n?? experiments/adaptive_20/E04_config.json\n?? experiments/adaptive_20/E04_protocol.md\n?? experiments/adaptive_20/analyze_e04.py\n?? experiments/adaptive_20/finalize_e04.py\n?? experiments/adaptive_20/posthoc_error_analysis_e04.py\n?? experiments/adaptive_20/run_e04.sh\n?? findings.md\n?? progress.md\n?? src/doctor/doctor_adaptive_risk_deadline_e04.py\n?? task_plan.md\n?? tests/test_analyze_e04.py",
+    "stderr": ""
+  },
+  "python": "3.10.20 (main, Aug  7 2026, 02:25:15) [Clang 22.1.3 ]",
+  "platform": "Linux-6.17.0-23-generic-x86_64-with-glibc2.39",
+  "package_versions": {
+    "openai": {
+      "command": [
+        "/home/wyq/LingxiDiagBench/.venv/bin/python",
+        "-c",
+        "import openai; print(openai.__version__)"
+      ],
+      "exit_code": 0,
+      "stdout": "3.0.0",
+      "stderr": ""
+    },
+    "vllm": {
+      "command": [
+        "/home/wyq/miniconda3/envs/vllm-baichuan/bin/python",
+        "-c",
+        "import vllm; print(vllm.__version__)"
+      ],
+      "exit_code": 0,
+      "stdout": "0.14.1",
+      "stderr": ""
+    }
+  },
+  "hardware_after_shutdown": {
+    "command": [
+      "nvidia-smi",
+      "--query-gpu=index,name,memory.total,memory.used",
+      "--format=csv,noheader"
+    ],
+    "exit_code": 0,
+    "stdout": "0, NVIDIA GeForce RTX 4090, 24564 MiB, 15 MiB\n1, NVIDIA GeForce RTX 4090, 24564 MiB, 15 MiB\n2, NVIDIA GeForce RTX 4090, 24564 MiB, 2955 MiB",
+    "stderr": ""
+  },
+  "model_port_after_shutdown": {
+    "command": [
+      "curl",
+      "-fsS",
+      "--max-time",
+      "2",
+      "http://127.0.0.1:9060/health"
+    ],
+    "exit_code": 7,
+    "stdout": "",
+    "stderr": "curl: (7) Failed to connect to 127.0.0.1 port 9060 after 0 ms: Couldn't connect to server"
+  },
+  "input_hashes": {
+    "experiments/adaptive_20/evaluation_cases.json": "0cf42475e606b8d59fe6c76769207af36f91529b6c5849b97cd23d15075e193e",
+    "experiments/adaptive_20/policy_stats_paper930.json": "6d3839baf2aef45e013c6dfa990115962d729e1374e5ed12ae0bfffa3444213b",
+    "experiments/adaptive_20/E04_protocol.md": "03480404f0cce1afaa9606419c6cfeb0ed22ccd28fbbbdc58129648f0aa730cd",
+    "experiments/adaptive_20/E04_config.json": "25b6e6d1b7b35d0fa9c91e2c23c4fedff936bb1690df9ea3b914e289e6c19745",
+    "experiments/adaptive_20/run_e04.sh": "796f374903f065e9dcfd66efeeb43db26ca8749bf073390a39e9b33045574dc2",
+    "experiments/adaptive_20/run_eval_repro.py": "9dfa9985db20e91941221fc880c0e36081e279312d7e171a4f938ba5aa4cf50d",
+    "experiments/adaptive_20/run_eval_repro_greedy.py": "18e708f0ade29b19a754064e81dc1bfa3c2e25724f9844b46294ca4fe7e9c61b",
+    "experiments/adaptive_20/analyze_e04.py": "31248f956ec504c7d0d68c028f75ce0b00ac48c9af4e1f3bee8a468b5ca5d8e4",
+    "experiments/adaptive_20/posthoc_error_analysis_e04.py": "974c239bae3352b576746446c6d72e3908657af9ce0f03f7d3c3009d0d7235d0",
+    "src/doctor/adaptive_policy_risk_state_e04.py": "6c68c1975918e6270339395e5552f2e8561807142c6433692d56415f674110b8",
+    "src/doctor/doctor_adaptive_risk_deadline_e04.py": "62c27f45907d31a520ff27d3e51f8fc1b0b86cdd3a9976faa312a5200a243deb",
+    "src/doctor/doctor_adaptive_risk_state_e04.py": "72ec4da24bd0cda1d6572989add2a0ff200c1636546c1bce6affdc012852c9e8",
+    "src/patient/patient_v3det.py": "f85f9dbdf79153289522868a3b08e590367ae70adb135903d21303fa843a7835",
+    "tests/test_adaptive_policy_risk_state_e04.py": "883fe600aa21aedd6da8c88f9e2efc85b4ccebc013a543c1e8922bf2bcb573ac",
+    "tests/test_analyze_e04.py": "f110ab5e8b03d33a27b66f3d704ae8fd8f41290b686b130438804c3fafbe33a5",
+    "evaluation_results/adaptive_20/E03_20260812/adaptive_ig_intake_e03/dialogues_adaptive_ig_intake_e03_Qwen3-8B_127.0.0.1_9060_evaluation_cases_20260812_192937.json": "c77682879a417bea21b15a65f65c321c576cd41c7c0fb7bf198f05e17373531e",
+    "evaluation_results/adaptive_20/E03_20260812/adaptive_ig_intake_e03/diagnosis_details_2class_Qwen3-8B_127.0.0.1_9060_20260812_193216.json": "208870ce4ec0c76eb3da03f72e7d4beeb0fb28512a1bfb23938719739a0acf2d",
+    "evaluation_results/adaptive_20/E03_20260812/adaptive_ig_intake_e03/diagnosis_details_4class_Qwen3-8B_127.0.0.1_9060_20260812_193216.json": "e5d606fb952356dc49259352cdef58893c66b7acd4ad469e4e05a79687d273cf",
+    "evaluation_results/adaptive_20/E03_20260812/adaptive_ig_intake_e03/diagnosis_details_12class_Qwen3-8B_127.0.0.1_9060_20260812_193216.json": "81de04e17cda27fa78782e5ec67d360ee24705c748b063f1e23277ee9983aa7d"
+  },
+  "artifact_hashes": {
+    "evaluation_results/adaptive_20/E04_20260814/adaptive_risk_deadline_e04/diagnosis_details_12class_Qwen3-8B_127.0.0.1_9060_20260814_114422.json": {
+      "bytes": 221020,
+      "sha256": "982d95cdd5b02b2ba5140e5975eb13b3ab5c1146f1a44a2eccdcebaff2f71246"
+    },
+    "evaluation_results/adaptive_20/E04_20260814/adaptive_risk_deadline_e04/diagnosis_details_2class_Qwen3-8B_127.0.0.1_9060_20260814_114422.json": {
+      "bytes": 7876,
+      "sha256": "e2b79999fefe35b3fe1667d9272fa600b24028c888194b32074bf946dd32ed6b"
+    },
+    "evaluation_results/adaptive_20/E04_20260814/adaptive_risk_deadline_e04/diagnosis_details_4class_Qwen3-8B_127.0.0.1_9060_20260814_114422.json": {
+      "bytes": 70555,
+      "sha256": "d77beaff1b1d7705378fc1f50b4b9aad5297641ce077750851eb79ab4f121d51"
+    },
+    "evaluation_results/adaptive_20/E04_20260814/adaptive_risk_deadline_e04/dialogues_adaptive_risk_deadline_e04_Qwen3-8B_127.0.0.1_9060_evaluation_cases_20260814_114147.json": {
+      "bytes": 215650,
+      "sha256": "e62e962cc28060e454a4649064aa86ba15dc97ba1bed0cfaa321891dd65be7b1"
+    },
+    "evaluation_results/adaptive_20/E04_20260814/adaptive_risk_deadline_e04/evaluation_summary.json": {
+      "bytes": 1707,
+      "sha256": "9bbfaf842840150338f3e4896d162764daf6449bc86442d6a76edf11c403e55f"
+    },
+    "evaluation_results/adaptive_20/E04_20260814/adaptive_risk_deadline_e04/evaluation_summary.xlsx": {
+      "bytes": 5287,
+      "sha256": "61f31e27b048ed5312d1e60d9957165e2d76e2eb710ef229bbd9acf66a2dc2e4"
+    },
+    "evaluation_results/adaptive_20/E04_20260814/adaptive_risk_deadline_e04/generation.log": {
+      "bytes": 235793,
+      "sha256": "007b9d2cdd14fecf4d0c090799fbb0ad3ac64a7c98b3f670f4450cdbdd4f798f"
+    },
+    "evaluation_results/adaptive_20/E04_20260814/adaptive_risk_deadline_e04/verification.log": {
+      "bytes": 4282,
+      "sha256": "13a66e4d5e2da2b563527fbb6387db0d0dda08e5bef4fada1b5b75aef5295bad"
+    },
+    "evaluation_results/adaptive_20/E04_20260814/adaptive_risk_state_e04/diagnosis_details_12class_Qwen3-8B_127.0.0.1_9060_20260814_115544.json": {
+      "bytes": 222479,
+      "sha256": "56a8047e22791c4abb2fe458acfd9c36efd3ab2350c3f9b167b691c8bc8df982"
+    },
+    "evaluation_results/adaptive_20/E04_20260814/adaptive_risk_state_e04/diagnosis_details_2class_Qwen3-8B_127.0.0.1_9060_20260814_115544.json": {
+      "bytes": 8068,
+      "sha256": "a332024f66b98a75b8d44eac8bbf6bce71f5c7201ad1c4273c8857daf1224760"
+    },
+    "evaluation_results/adaptive_20/E04_20260814/adaptive_risk_state_e04/diagnosis_details_4class_Qwen3-8B_127.0.0.1_9060_20260814_115544.json": {
+      "bytes": 72079,
+      "sha256": "dfc446a90054604e34abcc8ea79cfbbd13d3d4faf79c40c1b699aa69e8b901b2"
+    },
+    "evaluation_results/adaptive_20/E04_20260814/adaptive_risk_state_e04/dialogues_adaptive_risk_state_e04_Qwen3-8B_127.0.0.1_9060_evaluation_cases_20260814_115315.json": {
+      "bytes": 216397,
+      "sha256": "059df9888773259259980c5625b7578e154bfc4500a4e567befa6af325fdfc1d"
+    },
+    "evaluation_results/adaptive_20/E04_20260814/adaptive_risk_state_e04/evaluation_summary.json": {
+      "bytes": 1695,
+      "sha256": "74347dd1ee2c8795c740b35a5bf089dc49e77494e98119b4d727d4914c45e9e2"
+    },
+    "evaluation_results/adaptive_20/E04_20260814/adaptive_risk_state_e04/evaluation_summary.xlsx": {
+      "bytes": 5290,
+      "sha256": "2c2870163700d5310b74be191b4edde9c5904a388bf97910f4d4593f5b41c4ff"
+    },
+    "evaluation_results/adaptive_20/E04_20260814/adaptive_risk_state_e04/generation.log": {
+      "bytes": 229998,
+      "sha256": "dde262c521aad2a126e6d91aa3e7ed5db75fc7f58c52201c5399bf19d1553577"
+    },
+    "evaluation_results/adaptive_20/E04_20260814/adaptive_risk_state_e04/verification.log": {
+      "bytes": 4246,
+      "sha256": "dd49d8c8adc3bc0ad5c4c69e9e04c7b75b17cd9447ef6050f22e6c665e3986aa"
+    },
+    "evaluation_results/adaptive_20/E04_20260814/analysis_summary.json": {
+      "bytes": 11104,
+      "sha256": "7980ce2b18039a2ae8538758ce833950baed9e3e4cb85d7299507420e1135673"
+    },
+    "evaluation_results/adaptive_20/E04_20260814/analysis_summary.md": {
+      "bytes": 1047,
+      "sha256": "2658a9713103f640a74311fa90ec49f2f7d09e48e079bf045660f60da9f598b7"
+    },
+    "evaluation_results/adaptive_20/E04_20260814/case_metrics.csv": {
+      "bytes": 12692,
+      "sha256": "46f592e35644d0115c43e4fed7021fb3f54149c16193627ba67b81eb5b3af568"
+    },
+    "evaluation_results/adaptive_20/E04_20260814/execution_log.md": {
+      "bytes": 1362,
+      "sha256": "d14db604e0798ada622cf5f7fc1fea65ee1cc9a5d365d64fddf77369466fc6f2"
+    },
+    "evaluation_results/adaptive_20/E04_20260814/posthoc_error_analysis.json": {
+      "bytes": 3470,
+      "sha256": "09f6ab3710c9f06e529ff42de4384d34a329faf3cd490523aa587590b3c0d708"
+    },
+    "evaluation_results/adaptive_20/E04_20260814/posthoc_error_analysis.md": {
+      "bytes": 1665,
+      "sha256": "29006d561309819054a2b11ac5d5bb063387cc7b6794c187f224bbf9d89f5b50"
+    },
+    "evaluation_results/adaptive_20/E04_20260814/prefix_audit.json": {
+      "bytes": 4189,
+      "sha256": "5c2e0555686d3f071d4257b07d73f131c5588110843357a264cf5c8f3e71163c"
+    },
+    "evaluation_results/adaptive_20/E04_20260814/vllm.log": {
+      "bytes": 131537,
+      "sha256": "2fa343ea5923053200609e57d29bfffe89827e8e9dede91bb405dbf120fa3cfc"
+    }
+  },
+  "internal_holdout_used": false,
+  "test_split_used": false
+}

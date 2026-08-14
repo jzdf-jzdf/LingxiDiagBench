@@ -1,0 +1,162 @@
+[
+  {
+    "sample_id": "300761978",
+    "prefix_through_screen_equal": true,
+    "screen_turn_equal": true,
+    "screen_status_equal": true,
+    "deadline_status": "negative",
+    "full_status": "negative"
+  },
+  {
+    "sample_id": "301219386",
+    "prefix_through_screen_equal": true,
+    "screen_turn_equal": true,
+    "screen_status_equal": true,
+    "deadline_status": "positive",
+    "full_status": "positive"
+  },
+  {
+    "sample_id": "308267561",
+    "prefix_through_screen_equal": true,
+    "screen_turn_equal": true,
+    "screen_status_equal": true,
+    "deadline_status": "negative",
+    "full_status": "negative"
+  },
+  {
+    "sample_id": "319680008",
+    "prefix_through_screen_equal": true,
+    "screen_turn_equal": true,
+    "screen_status_equal": true,
+    "deadline_status": "positive",
+    "full_status": "positive"
+  },
+  {
+    "sample_id": "320309899",
+    "prefix_through_screen_equal": true,
+    "screen_turn_equal": true,
+    "screen_status_equal": true,
+    "deadline_status": "uncertain",
+    "full_status": "uncertain"
+  },
+  {
+    "sample_id": "324767336",
+    "prefix_through_screen_equal": true,
+    "screen_turn_equal": true,
+    "screen_status_equal": true,
+    "deadline_status": "negative",
+    "full_status": "negative"
+  },
+  {
+    "sample_id": "324794051",
+    "prefix_through_screen_equal": true,
+    "screen_turn_equal": true,
+    "screen_status_equal": true,
+    "deadline_status": "negative",
+    "full_status": "negative"
+  },
+  {
+    "sample_id": "326177305",
+    "prefix_through_screen_equal": true,
+    "screen_turn_equal": true,
+    "screen_status_equal": true,
+    "deadline_status": "negative",
+    "full_status": "negative"
+  },
+  {
+    "sample_id": "328390753",
+    "prefix_through_screen_equal": true,
+    "screen_turn_equal": true,
+    "screen_status_equal": true,
+    "deadline_status": "negative",
+    "full_status": "negative"
+  },
+  {
+    "sample_id": "337522433",
+    "prefix_through_screen_equal": true,
+    "screen_turn_equal": true,
+    "screen_status_equal": true,
+    "deadline_status": "negative",
+    "full_status": "negative"
+  },
+  {
+    "sample_id": "344699340",
+    "prefix_through_screen_equal": true,
+    "screen_turn_equal": true,
+    "screen_status_equal": true,
+    "deadline_status": "negative",
+    "full_status": "negative"
+  },
+  {
+    "sample_id": "350243014",
+    "prefix_through_screen_equal": true,
+    "screen_turn_equal": true,
+    "screen_status_equal": true,
+    "deadline_status": "uncertain",
+    "full_status": "uncertain"
+  },
+  {
+    "sample_id": "364202902",
+    "prefix_through_screen_equal": true,
+    "screen_turn_equal": true,
+    "screen_status_equal": true,
+    "deadline_status": "positive",
+    "full_status": "positive"
+  },
+  {
+    "sample_id": "366430982",
+    "prefix_through_screen_equal": true,
+    "screen_turn_equal": true,
+    "screen_status_equal": true,
+    "deadline_status": "negative",
+    "full_status": "negative"
+  },
+  {
+    "sample_id": "369682855",
+    "prefix_through_screen_equal": true,
+    "screen_turn_equal": true,
+    "screen_status_equal": true,
+    "deadline_status": "negative",
+    "full_status": "negative"
+  },
+  {
+    "sample_id": "372751711",
+    "prefix_through_screen_equal": true,
+    "screen_turn_equal": true,
+    "screen_status_equal": true,
+    "deadline_status": "negative",
+    "full_status": "negative"
+  },
+  {
+    "sample_id": "374602774",
+    "prefix_through_screen_equal": true,
+    "screen_turn_equal": true,
+    "screen_status_equal": true,
+    "deadline_status": "negative",
+    "full_status": "negative"
+  },
+  {
+    "sample_id": "386493731",
+    "prefix_through_screen_equal": true,
+    "screen_turn_equal": true,
+    "screen_status_equal": true,
+    "deadline_status": "positive",
+    "full_status": "positive"
+  },
+  {
+    "sample_id": "387987889",
+    "prefix_through_screen_equal": true,
+    "screen_turn_equal": true,
+    "screen_status_equal": true,
+    "deadline_status": "uncertain",
+    "full_status": "uncertain"
+  },
+  {
+    "sample_id": "397176612",
+    "prefix_through_screen_equal": true,
+    "screen_turn_equal": true,
+    "screen_status_equal": true,
+    "deadline_status": "negative",
+    "full_status": "negative"
+  }
+]

@@ -1,7 +1,12 @@
 import unittest
 
 from src.doctor.adaptive_policy_e01 import fit_statistics
-from src.doctor.adaptive_policy_risk_state_e04 import AdaptivePolicy, FOLLOWUP_STAGES, risk_answer_positive
+from src.doctor.adaptive_policy_risk_state_e04 import (
+    AdaptivePolicy,
+    FOLLOWUP_STAGES,
+    risk_answer_positive,
+    risk_answer_status,
+)
 
 
 class RiskStateE04PolicyTest(unittest.TestCase):
@@ -21,6 +26,8 @@ class RiskStateE04PolicyTest(unittest.TestCase):
         self.assertFalse(risk_answer_positive("没有，我从来没有想过"))
         self.assertTrue(risk_answer_positive("有，但没勇气"))
         self.assertTrue(risk_answer_positive("没有具体计划，但有自伤想法"))
+        self.assertEqual(risk_answer_status("没有想过伤害自己，只是有点累"), "negative")
+        self.assertEqual(risk_answer_status("我不太确定"), "uncertain")
 
     def test_warning_forces_direct_screen(self):
         policy = self.policy()
@@ -64,6 +71,32 @@ class RiskStateE04PolicyTest(unittest.TestCase):
         self.assertNotIn(topic, FOLLOWUP_STAGES)
         self.assertEqual(policy.risk_stage, "closed_negative")
         self.assertNotEqual(trace["reason_code"], "risk_followup")
+
+    def test_uncertain_screen_enters_conservative_followup_branch(self):
+        policy = self.policy()
+        policy.question_count = 2
+        policy.select()
+        policy.observe("我不太确定")
+        topic, trace = policy.select()
+        self.assertEqual(policy.risk_screen_status, "uncertain")
+        self.assertEqual(topic, FOLLOWUP_STAGES[0])
+        self.assertEqual(trace["risk_screen_status"], "uncertain")
+
+    def test_deadline_only_ablation_resumes_information_gain(self):
+        policy = AdaptivePolicy(
+            self.statistics,
+            risk_override=True,
+            risk_screen_deadline=3,
+            followup_enabled=False,
+        )
+        policy.question_count = 2
+        topic, _ = policy.select()
+        self.assertEqual(topic, "risk_screen")
+        policy.observe("有，但没勇气")
+        topic, trace = policy.select()
+        self.assertNotIn(topic, FOLLOWUP_STAGES)
+        self.assertEqual(policy.risk_stage, "screen_nonnegative_unfollowed")
+        self.assertFalse(trace["followup_enabled"])
 
 
 if __name__ == "__main__":
