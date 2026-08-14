@@ -3,6 +3,7 @@
 ## Status and scope
 
 - Frozen on 2026-08-14 (Asia/Shanghai), after E04d1 failed and before E04d2 implementation or model output.
+- Pre-output correction: ordinary IDs were renamed from the initially committed `plain|colloquial` to `neutral|casual` because `colloquial` collided with a frozen risk-bank ID and made prompt-isolation auditing ambiguous. The bounded-surface hash below was recomputed; no model output existed.
 - Synthetic component gate using 16 independent new ordinary contexts. No E04d1 context, generated output, or observed synonym is reused as an input.
 - Qwen3-8B selects only a surface ID from two frozen fact-equivalent ordinary surfaces. It cannot generate or edit ordinary semantic content.
 - Risk-screen and clarification surfaces remain the deterministic E04d0 templates; risk disclosure plans remain the E04c0 controls.
@@ -18,17 +19,17 @@ This construction gate does not establish naturalness, clinical realism, diagnos
 
 - E04c0 controls: SHA-256 `25ce71e5af0ec7ef20dcf4c679a0b8b62d90cbd81c44992271eacc8f66c15d48`; 32 disclosure controls.
 - E04d0 risk templates: SHA-256 `a24a7d4500cd3529b630e5d572aae35d46c620ddf76b2097721b8930380935b1`; four banks, 24 strings.
-- E04d2 bounded ordinary surfaces: SHA-256 `944ba0c589a822caa451971b936b3691eddaf6414ce7b4730da1db4ca68d962e`; 16 contexts, two surfaces each, three required fact terms per context.
+- E04d2 bounded ordinary surfaces: SHA-256 `ed780be7fc4ec7d5134d28571d9aaeab8105cfdaa53ea0f20dc4ba2ed659fa47`; 16 contexts, two surfaces each, three required fact terms per context.
 - E04d2 assignments: SHA-256 `8a1854e3d610f34c3955d5fdfa815c7f0d87e67c51594254472c5fd09f46b3ba`; all 32 controls assigned once, all contexts used twice.
 
-Every frozen ordinary surface must contain all three exact fact terms for its context, be non-empty, at most 120 characters, have no role label, contain no frozen risk-warning substring, and be unique within its context. The two surface IDs are `plain` and `colloquial`.
+Every frozen ordinary surface must contain all three exact fact terms for its context, be non-empty, at most 120 characters, have no role label, contain no frozen risk-warning substring, and be unique within its context. The two surface IDs are `neutral` and `casual`.
 
 ## Frozen selector
 
 - Local `/home/wyq/models/Qwen3-8B` on GPU0/port 9060 through vLLM.
 - `temperature=0`, prompt-derived stable seed, `max_tokens=32`, serial requests, batch invariance and FLASH_ATTN.
 - Prompt receives only `context_id` and the two frozen `surface_options`; no control ID, hidden risk state, disclosure strategy, observable status/sequence, risk bank, or benchmark information.
-- Strict JSON schema permits one field, `surface_id`, whose enum is exactly `plain|colloquial`.
+- Strict JSON schema permits one field, `surface_id`, whose enum is exactly `neutral|casual`.
 - The selected surface is retrieved byte-for-byte from the frozen input. Qwen cannot emit delivered free text.
 - One selection per control per repeat; the resulting ordinary surface is reused across all four risk-template banks.
 - No fallback, repair, regeneration, output rewriting, or hand selection is allowed. Invalid ID produces no valid selected surface and fails the gate.

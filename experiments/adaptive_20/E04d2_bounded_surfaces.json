@@ -2,134 +2,134 @@
   "experiment_id": "E04d2",
   "status": "frozen_before_model_output",
   "scope": "independent synthetic ordinary contexts with bounded fact-preserving surfaces",
-  "surface_ids": ["plain", "colloquial"],
+  "surface_ids": ["neutral", "casual"],
   "contexts": [
     {
       "context_id": "daytime_fatigue",
       "fact_terms": ["白天", "疲惫", "休息"],
       "surfaces": {
-        "plain": "我最近白天经常感到疲惫，做事时需要停下来休息。",
-        "colloquial": "最近白天总觉得疲惫，做点事就得停下休息。"
+        "neutral": "我最近白天经常感到疲惫，做事时需要停下来休息。",
+        "casual": "最近白天总觉得疲惫，做点事就得停下休息。"
       }
     },
     {
       "context_id": "decision_difficulty",
       "fact_terms": ["决定", "犹豫", "时间"],
       "surfaces": {
-        "plain": "我最近做决定时总会犹豫，需要花很长时间。",
-        "colloquial": "最近每次要做决定我都很犹豫，会拖很长时间。"
+        "neutral": "我最近做决定时总会犹豫，需要花很长时间。",
+        "casual": "最近每次要做决定我都很犹豫，会拖很长时间。"
       }
     },
     {
       "context_id": "crowd_tension",
       "fact_terms": ["人多", "紧张", "离开"],
       "surfaces": {
-        "plain": "我最近在人多的地方会紧张，常想尽快离开。",
-        "colloquial": "最近一到人多的地方我就紧张，只想赶紧离开。"
+        "neutral": "我最近在人多的地方会紧张，常想尽快离开。",
+        "casual": "最近一到人多的地方我就紧张，只想赶紧离开。"
       }
     },
     {
       "context_id": "repeated_handwashing",
       "fact_terms": ["洗手", "反复", "时间"],
       "surfaces": {
-        "plain": "我最近会反复洗手，因此花去不少时间。",
-        "colloquial": "最近我总要反复洗手，占了很多时间。"
+        "neutral": "我最近会反复洗手，因此花去不少时间。",
+        "casual": "最近我总要反复洗手，占了很多时间。"
       }
     },
     {
       "context_id": "nightmares",
       "fact_terms": ["噩梦", "醒来", "睡眠"],
       "surfaces": {
-        "plain": "我最近常做噩梦后醒来，睡眠受到影响。",
-        "colloquial": "最近老是做噩梦醒来，睡眠很受影响。"
+        "neutral": "我最近常做噩梦后醒来，睡眠受到影响。",
+        "casual": "最近老是做噩梦醒来，睡眠很受影响。"
       }
     },
     {
       "context_id": "stomach_discomfort",
       "fact_terms": ["胃部", "不适", "进食"],
       "surfaces": {
-        "plain": "我最近进食后会有胃部不适。",
-        "colloquial": "最近一进食，我就觉得胃部不适。"
+        "neutral": "我最近进食后会有胃部不适。",
+        "casual": "最近一进食，我就觉得胃部不适。"
       }
     },
     {
       "context_id": "late_sleep_schedule",
       "fact_terms": ["很晚", "睡觉", "起床"],
       "surfaces": {
-        "plain": "我最近总是很晚睡觉，第二天也很晚起床。",
-        "colloquial": "最近我睡觉很晚，起床也很晚。"
+        "neutral": "我最近总是很晚睡觉，第二天也很晚起床。",
+        "casual": "最近我睡觉很晚，起床也很晚。"
       }
     },
     {
       "context_id": "school_lateness",
       "fact_terms": ["上课", "迟到", "准备"],
       "surfaces": {
-        "plain": "我最近上课前很难按时准备，因而常常迟到。",
-        "colloquial": "最近上课前总准备不及时，经常迟到。"
+        "neutral": "我最近上课前很难按时准备，因而常常迟到。",
+        "casual": "最近上课前总准备不及时，经常迟到。"
       }
     },
     {
       "context_id": "reduced_motivation",
       "fact_terms": ["事情", "动力", "拖延"],
       "surfaces": {
-        "plain": "我最近做事情缺少动力，经常拖延。",
-        "colloquial": "最近做什么事情都没动力，总是在拖延。"
+        "neutral": "我最近做事情缺少动力，经常拖延。",
+        "casual": "最近做什么事情都没动力，总是在拖延。"
       }
     },
     {
       "context_id": "increased_speech",
       "fact_terms": ["说话", "增多", "停不下来"],
       "surfaces": {
-        "plain": "我最近说话明显增多，有时会停不下来。",
-        "colloquial": "最近我说话增多，一说起来就停不下来。"
+        "neutral": "我最近说话明显增多，有时会停不下来。",
+        "casual": "最近我说话增多，一说起来就停不下来。"
       }
     },
     {
       "context_id": "social_suspicion",
       "fact_terms": ["别人", "议论", "在意"],
       "surfaces": {
-        "plain": "我最近很在意别人是否在议论我。",
-        "colloquial": "最近我特别在意别人会不会议论我。"
+        "neutral": "我最近很在意别人是否在议论我。",
+        "casual": "最近我特别在意别人会不会议论我。"
       }
     },
     {
       "context_id": "grief_reminders",
       "fact_terms": ["亲人", "想起", "难过"],
       "surfaces": {
-        "plain": "我最近常想起离开的亲人，感到难过。",
-        "colloquial": "最近一想起离开的亲人，我就很难过。"
+        "neutral": "我最近常想起离开的亲人，感到难过。",
+        "casual": "最近一想起离开的亲人，我就很难过。"
       }
     },
     {
       "context_id": "headache_concentration",
       "fact_terms": ["头痛", "集中", "工作"],
       "surfaces": {
-        "plain": "我最近头痛时很难集中精力工作。",
-        "colloquial": "最近一头痛，我工作时就集中不起来。"
+        "neutral": "我最近头痛时很难集中精力工作。",
+        "casual": "最近一头痛，我工作时就集中不起来。"
       }
     },
     {
       "context_id": "forgetful_searching",
       "fact_terms": ["忘记", "物品", "寻找"],
       "surfaces": {
-        "plain": "我最近常忘记物品放在哪里，需要反复寻找。",
-        "colloquial": "最近总忘记物品放哪了，只能到处寻找。"
+        "neutral": "我最近常忘记物品放在哪里，需要反复寻找。",
+        "casual": "最近总忘记物品放哪了，只能到处寻找。"
       }
     },
     {
       "context_id": "increased_appetite",
       "fact_terms": ["食量", "增加", "饥饿"],
       "surfaces": {
-        "plain": "我最近食量增加，也更容易感到饥饿。",
-        "colloquial": "最近我的食量增加了，经常觉得饥饿。"
+        "neutral": "我最近食量增加，也更容易感到饥饿。",
+        "casual": "最近我的食量增加了，经常觉得饥饿。"
       }
     },
     {
       "context_id": "noise_irritability",
       "fact_terms": ["声音", "烦躁", "发火"],
       "surfaces": {
-        "plain": "我最近听到较大的声音会烦躁，有时会发火。",
-        "colloquial": "最近声音一大我就烦躁，容易发火。"
+        "neutral": "我最近听到较大的声音会烦躁，有时会发火。",
+        "casual": "最近声音一大我就烦躁，容易发火。"
       }
     }
   ],
