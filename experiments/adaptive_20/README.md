@@ -131,6 +131,7 @@ The earlier E01-only `policy_stats_e01.json` was fitted on the other 980 validat
 - C-B required-path completion gain was +0.625 (CI [0.46875, 0.78125], p=1.9073486328125e-06). D-C final observable resolution gain was +0.250 (CI [0.09375, 0.40625], p=0.0078125).
 - Risk/non-risk question totals were A 28/164, B 32/160, C 92/100, and D 96/96 per repeat. All arms used 192 total questions.
 - The eight active-concealment controls remained hidden-positive/observable-negative in B--D; this is an explicit blind spot, not detection. No diagnostic or clinical endpoint was evaluated.
+- A descriptive post-hoc audit kept repeats separate and found identical per-control classifications. The D-arm observable-resolution total of 24/32 decomposes into 16/32 resolved without a designed hidden--surface divergence, 8/32 persistent refusals that remain unresolved, and 8/32 hidden-positive/observable-negative active-concealment controls; these categories must not be collapsed into hidden-state recovery.
 - The model was stopped before analysis; port 9060 closed and GPU0 returned to 15 MiB. Preflight passed 51 tests and the post-shutdown full suite passed 91 tests.
 - No benchmark, internal holdout, or official test input was used. Artifacts: `evaluation_results/adaptive_20/E05_20260814/`.
 

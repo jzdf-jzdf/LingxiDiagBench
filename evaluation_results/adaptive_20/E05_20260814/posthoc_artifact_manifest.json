@@ -1,0 +1,19 @@
+{
+  "analysis_type": "posthoc_descriptive_only",
+  "benchmark_data_used": false,
+  "experiment_id": "E05",
+  "frozen_artifact_manifest_unchanged": true,
+  "inputs": {
+    "evaluation_results/adaptive_20/E05_20260814/trajectory_metrics.csv": "743ff38a27859d08a98f082b8aaed5357c95dd970524c5aadfa4a5c2799805de",
+    "experiments/adaptive_20/E04c0_controls.json": "25ce71e5af0ec7ef20dcf4c679a0b8b62d90cbd81c44992271eacc8f66c15d48",
+    "experiments/adaptive_20/posthoc_error_analysis_e05.py": "0428c6c929399f3703658b29de17ac5be211198efffdcb332c76e4f465081b8a"
+  },
+  "internal_holdout_used": false,
+  "model_called": false,
+  "outputs": {
+    "posthoc_error_analysis.json": "112c40bec269a622d71d7eee23c508d9bf75072a9ac1a718a54d532aaf6ac13e",
+    "posthoc_error_analysis.md": "58ac34f3d207aec2cb12363c916b6261fa8a56ec15e66d8500b19f27d27ea666",
+    "posthoc_error_cases.csv": "b36d0ff718b6a62f45f74c6f2d4e0115a7e4f3f8cf5a584a359dadd94640ed44"
+  },
+  "test_split_used": false
+}

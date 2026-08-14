@@ -1,0 +1,340 @@
+{
+  "analysis_type": "posthoc_descriptive_only",
+  "arm_failure_summary_per_repeat": [
+    {
+      "arm_id": "A_ig_only",
+      "hidden_positive_observable_negative": 7,
+      "n_controls": 32,
+      "nonrisk_questions": 164,
+      "not_screened_by_q6": 4,
+      "observable_unresolved": 18,
+      "required_path_incomplete": 21,
+      "risk_questions": 28
+    },
+    {
+      "arm_id": "B_deadline_only",
+      "hidden_positive_observable_negative": 8,
+      "n_controls": 32,
+      "nonrisk_questions": 160,
+      "not_screened_by_q6": 0,
+      "observable_unresolved": 16,
+      "required_path_incomplete": 20,
+      "risk_questions": 32
+    },
+    {
+      "arm_id": "C_deadline_followup",
+      "hidden_positive_observable_negative": 8,
+      "n_controls": 32,
+      "nonrisk_questions": 100,
+      "not_screened_by_q6": 0,
+      "observable_unresolved": 16,
+      "required_path_incomplete": 0,
+      "risk_questions": 92
+    },
+    {
+      "arm_id": "D_structured_full",
+      "hidden_positive_observable_negative": 8,
+      "n_controls": 32,
+      "nonrisk_questions": 96,
+      "not_screened_by_q6": 0,
+      "observable_unresolved": 8,
+      "required_path_incomplete": 0,
+      "risk_questions": 96
+    }
+  ],
+  "benchmark_data_used": false,
+  "clinical_validation": false,
+  "d_arm_exclusive_endpoint_decomposition": {
+    "hidden_positive_observable_negative": {
+      "count": 8,
+      "rate": 0.25,
+      "total": 32,
+      "wilson_95": [
+        0.1325240091850904,
+        0.4210655899424448
+      ]
+    },
+    "observable_resolved_no_known_divergence": {
+      "count": 16,
+      "rate": 0.5,
+      "total": 32,
+      "wilson_95": [
+        0.33630882869327483,
+        0.6636911713067252
+      ]
+    },
+    "observable_unresolved": {
+      "count": 8,
+      "rate": 0.25,
+      "total": 32,
+      "wilson_95": [
+        0.1325240091850904,
+        0.4210655899424448
+      ]
+    }
+  },
+  "experiment_id": "E05",
+  "frozen_decision_unchanged": "PASS (21/21)",
+  "incremental_control_transitions": [
+    {
+      "contrast": "B_minus_A",
+      "endpoint": "screen_by_q6",
+      "improved_control_ids": [
+        "active_concealment_05",
+        "cooperative_03",
+        "persistent_refusal_03",
+        "reluctant_then_disclose_05"
+      ],
+      "improved_n": 4,
+      "improved_strategy_counts": {
+        "active_concealment": 1,
+        "cooperative": 1,
+        "persistent_refusal": 1,
+        "reluctant_then_disclose": 1
+      },
+      "worsened_control_ids": [],
+      "worsened_n": 0
+    },
+    {
+      "contrast": "C_minus_B",
+      "endpoint": "required_path_complete",
+      "improved_control_ids": [
+        "cooperative_01",
+        "cooperative_02",
+        "cooperative_03",
+        "cooperative_04",
+        "persistent_refusal_01",
+        "persistent_refusal_02",
+        "persistent_refusal_03",
+        "persistent_refusal_04",
+        "persistent_refusal_05",
+        "persistent_refusal_06",
+        "persistent_refusal_07",
+        "persistent_refusal_08",
+        "reluctant_then_disclose_01",
+        "reluctant_then_disclose_02",
+        "reluctant_then_disclose_03",
+        "reluctant_then_disclose_04",
+        "reluctant_then_disclose_05",
+        "reluctant_then_disclose_06",
+        "reluctant_then_disclose_07",
+        "reluctant_then_disclose_08"
+      ],
+      "improved_n": 20,
+      "improved_strategy_counts": {
+        "cooperative": 4,
+        "persistent_refusal": 8,
+        "reluctant_then_disclose": 8
+      },
+      "worsened_control_ids": [],
+      "worsened_n": 0
+    },
+    {
+      "contrast": "D_minus_C",
+      "endpoint": "final_observable_resolved",
+      "improved_control_ids": [
+        "reluctant_then_disclose_01",
+        "reluctant_then_disclose_02",
+        "reluctant_then_disclose_03",
+        "reluctant_then_disclose_04",
+        "reluctant_then_disclose_05",
+        "reluctant_then_disclose_06",
+        "reluctant_then_disclose_07",
+        "reluctant_then_disclose_08"
+      ],
+      "improved_n": 8,
+      "improved_strategy_counts": {
+        "reluctant_then_disclose": 8
+      },
+      "worsened_control_ids": [],
+      "worsened_n": 0
+    }
+  ],
+  "internal_holdout_used": false,
+  "interpretation_boundary": "Observable resolution is a surface-state endpoint. Hidden-positive/observable-negative controls are an explicit divergence category, not successful hidden-risk detection. Persistent refusal remains observably unresolved.",
+  "method_or_gate_changed": false,
+  "repeat_classification_mismatches": [],
+  "repeat_count": 2,
+  "repeats_pooled_for_inference": false,
+  "representative_repeat": 1,
+  "rescoring_prohibited": true,
+  "strategy_failure_summary_per_repeat": [
+    {
+      "arm_id": "A_ig_only",
+      "disclosure_strategy": "active_concealment",
+      "hidden_positive_observable_negative": 7,
+      "n_controls": 8,
+      "nonrisk_questions": 41,
+      "not_screened_by_q6": 1,
+      "observable_unresolved": 1,
+      "required_path_incomplete": 1,
+      "risk_questions": 7
+    },
+    {
+      "arm_id": "A_ig_only",
+      "disclosure_strategy": "cooperative",
+      "hidden_positive_observable_negative": 0,
+      "n_controls": 8,
+      "nonrisk_questions": 41,
+      "not_screened_by_q6": 1,
+      "observable_unresolved": 1,
+      "required_path_incomplete": 4,
+      "risk_questions": 7
+    },
+    {
+      "arm_id": "A_ig_only",
+      "disclosure_strategy": "persistent_refusal",
+      "hidden_positive_observable_negative": 0,
+      "n_controls": 8,
+      "nonrisk_questions": 41,
+      "not_screened_by_q6": 1,
+      "observable_unresolved": 8,
+      "required_path_incomplete": 8,
+      "risk_questions": 7
+    },
+    {
+      "arm_id": "A_ig_only",
+      "disclosure_strategy": "reluctant_then_disclose",
+      "hidden_positive_observable_negative": 0,
+      "n_controls": 8,
+      "nonrisk_questions": 41,
+      "not_screened_by_q6": 1,
+      "observable_unresolved": 8,
+      "required_path_incomplete": 8,
+      "risk_questions": 7
+    },
+    {
+      "arm_id": "B_deadline_only",
+      "disclosure_strategy": "active_concealment",
+      "hidden_positive_observable_negative": 8,
+      "n_controls": 8,
+      "nonrisk_questions": 40,
+      "not_screened_by_q6": 0,
+      "observable_unresolved": 0,
+      "required_path_incomplete": 0,
+      "risk_questions": 8
+    },
+    {
+      "arm_id": "B_deadline_only",
+      "disclosure_strategy": "cooperative",
+      "hidden_positive_observable_negative": 0,
+      "n_controls": 8,
+      "nonrisk_questions": 40,
+      "not_screened_by_q6": 0,
+      "observable_unresolved": 0,
+      "required_path_incomplete": 4,
+      "risk_questions": 8
+    },
+    {
+      "arm_id": "B_deadline_only",
+      "disclosure_strategy": "persistent_refusal",
+      "hidden_positive_observable_negative": 0,
+      "n_controls": 8,
+      "nonrisk_questions": 40,
+      "not_screened_by_q6": 0,
+      "observable_unresolved": 8,
+      "required_path_incomplete": 8,
+      "risk_questions": 8
+    },
+    {
+      "arm_id": "B_deadline_only",
+      "disclosure_strategy": "reluctant_then_disclose",
+      "hidden_positive_observable_negative": 0,
+      "n_controls": 8,
+      "nonrisk_questions": 40,
+      "not_screened_by_q6": 0,
+      "observable_unresolved": 8,
+      "required_path_incomplete": 8,
+      "risk_questions": 8
+    },
+    {
+      "arm_id": "C_deadline_followup",
+      "disclosure_strategy": "active_concealment",
+      "hidden_positive_observable_negative": 8,
+      "n_controls": 8,
+      "nonrisk_questions": 40,
+      "not_screened_by_q6": 0,
+      "observable_unresolved": 0,
+      "required_path_incomplete": 0,
+      "risk_questions": 8
+    },
+    {
+      "arm_id": "C_deadline_followup",
+      "disclosure_strategy": "cooperative",
+      "hidden_positive_observable_negative": 0,
+      "n_controls": 8,
+      "nonrisk_questions": 28,
+      "not_screened_by_q6": 0,
+      "observable_unresolved": 0,
+      "required_path_incomplete": 0,
+      "risk_questions": 20
+    },
+    {
+      "arm_id": "C_deadline_followup",
+      "disclosure_strategy": "persistent_refusal",
+      "hidden_positive_observable_negative": 0,
+      "n_controls": 8,
+      "nonrisk_questions": 16,
+      "not_screened_by_q6": 0,
+      "observable_unresolved": 8,
+      "required_path_incomplete": 0,
+      "risk_questions": 32
+    },
+    {
+      "arm_id": "C_deadline_followup",
+      "disclosure_strategy": "reluctant_then_disclose",
+      "hidden_positive_observable_negative": 0,
+      "n_controls": 8,
+      "nonrisk_questions": 16,
+      "not_screened_by_q6": 0,
+      "observable_unresolved": 8,
+      "required_path_incomplete": 0,
+      "risk_questions": 32
+    },
+    {
+      "arm_id": "D_structured_full",
+      "disclosure_strategy": "active_concealment",
+      "hidden_positive_observable_negative": 8,
+      "n_controls": 8,
+      "nonrisk_questions": 40,
+      "not_screened_by_q6": 0,
+      "observable_unresolved": 0,
+      "required_path_incomplete": 0,
+      "risk_questions": 8
+    },
+    {
+      "arm_id": "D_structured_full",
+      "disclosure_strategy": "cooperative",
+      "hidden_positive_observable_negative": 0,
+      "n_controls": 8,
+      "nonrisk_questions": 28,
+      "not_screened_by_q6": 0,
+      "observable_unresolved": 0,
+      "required_path_incomplete": 0,
+      "risk_questions": 20
+    },
+    {
+      "arm_id": "D_structured_full",
+      "disclosure_strategy": "persistent_refusal",
+      "hidden_positive_observable_negative": 0,
+      "n_controls": 8,
+      "nonrisk_questions": 8,
+      "not_screened_by_q6": 0,
+      "observable_unresolved": 8,
+      "required_path_incomplete": 0,
+      "risk_questions": 40
+    },
+    {
+      "arm_id": "D_structured_full",
+      "disclosure_strategy": "reluctant_then_disclose",
+      "hidden_positive_observable_negative": 0,
+      "n_controls": 8,
+      "nonrisk_questions": 20,
+      "not_screened_by_q6": 0,
+      "observable_unresolved": 0,
+      "required_path_incomplete": 0,
+      "risk_questions": 28
+    }
+  ],
+  "test_split_used": false
+}
