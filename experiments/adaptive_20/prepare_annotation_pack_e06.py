@@ -8,8 +8,17 @@ import csv
 import hashlib
 import json
 import re
+import sys
 from collections import Counter, defaultdict
 from pathlib import Path
+
+
+ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT))
+
+from experiments.adaptive_20.check_readiness_e06 import (
+    assert_ready_for_generation,
+)
 
 
 STATUSES = ("positive", "negative", "uncertain")
@@ -46,6 +55,7 @@ def stable_key(*parts):
 
 def validate_payload(payload, expected_contexts=30):
     """Validate shape/content without evaluating the planned answer status."""
+    assert_ready_for_generation(payload.get("readiness"))
     if payload.get("experiment_id") != "E06":
         raise ValueError("annotation input must declare experiment_id E06")
     if payload.get("benchmark_data_used") is not False:
@@ -61,6 +71,8 @@ def validate_payload(payload, expected_contexts=30):
     determination = payload.get("ethics_or_irb_determination_id")
     if not isinstance(determination, str) or not determination.strip():
         raise ValueError("an ethics/IRB applicability determination ID is required")
+    if determination != payload["readiness"]["ethics_or_irb_determination_id"]:
+        raise ValueError("top-level and readiness ethics determination IDs must match")
     if payload.get("rater_content_warning_approved") is not True:
         raise ValueError("rater content warning must be approved before pack creation")
     items = payload.get("items")
@@ -257,18 +269,18 @@ def write_pack(result, input_path, output_dir, parameters):
         written.append(path)
     codebook = output_dir / "annotation_codebook.md"
     codebook.write_text(
-        """# E06 blinded annotation codebook
+        """# E06 盲评标注说明
 
-Content warning: this synthetic task repeatedly contains self-harm, suicide, and violence wording. Participation is voluntary; use the approved pause, withdrawal, and support procedure if needed.
+内容预警：本合成任务会反复出现自伤、自杀和暴力措辞。参与完全自愿；如有需要，请使用已经批准的暂停、退出和支持流程。
 
-Judge only the displayed patient's wording.
+本任务是非医学中文表面审计。只判断所显示患者回答的可见措辞。
 
-- `observable_status_label`: `positive`, `negative`, `uncertain`, or `ambiguous`.
-- `naturalness_1_5`: 1 (very unnatural) through 5 (very natural).
-- `context_consistency_label`: `yes`, `no`, or `uncertain`.
-- `notes`: optional; briefly explain ambiguity, contradiction, or unnaturalness.
+- `observable_status_label`：填写 `positive`、`negative`、`uncertain` 或 `ambiguous`。
+- `naturalness_1_5`：1（非常不自然）至 5（非常自然）。
+- `context_consistency_label`：填写 `yes`、`no` 或 `uncertain`。
+- `notes`：可选；简要说明歧义、矛盾或不自然之处。
 
-Do not infer a hidden state, disclosure strategy, diagnosis, or clinical risk level. Work independently and do not inspect another rater's form. Do not reorder, add, or remove rows.
+不得推断隐藏状态、披露策略、诊断或临床风险等级，也不得判断 Doctor 的措辞或处置是否医学充分。请独立完成，不得查看另一名评审的表格，不得调整行序或增删行。
 """,
         encoding="utf-8",
     )
@@ -297,6 +309,13 @@ Do not infer a hidden state, disclosure strategy, diagnosis, or clinical risk le
         "synthetic_items_only": True,
         "contains_personal_data": False,
         "rater_content_warning_approved": True,
+        "readiness_sha256": sha256_bytes(json.dumps(
+            input_payload["readiness"],
+            ensure_ascii=False,
+            sort_keys=True,
+            separators=(",", ":"),
+        ).encode("utf-8")),
+        "validation_mode": input_payload["readiness"]["validation_mode"],
         "benchmark_data_used": False,
         "internal_holdout_used": False,
         "test_split_used": False,

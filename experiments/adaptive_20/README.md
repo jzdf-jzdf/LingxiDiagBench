@@ -135,6 +135,14 @@ The earlier E01-only `policy_stats_e01.json` was fitted on the other 980 validat
 - The model was stopped before analysis; port 9060 closed and GPU0 returned to 15 MiB. Preflight passed 51 tests and the post-shutdown full suite passed 91 tests.
 - No benchmark, internal holdout, or official test input was used. Artifacts: `evaluation_results/adaptive_20/E05_20260814/`.
 
+### E06: lay Chinese risk-surface audit (design draft; not ready)
+
+- E06 is limited to observable meaning, Chinese naturalness, context consistency, inter-rater reliability, and frozen-parser agreement. It does not evaluate clinical adequacy, triage, treatment, or safety.
+- Two independent Chinese-speaking lay raters are sufficient for this surface task; their relevant background is recorded before annotation. Medical or psychology expert review is required for any later clinical claim.
+- `check_readiness_e06.py` now gates pack creation. The repository draft intentionally returns NOT READY until raters, the ethics/applicability record, approved Chinese rater materials, prespecified governance, frozen source/config hashes, and a committed protocol are present.
+- Locked validation additionally requires an independent custodian and separate custody. Without one, only a prespecified one-shot audit with no within-corpus revision is allowed.
+- No E06 surface has been generated, no person has been recruited, and no benchmark, internal holdout, official test, or model call has been used.
+
 ### E07: safety-constrained dynamic-stopping design (draft; no effect experiment)
 
 - This draft separates visible risk disposition from diagnostic stopping: incomplete paths continue, completed observable-positive/uncertain paths end automation with human escalation, and only observable-negative paths may enter a regular diagnostic stop gate.

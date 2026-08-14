@@ -65,6 +65,8 @@ Formal success thresholds are intentionally not set in this draft. They must be 
 ## Tooling in this draft
 
 - `prepare_annotation_pack_e06.py`: validates the six-cell context design, fixes context-level splits, blinds fields, creates independent rater orderings, and hashes the pack.
+- `check_readiness_e06.py` and `E06_readiness_draft.json`: fail closed until the two raters, ethics/applicability determination, approved rater materials, prespecified governance rules, frozen input hashes, protocol commit, and either independent custody or a one-shot no-revision commitment are recorded. The checked readiness snapshot is hashed into the pack manifest.
+- `E06_lay_rater_materials_draft.md`: unapproved participant-information, content-warning, non-clinical task, metadata, withdrawal, and support template. Placeholders prohibit recruitment.
 - `split_completed_annotations_e06.py`: must be run by the custodian outside the researcher-accessible workspace; it releases calibration forms and writes validation forms to a separate non-nested custody directory without printing labels.
 - `score_annotations_e06.py`: validates completed forms, calculates agreement and parser metrics, and exports unresolved disagreements without defining a PASS threshold.
 - `tests/test_annotation_e06.py`: verifies split isolation, blinding, deterministic ordering, schema rejection, and agreement calculations.

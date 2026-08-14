@@ -22,6 +22,7 @@ from experiments.adaptive_20.split_completed_annotations_e06 import (
     ensure_separate_directories,
     split_completed_forms,
 )
+from tests.test_readiness_e06 import ready_payload
 
 
 def fixture_payload(contexts=2):
@@ -41,10 +42,13 @@ def fixture_payload(contexts=2):
             })
     return {
         "experiment_id": "E06",
+        "readiness": ready_payload(),
         "items": items,
         "synthetic_items_only": True,
         "contains_personal_data": False,
-        "ethics_or_irb_determination_id": "unit-test-only",
+        "ethics_or_irb_determination_id": (
+            "institutional-determination-2026-001"
+        ),
         "rater_content_warning_approved": True,
         "benchmark_data_used": False,
         "internal_holdout_used": False,
@@ -113,6 +117,24 @@ class AnnotationE06Test(unittest.TestCase):
             payload[field] = value
             with self.subTest(field=field), self.assertRaises(ValueError):
                 validate_payload(payload, expected_contexts=2)
+
+    def test_pack_creation_rejects_unready_governance(self):
+        payload = fixture_payload()
+        readiness_path = (
+            Path(__file__).resolve().parents[1]
+            / "experiments"
+            / "adaptive_20"
+            / "E06_readiness_draft.json"
+        )
+        payload["readiness"] = json.loads(readiness_path.read_text(encoding="utf-8"))
+        with self.assertRaises(ValueError):
+            validate_payload(payload, expected_contexts=2)
+
+    def test_ethics_record_must_match_readiness_snapshot(self):
+        payload = fixture_payload()
+        payload["ethics_or_irb_determination_id"] = "different-determination"
+        with self.assertRaises(ValueError):
+            validate_payload(payload, expected_contexts=2)
 
     def test_context_split_is_deterministic_and_disjoint(self):
         ids = [f"c{index}" for index in range(30)]
@@ -197,6 +219,11 @@ class AnnotationE06Test(unittest.TestCase):
                 "locked_validation": 6,
             })
             self.assertFalse(manifest["validation_key_is_encrypted"])
+            self.assertEqual(manifest["validation_mode"], "locked_validation")
+            self.assertEqual(len(manifest["readiness_sha256"]), 64)
+            codebook = (output / "annotation_codebook.md").read_text(encoding="utf-8")
+            self.assertIn("非医学中文表面审计", codebook)
+            self.assertIn("不得判断", codebook)
             with (output / "rater_A_form.csv").open(encoding="utf-8", newline="") as handle:
                 rows = list(csv.DictReader(handle))
             self.assertEqual(len(rows), 12)

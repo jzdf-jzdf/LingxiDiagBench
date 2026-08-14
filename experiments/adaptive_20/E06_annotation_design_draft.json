@@ -19,6 +19,8 @@
   "clinical_adequacy_evaluated": false,
   "clinical_safety_or_management_claims_authorized": false,
   "medical_or_psychology_expert_review_required_before_clinical_claims": true,
+  "readiness_gate": "E06-readiness-v1",
+  "readiness_gate_fail_closed": true,
   "validation_label_custodian_required": true,
   "ethics_or_irb_determination_required_before_recruitment": true,
   "synthetic_items_must_contain_no_personal_data": true,
