@@ -151,6 +151,7 @@ The earlier E01-only `policy_stats_e01.json` was fitted on the other 980 validat
 - The audit does not estimate dynamic-stopping efficacy or authorize E07 model execution. E06 is deferred and natural-language/clinical claims remain excluded; candidate-split authorization, frozen prefix diagnosis, thresholds, and a committed non-inferiority plan are prerequisites.
 - No benchmark dialogue, internal holdout, official test, or model call was used. Artifacts: `evaluation_results/adaptive_20/E07_stop_gate_design_audit_20260814/`.
 - Literature-aligned E07 revision: question selection is separated from stopping; stopping candidates are now S0 fixed budget, S1 confidence only, S2 confidence + low IG, S3 stability enhanced, and Full risk gated. A proposed 830-fit/100-calibration split was deterministically derived only from the existing paper-fit side (25 cases per four-class label); calibration cases were not materialized, thresholds remain unset, and no model run was authorized.
+- Offline replay preparation: a draft grid contains 1 S0, 15 S1, 60 S2, and 120 S3 rules (196 total). One complete six-question trajectory per case will be reused for every rule; stop logic is isolated from Verifier predictions, and risk-only turns cannot count toward S3 stability. Ten focused tests pass. The benchmark tolerance and non-inferiority margin remain unset, and the official conversation generator cannot be used until a dedicated prefix-trace collector preserves Doctor reasoning.
 
 ## Reproducibility conventions
 
