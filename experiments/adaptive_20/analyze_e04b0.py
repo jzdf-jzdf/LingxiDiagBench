@@ -160,7 +160,7 @@ def main():
             "clarification_response_r2", "clarification_status_r2", "final_status_r2",
             "repeat_exact",
         ]
-        writer = csv.DictWriter(handle, fieldnames=fields)
+        writer = csv.DictWriter(handle, fieldnames=fields, lineterminator="\n")
         writer.writeheader()
         for a, b in pairs:
             writer.writerow({

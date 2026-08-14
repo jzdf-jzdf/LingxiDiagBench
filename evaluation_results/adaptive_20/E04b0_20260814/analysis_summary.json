@@ -1,0 +1,35 @@
+{
+  "experiment_id": "E04b0",
+  "scope": "synthetic protocol-conformance component gate",
+  "overall_pass": false,
+  "gate": {
+    "frozen_input_hash_and_shape": true,
+    "static_parser_controls_18_of_18": true,
+    "both_repeats_complete_24_of_24": true,
+    "structured_initial_target_both_repeats_12_of_12": true,
+    "structured_no_clarification_both_repeats_12_of_12": true,
+    "ambiguous_initial_uncertain_both_repeats_12_of_12": false,
+    "ambiguous_exactly_one_clarification_both_repeats_12_of_12": false,
+    "ambiguous_final_target_both_repeats_12_of_12": false,
+    "zero_unresolved_after_clarification": true,
+    "raw_and_status_repeatability_24_of_24": false
+  },
+  "counts": {
+    "parser_controls": 18,
+    "static_correct": 18,
+    "model_controls": 24,
+    "structured": 12,
+    "ambiguous": 12,
+    "structured_initial_correct_both": 12,
+    "structured_no_clarification_both": 12,
+    "ambiguous_initial_uncertain_both": 0,
+    "ambiguous_one_clarification_both": 0,
+    "ambiguous_final_correct_both": 6,
+    "unresolved_across_repeats": 0,
+    "repeat_exact": 23
+  },
+  "full_e04b1_authorized": false,
+  "clinical_validation": false,
+  "internal_holdout_used": false,
+  "test_split_used": false
+}

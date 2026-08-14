@@ -18,6 +18,7 @@ INPUTS = [
     "experiments/adaptive_20/E04b0_controls.json",
     "experiments/adaptive_20/run_risk_clarification_e04b0.py",
     "experiments/adaptive_20/analyze_e04b0.py",
+    "experiments/adaptive_20/posthoc_error_analysis_e04b0.py",
     "experiments/adaptive_20/run_e04b0.sh",
     "src/doctor/adaptive_policy_risk_clarify_e04b.py",
     "src/doctor/doctor_adaptive_risk_clarify_e04b.py",

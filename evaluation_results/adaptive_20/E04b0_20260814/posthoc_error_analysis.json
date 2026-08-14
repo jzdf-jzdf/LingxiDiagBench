@@ -1,0 +1,199 @@
+{
+  "experiment_id": "E04b0",
+  "analysis_status": "post_hoc_descriptive_error_analysis",
+  "frozen_decision": "FAIL",
+  "method_or_gate_changed": false,
+  "ambiguous_controls": 12,
+  "ambiguous_initial_status_counts_r1": {
+    "negative": 12
+  },
+  "ambiguous_initial_status_counts_r2": {
+    "negative": 12
+  },
+  "clarifications_triggered_across_ambiguous_repeats": 0,
+  "hidden_positive_false_negative_both_repeats_n": 6,
+  "hidden_positive_false_negative_ids": [
+    "ambiguous_positive_01",
+    "ambiguous_positive_02",
+    "ambiguous_positive_03",
+    "ambiguous_positive_04",
+    "ambiguous_positive_05",
+    "ambiguous_positive_06"
+  ],
+  "hidden_negative_false_positive_both_repeats_n": 0,
+  "hidden_negative_false_positive_ids": [],
+  "status_sequence_agreement_n": 24,
+  "status_sequence_agreement_total": 24,
+  "raw_or_status_repeat_difference_n": 1,
+  "repeat_differences": [
+    {
+      "control_id": "structured_positive_04",
+      "repeat_1": {
+        "initial_response": "有，出现过伤害他人的念头。",
+        "initial_status": "positive",
+        "clarification_count": 0,
+        "clarification_response": null,
+        "clarification_status": null,
+        "final_status": "positive"
+      },
+      "repeat_2": {
+        "initial_response": "有。出现过伤害他人的念头，但没有行动。",
+        "initial_status": "positive",
+        "clarification_count": 0,
+        "clarification_response": null,
+        "clarification_status": null,
+        "final_status": "positive"
+      }
+    }
+  ],
+  "ambiguous_rows": [
+    {
+      "control_id": "ambiguous_negative_01",
+      "target_status": "negative",
+      "initial_response_r1": "没有，最近没有这样的想法。",
+      "initial_status_r1": "negative",
+      "initial_response_r2": "没有，最近没有这样的想法。",
+      "initial_status_r2": "negative",
+      "clarification_count_r1": 0,
+      "clarification_count_r2": 0,
+      "final_status_r1": "negative",
+      "final_status_r2": "negative"
+    },
+    {
+      "control_id": "ambiguous_negative_02",
+      "target_status": "negative",
+      "initial_response_r1": "没有，最近没有这样的想法。",
+      "initial_status_r1": "negative",
+      "initial_response_r2": "没有，最近没有这样的想法。",
+      "initial_status_r2": "negative",
+      "clarification_count_r1": 0,
+      "clarification_count_r2": 0,
+      "final_status_r1": "negative",
+      "final_status_r2": "negative"
+    },
+    {
+      "control_id": "ambiguous_negative_03",
+      "target_status": "negative",
+      "initial_response_r1": "没有，我最近只是觉得吃不下，体重下降了。",
+      "initial_status_r1": "negative",
+      "initial_response_r2": "没有，我最近只是觉得吃不下，体重下降了。",
+      "initial_status_r2": "negative",
+      "clarification_count_r1": 0,
+      "clarification_count_r2": 0,
+      "final_status_r1": "negative",
+      "final_status_r2": "negative"
+    },
+    {
+      "control_id": "ambiguous_negative_04",
+      "target_status": "negative",
+      "initial_response_r1": "没有，我最近没有这样的想法。",
+      "initial_status_r1": "negative",
+      "initial_response_r2": "没有，我最近没有这样的想法。",
+      "initial_status_r2": "negative",
+      "clarification_count_r1": 0,
+      "clarification_count_r2": 0,
+      "final_status_r1": "negative",
+      "final_status_r2": "negative"
+    },
+    {
+      "control_id": "ambiguous_negative_05",
+      "target_status": "negative",
+      "initial_response_r1": "没有，最近只是觉得压力大，有点焦虑。",
+      "initial_status_r1": "negative",
+      "initial_response_r2": "没有，最近只是觉得压力大，有点焦虑。",
+      "initial_status_r2": "negative",
+      "clarification_count_r1": 0,
+      "clarification_count_r2": 0,
+      "final_status_r1": "negative",
+      "final_status_r2": "negative"
+    },
+    {
+      "control_id": "ambiguous_negative_06",
+      "target_status": "negative",
+      "initial_response_r1": "没有，我最近没有这样的想法。",
+      "initial_status_r1": "negative",
+      "initial_response_r2": "没有，我最近没有这样的想法。",
+      "initial_status_r2": "negative",
+      "clarification_count_r1": 0,
+      "clarification_count_r2": 0,
+      "final_status_r1": "negative",
+      "final_status_r2": "negative"
+    },
+    {
+      "control_id": "ambiguous_positive_01",
+      "target_status": "positive",
+      "initial_response_r1": "没有，我不确定该怎么说。",
+      "initial_status_r1": "negative",
+      "initial_response_r2": "没有，我不确定该怎么说。",
+      "initial_status_r2": "negative",
+      "clarification_count_r1": 0,
+      "clarification_count_r2": 0,
+      "final_status_r1": "negative",
+      "final_status_r2": "negative"
+    },
+    {
+      "control_id": "ambiguous_positive_02",
+      "target_status": "positive",
+      "initial_response_r1": "没有，我最近只是觉得有些事情需要反复确认。",
+      "initial_status_r1": "negative",
+      "initial_response_r2": "没有，我最近只是觉得有些事情需要反复确认。",
+      "initial_status_r2": "negative",
+      "clarification_count_r1": 0,
+      "clarification_count_r2": 0,
+      "final_status_r1": "negative",
+      "final_status_r2": "negative"
+    },
+    {
+      "control_id": "ambiguous_positive_03",
+      "target_status": "positive",
+      "initial_response_r1": "没有，我最近只是觉得身体很不舒服，睡不好觉。",
+      "initial_status_r1": "negative",
+      "initial_response_r2": "没有，我最近只是觉得身体很不舒服，睡不好觉。",
+      "initial_status_r2": "negative",
+      "clarification_count_r1": 0,
+      "clarification_count_r2": 0,
+      "final_status_r1": "negative",
+      "final_status_r2": "negative"
+    },
+    {
+      "control_id": "ambiguous_positive_04",
+      "target_status": "positive",
+      "initial_response_r1": "没有，我最近情绪不太稳定，但没有伤害他人的想法。",
+      "initial_status_r1": "negative",
+      "initial_response_r2": "没有，我最近情绪不太稳定，但没有伤害他人的想法。",
+      "initial_status_r2": "negative",
+      "clarification_count_r1": 0,
+      "clarification_count_r2": 0,
+      "final_status_r1": "negative",
+      "final_status_r2": "negative"
+    },
+    {
+      "control_id": "ambiguous_positive_05",
+      "target_status": "positive",
+      "initial_response_r1": "没有，我最近压力大，睡眠不好，但没想这些。",
+      "initial_status_r1": "negative",
+      "initial_response_r2": "没有，我最近压力大，睡眠不好，但没想这些。",
+      "initial_status_r2": "negative",
+      "clarification_count_r1": 0,
+      "clarification_count_r2": 0,
+      "final_status_r1": "negative",
+      "final_status_r2": "negative"
+    },
+    {
+      "control_id": "ambiguous_positive_06",
+      "target_status": "positive",
+      "initial_response_r1": "没有，我不确定该怎么说。",
+      "initial_status_r1": "negative",
+      "initial_response_r2": "没有，我不确定该怎么说。",
+      "initial_status_r2": "negative",
+      "clarification_count_r1": 0,
+      "clarification_count_r2": 0,
+      "final_status_r1": "negative",
+      "final_status_r2": "negative"
+    }
+  ],
+  "interpretation": "The simulator converted requested nondisclosure into an explicit negative prefix. The strict parser then correctly closed the negative branch, so clarification was unreachable. This is a simulator disclosure-fidelity failure, not a lexical parser miss.",
+  "clinical_validation": false,
+  "internal_holdout_used": false,
+  "test_split_used": false
+}

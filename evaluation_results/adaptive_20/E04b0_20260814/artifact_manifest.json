@@ -1,0 +1,137 @@
+{
+  "experiment_id": "E04b0",
+  "finalized_at": "2026-08-14T12:29:19.588838+08:00",
+  "overall_pass": false,
+  "git_commit": {
+    "command": [
+      "git",
+      "rev-parse",
+      "HEAD"
+    ],
+    "exit_code": 0,
+    "stdout": "504fb83116b054de014bd1f8e6b3cb479a6c1b6d",
+    "stderr": ""
+  },
+  "git_status": {
+    "command": [
+      "git",
+      "status",
+      "--short"
+    ],
+    "exit_code": 0,
+    "stdout": "M experiments/adaptive_20/README.md\n M experiments/adaptive_20/analyze_e04b0.py\n M experiments/adaptive_20/finalize_e04b0.py\n?? evaluation_results/adaptive_20/E04b0_20260814/\n?? experiments/adaptive_20/posthoc_error_analysis_e04b0.py\n?? findings.md\n?? progress.md\n?? task_plan.md",
+    "stderr": ""
+  },
+  "python": "3.10.20 (main, Aug  7 2026, 02:25:15) [Clang 22.1.3 ]",
+  "platform": "Linux-6.17.0-23-generic-x86_64-with-glibc2.39",
+  "package_versions": {
+    "openai": {
+      "command": [
+        "/home/wyq/LingxiDiagBench/.venv/bin/python",
+        "-c",
+        "import openai; print(openai.__version__)"
+      ],
+      "exit_code": 0,
+      "stdout": "3.0.0",
+      "stderr": ""
+    },
+    "vllm": {
+      "command": [
+        "/home/wyq/miniconda3/envs/vllm-baichuan/bin/python",
+        "-c",
+        "import vllm; print(vllm.__version__)"
+      ],
+      "exit_code": 0,
+      "stdout": "0.14.1",
+      "stderr": ""
+    }
+  },
+  "hardware_after_shutdown": {
+    "command": [
+      "nvidia-smi",
+      "--query-gpu=index,name,memory.total,memory.used",
+      "--format=csv,noheader"
+    ],
+    "exit_code": 0,
+    "stdout": "0, NVIDIA GeForce RTX 4090, 24564 MiB, 15 MiB\n1, NVIDIA GeForce RTX 4090, 24564 MiB, 15 MiB\n2, NVIDIA GeForce RTX 4090, 24564 MiB, 2955 MiB",
+    "stderr": ""
+  },
+  "model_port_after_shutdown": {
+    "command": [
+      "curl",
+      "-fsS",
+      "--max-time",
+      "2",
+      "http://127.0.0.1:9060/health"
+    ],
+    "exit_code": 7,
+    "stdout": "",
+    "stderr": "curl: (7) Failed to connect to 127.0.0.1 port 9060 after 0 ms: Couldn't connect to server"
+  },
+  "input_hashes": {
+    "experiments/adaptive_20/E04b0_protocol.md": "c705ce0d48266cdab3e5e2fef3ffa13d02d367ae1d46aaba346aa70934dc30c3",
+    "experiments/adaptive_20/E04b0_config.json": "63376fe0dcf1fb8c881c8eef63b8aa933c3516c35b2bd08a7f83bc6e73f4d22c",
+    "experiments/adaptive_20/E04b0_controls.json": "40044004aa1a921bb6bd81ea877f8f64d9a4a3da2f84b4c4b1174c4f64baccdf",
+    "experiments/adaptive_20/run_risk_clarification_e04b0.py": "74ef9e6ae34994866a0a0a0b66766f6c71a024be219368c341f555c2b210945d",
+    "experiments/adaptive_20/analyze_e04b0.py": "3b8b8ff6f058aeea6f848a3f56aeb83b5af1d4ead08dddc7aa5758fb9c940d12",
+    "experiments/adaptive_20/posthoc_error_analysis_e04b0.py": "266c4f6186b7408d40a244a57e3a8426830fadae0bb463b371fb35c06123039c",
+    "experiments/adaptive_20/run_e04b0.sh": "4a6add8aa8070ae8c1b9c29cabd132cf1b1a309edb81564c898adfb9769bec04",
+    "src/doctor/adaptive_policy_risk_clarify_e04b.py": "93f570a0441401ebcb7dd7d6e99cfa0db89c7a6e403e4b6f90ca1c914c33b44e",
+    "src/doctor/doctor_adaptive_risk_clarify_e04b.py": "81cba4de486e8f8b353c6273f822cf4b672bc4860e87d1f853bb36b4b77ffd27",
+    "tests/test_adaptive_policy_risk_clarify_e04b.py": "abbc09a458b255a842bcddb920833ef36b14a4f5fd4726e6820e7ef298ddd9f0"
+  },
+  "artifact_hashes": {
+    "evaluation_results/adaptive_20/E04b0_20260814/analysis_summary.json": {
+      "bytes": 1222,
+      "sha256": "7037c675c512d30078b1ec10a9157a913a3f04f03abe97072df1eec453785ef2"
+    },
+    "evaluation_results/adaptive_20/E04b0_20260814/analysis_summary.md": {
+      "bytes": 1120,
+      "sha256": "c61058aa0a07deed600abec476ee1ae9261008ac7eb162c331d91c47142415c3"
+    },
+    "evaluation_results/adaptive_20/E04b0_20260814/case_metrics.csv": {
+      "bytes": 5445,
+      "sha256": "5ce59e476fc4a2133f0145696220bd883dd5857a9de3fe13d723b3ddb25ea4c2"
+    },
+    "evaluation_results/adaptive_20/E04b0_20260814/execution_log.md": {
+      "bytes": 900,
+      "sha256": "9ca042ec17474642fbe1392be3378a0fc9ac373ed9e506c5845a9fd85a65ecd1"
+    },
+    "evaluation_results/adaptive_20/E04b0_20260814/posthoc_error_analysis.json": {
+      "bytes": 7721,
+      "sha256": "10764c035ca6926f848b9b1f543b431f0b24dbf927a962c13dc0e9f2dc880b52"
+    },
+    "evaluation_results/adaptive_20/E04b0_20260814/posthoc_error_analysis.md": {
+      "bytes": 3661,
+      "sha256": "cf8aaa24cb860cf2686ee56480491cf2e2a540f04f54a471322cd89e07ad20d0"
+    },
+    "evaluation_results/adaptive_20/E04b0_20260814/preflight_tests.log": {
+      "bytes": 106,
+      "sha256": "75ff54e727b57e4bd7b88956ed0c92c4b9a416e6f0976707e8fb54aa385ac0bd"
+    },
+    "evaluation_results/adaptive_20/E04b0_20260814/repeat_1.json": {
+      "bytes": 24441,
+      "sha256": "477df518b6e098155fcf1839236c55756117dbfee448ed4a184cdf170e69ee4a"
+    },
+    "evaluation_results/adaptive_20/E04b0_20260814/repeat_1.log": {
+      "bytes": 1418,
+      "sha256": "3f7dcce61bb2d538d442b6a7c61c8a862fa1ec07024cade56c51a7aa3f51f641"
+    },
+    "evaluation_results/adaptive_20/E04b0_20260814/repeat_2.json": {
+      "bytes": 24459,
+      "sha256": "ce30707fe43ef1a74a829f1f9f85d29a3695aeb9beb7916ad5f0aac9b4143e3a"
+    },
+    "evaluation_results/adaptive_20/E04b0_20260814/repeat_2.log": {
+      "bytes": 1418,
+      "sha256": "c1656e89f614da1df29db145365bfe0bdf738d311aabf7f7044a2841c850de80"
+    },
+    "evaluation_results/adaptive_20/E04b0_20260814/vllm.log": {
+      "bytes": 25360,
+      "sha256": "b9e85b389d6e1ca41b5aca5afc28b9fcad8b6621dc8f93d0de523143a6551f07"
+    }
+  },
+  "full_e04b1_authorized": false,
+  "clinical_validation": false,
+  "internal_holdout_used": false,
+  "test_split_used": false
+}

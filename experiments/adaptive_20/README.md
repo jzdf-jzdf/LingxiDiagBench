@@ -73,6 +73,15 @@ The earlier E01-only `policy_stats_e01.json` was fitted on the other 980 validat
 - Diagnosis endpoints were mixed exploratory opportunity-cost measures. Internal holdout and official test were not used.
 - Artifacts: `evaluation_results/adaptive_20/E04_20260814/`, including the frozen summary, post-hoc error audit, shutdown log, and hash manifest.
 
+### E04b0: structured response and clarification component gate (failed)
+
+- Protocol/config/controls: `E04b0_protocol.md`, `E04b0_config.json`, `E04b0_controls.json`; the preregistration and implementation were committed before model output.
+- Static parser controls passed 18/18; structured-first model controls were correct 12/12 in both repeats with no clarification.
+- All 12 ambiguous-first controls instead began with a negative prefix in both repeats, so clarification triggered 0 times and all 6 hidden-positive controls became false negatives.
+- Parsed status sequences agreed 24/24, but the frozen raw-plus-status exact-repeat gate was 23/24.
+- Frozen overall result: FAIL; E04b1 remains unauthorized. No benchmark development case, internal holdout, or official test input was used.
+- Artifacts: `evaluation_results/adaptive_20/E04b0_20260814/`, including post-hoc failure audit, shutdown evidence, and hash manifest.
+
 ## Reproducibility conventions
 
 - Use GPU0 only; GPU2 may contain an unrelated process.
