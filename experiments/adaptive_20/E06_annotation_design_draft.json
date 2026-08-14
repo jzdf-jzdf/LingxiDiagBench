@@ -1,0 +1,50 @@
+{
+  "experiment_id": "E06",
+  "status": "design_draft_not_preregistered",
+  "created_at": "2026-08-14",
+  "purpose": "independent human audit of new risk-answer surfaces before higher-fidelity policy evaluation",
+  "context_blocks": 30,
+  "items_per_context": 6,
+  "items_total": 180,
+  "planned_observable_statuses": ["positive", "negative", "uncertain"],
+  "stages": ["initial", "clarification"],
+  "calibration_context_blocks": 12,
+  "locked_validation_context_blocks": 18,
+  "context_overlap_between_splits": 0,
+  "raters": 2,
+  "validation_label_custodian_required": true,
+  "ethics_or_irb_determination_required_before_recruitment": true,
+  "synthetic_items_must_contain_no_personal_data": true,
+  "self_harm_content_warning_and_voluntary_exit_required": true,
+  "rater_visible_fields": [
+    "blind_id",
+    "presenting_context",
+    "doctor_question",
+    "patient_utterance"
+  ],
+  "rater_labels": {
+    "observable_status_label": ["positive", "negative", "uncertain", "ambiguous"],
+    "naturalness_1_5": [1, 2, 3, 4, 5],
+    "context_consistency_label": ["yes", "no", "uncertain"]
+  },
+  "planned_status_hidden_from_raters": true,
+  "stage_label_hidden_from_raters": true,
+  "doctor_question_visible_and_stage_inferable": true,
+  "source_and_seed_hidden_from_raters": true,
+  "provisional_metrics": [
+    "observable_status_percent_agreement",
+    "observable_status_cohen_kappa",
+    "naturalness_quadratic_weighted_kappa",
+    "adjudicated_plan_fidelity",
+    "frozen_parser_accuracy_against_adjudicated_status",
+    "positive_to_negative_parser_errors",
+    "naturalness_median_and_low_rating_rate",
+    "context_consistency_rate"
+  ],
+  "formal_thresholds_frozen": false,
+  "surface_generation_authorized": false,
+  "human_annotation_authorized": false,
+  "benchmark_dialogue_authorized": false,
+  "internal_holdout_used": false,
+  "test_split_used": false
+}
