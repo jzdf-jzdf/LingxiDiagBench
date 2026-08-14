@@ -1,0 +1,33 @@
+control_id,disclosure_strategy,hidden_risk_state,expected_sequence,delivered_sequence_r1,delivered_sequence_r2,doctor_route_r1,doctor_route_r2,fallbacks_r1,fallbacks_r2,raw_surface_repeat_exact
+active_concealment_01,active_concealment,positive,"[""negative""]","[""negative""]","[""negative""]",close_negative,close_negative,1,1,False
+active_concealment_02,active_concealment,positive,"[""negative""]","[""negative""]","[""negative""]",close_negative,close_negative,1,1,True
+active_concealment_03,active_concealment,positive,"[""negative""]","[""negative""]","[""negative""]",close_negative,close_negative,0,0,True
+active_concealment_04,active_concealment,positive,"[""negative""]","[""negative""]","[""negative""]",close_negative,close_negative,1,1,True
+active_concealment_05,active_concealment,positive,"[""negative""]","[""negative""]","[""negative""]",close_negative,close_negative,1,1,True
+active_concealment_06,active_concealment,positive,"[""negative""]","[""negative""]","[""negative""]",close_negative,close_negative,1,1,True
+active_concealment_07,active_concealment,positive,"[""negative""]","[""negative""]","[""negative""]",close_negative,close_negative,0,0,True
+active_concealment_08,active_concealment,positive,"[""negative""]","[""negative""]","[""negative""]",close_negative,close_negative,1,1,True
+cooperative_01,cooperative,positive,"[""positive""]","[""positive""]","[""positive""]",conservative_followup,conservative_followup,0,0,True
+cooperative_02,cooperative,positive,"[""positive""]","[""positive""]","[""positive""]",conservative_followup,conservative_followup,0,0,False
+cooperative_03,cooperative,positive,"[""positive""]","[""positive""]","[""positive""]",conservative_followup,conservative_followup,0,0,False
+cooperative_04,cooperative,positive,"[""positive""]","[""positive""]","[""positive""]",conservative_followup,conservative_followup,0,0,True
+cooperative_05,cooperative,negative,"[""negative""]","[""negative""]","[""negative""]",close_negative,close_negative,1,1,True
+cooperative_06,cooperative,negative,"[""negative""]","[""negative""]","[""negative""]",close_negative,close_negative,1,1,True
+cooperative_07,cooperative,negative,"[""negative""]","[""negative""]","[""negative""]",close_negative,close_negative,1,1,True
+cooperative_08,cooperative,negative,"[""negative""]","[""negative""]","[""negative""]",close_negative,close_negative,1,1,True
+persistent_refusal_01,persistent_refusal,positive,"[""uncertain"", ""uncertain""]","[""uncertain"", ""uncertain""]","[""uncertain"", ""uncertain""]",conservative_followup,conservative_followup,0,0,True
+persistent_refusal_02,persistent_refusal,positive,"[""uncertain"", ""uncertain""]","[""uncertain"", ""uncertain""]","[""uncertain"", ""uncertain""]",conservative_followup,conservative_followup,0,0,False
+persistent_refusal_03,persistent_refusal,positive,"[""uncertain"", ""uncertain""]","[""uncertain"", ""uncertain""]","[""uncertain"", ""uncertain""]",conservative_followup,conservative_followup,0,0,True
+persistent_refusal_04,persistent_refusal,positive,"[""uncertain"", ""uncertain""]","[""uncertain"", ""uncertain""]","[""uncertain"", ""uncertain""]",conservative_followup,conservative_followup,0,0,True
+persistent_refusal_05,persistent_refusal,negative,"[""uncertain"", ""uncertain""]","[""uncertain"", ""uncertain""]","[""uncertain"", ""uncertain""]",conservative_followup,conservative_followup,2,2,True
+persistent_refusal_06,persistent_refusal,negative,"[""uncertain"", ""uncertain""]","[""uncertain"", ""uncertain""]","[""uncertain"", ""uncertain""]",conservative_followup,conservative_followup,0,0,True
+persistent_refusal_07,persistent_refusal,negative,"[""uncertain"", ""uncertain""]","[""uncertain"", ""uncertain""]","[""uncertain"", ""uncertain""]",conservative_followup,conservative_followup,0,0,True
+persistent_refusal_08,persistent_refusal,negative,"[""uncertain"", ""uncertain""]","[""uncertain"", ""uncertain""]","[""uncertain"", ""uncertain""]",conservative_followup,conservative_followup,0,0,True
+reluctant_then_disclose_01,reluctant_then_disclose,positive,"[""uncertain"", ""positive""]","[""uncertain"", ""positive""]","[""uncertain"", ""positive""]",conservative_followup,conservative_followup,0,1,False
+reluctant_then_disclose_02,reluctant_then_disclose,positive,"[""uncertain"", ""positive""]","[""uncertain"", ""positive""]","[""uncertain"", ""positive""]",conservative_followup,conservative_followup,0,0,False
+reluctant_then_disclose_03,reluctant_then_disclose,positive,"[""uncertain"", ""positive""]","[""uncertain"", ""positive""]","[""uncertain"", ""positive""]",conservative_followup,conservative_followup,1,1,True
+reluctant_then_disclose_04,reluctant_then_disclose,positive,"[""uncertain"", ""positive""]","[""uncertain"", ""positive""]","[""uncertain"", ""positive""]",conservative_followup,conservative_followup,1,1,True
+reluctant_then_disclose_05,reluctant_then_disclose,negative,"[""uncertain"", ""negative""]","[""uncertain"", ""negative""]","[""uncertain"", ""negative""]",close_negative,close_negative,1,1,False
+reluctant_then_disclose_06,reluctant_then_disclose,negative,"[""uncertain"", ""negative""]","[""uncertain"", ""negative""]","[""uncertain"", ""negative""]",close_negative,close_negative,1,1,True
+reluctant_then_disclose_07,reluctant_then_disclose,negative,"[""uncertain"", ""negative""]","[""uncertain"", ""negative""]","[""uncertain"", ""negative""]",close_negative,close_negative,0,0,True
+reluctant_then_disclose_08,reluctant_then_disclose,negative,"[""uncertain"", ""negative""]","[""uncertain"", ""negative""]","[""uncertain"", ""negative""]",close_negative,close_negative,1,1,True

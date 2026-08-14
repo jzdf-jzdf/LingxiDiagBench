@@ -82,6 +82,15 @@ The earlier E01-only `policy_stats_e01.json` was fitted on the other 980 validat
 - Frozen overall result: FAIL; E04b1 remains unauthorized. No benchmark development case, internal holdout, or official test input was used.
 - Artifacts: `evaluation_results/adaptive_20/E04b0_20260814/`, including post-hoc failure audit, shutdown evidence, and hash manifest.
 
+### E04c0: state-controlled disclosure-fidelity gate (failed)
+
+- Protocol/config/controls: `E04c0_protocol.md`, `E04c0_config.json`, `E04c0_controls.json`; preregistration and implementation were committed before output.
+- Controller sequences, prompt isolation, requests, and strict JSON schema all passed; 96/96 JSON objects parsed.
+- Free surface text matched the planned status in only 69/96 outputs, content constraints in 88/96, and required 35 fallbacks.
+- The main failures were 27 missing structured-prefix delimiters and 8 post-hoc uncertainty-marker variants; raw surface repeatability was 40/48.
+- Frozen overall result: FAIL; E04c1 and benchmark dialogue evaluation remain unauthorized.
+- Artifacts: `evaluation_results/adaptive_20/E04c0_20260814/`, including failure decomposition, shutdown evidence, and hash manifest.
+
 ## Reproducibility conventions
 
 - Use GPU0 only; GPU2 may contain an unrelated process.

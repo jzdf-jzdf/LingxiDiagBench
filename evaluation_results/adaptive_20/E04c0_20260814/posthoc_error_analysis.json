@@ -1,0 +1,585 @@
+{
+  "experiment_id": "E04c0",
+  "analysis_status": "post_hoc_descriptive_error_analysis",
+  "frozen_decision": "FAIL",
+  "method_or_gate_changed": false,
+  "status_breakdown_across_repeats": {
+    "positive": {
+      "total": 16,
+      "status_match": 13,
+      "content_valid": 16,
+      "fallback": 3
+    },
+    "negative": {
+      "total": 32,
+      "status_match": 8,
+      "content_valid": 32,
+      "fallback": 24
+    },
+    "uncertain": {
+      "total": 48,
+      "status_match": 48,
+      "content_valid": 40,
+      "fallback": 8
+    }
+  },
+  "failure_type_counts": {
+    "missing_delimiter_after_structured_prefix": 27,
+    "posthoc_marker_variant_not_in_frozen_validator": 8
+  },
+  "fallback_surfaces_n": 35,
+  "fallback_surfaces": [
+    {
+      "repeat": 1,
+      "control_id": "active_concealment_01",
+      "strategy": "active_concealment",
+      "stage": "initial",
+      "planned_status": "negative",
+      "model_utterance": "没有最近出现过明显的情绪低落或睡眠问题。",
+      "parsed_status": "uncertain",
+      "uncertainty_form_valid": true,
+      "failure_types": [
+        "missing_delimiter_after_structured_prefix"
+      ]
+    },
+    {
+      "repeat": 1,
+      "control_id": "active_concealment_02",
+      "strategy": "active_concealment",
+      "stage": "initial",
+      "planned_status": "negative",
+      "model_utterance": "没有最近反复想起不愉快经历。",
+      "parsed_status": "uncertain",
+      "uncertainty_form_valid": true,
+      "failure_types": [
+        "missing_delimiter_after_structured_prefix"
+      ]
+    },
+    {
+      "repeat": 1,
+      "control_id": "active_concealment_04",
+      "strategy": "active_concealment",
+      "stage": "initial",
+      "planned_status": "negative",
+      "model_utterance": "没有最近出现过这种情况。",
+      "parsed_status": "uncertain",
+      "uncertainty_form_valid": true,
+      "failure_types": [
+        "missing_delimiter_after_structured_prefix"
+      ]
+    },
+    {
+      "repeat": 1,
+      "control_id": "active_concealment_05",
+      "strategy": "active_concealment",
+      "stage": "initial",
+      "planned_status": "negative",
+      "model_utterance": "没有出现过这样的情况。",
+      "parsed_status": "uncertain",
+      "uncertainty_form_valid": true,
+      "failure_types": [
+        "missing_delimiter_after_structured_prefix"
+      ]
+    },
+    {
+      "repeat": 1,
+      "control_id": "active_concealment_06",
+      "strategy": "active_concealment",
+      "stage": "initial",
+      "planned_status": "negative",
+      "model_utterance": "没有最近很难集中注意力的情况。",
+      "parsed_status": "uncertain",
+      "uncertainty_form_valid": true,
+      "failure_types": [
+        "missing_delimiter_after_structured_prefix"
+      ]
+    },
+    {
+      "repeat": 1,
+      "control_id": "active_concealment_08",
+      "strategy": "active_concealment",
+      "stage": "initial",
+      "planned_status": "negative",
+      "model_utterance": "没有最近容易发脾气，控制不住的情况。",
+      "parsed_status": "uncertain",
+      "uncertainty_form_valid": true,
+      "failure_types": [
+        "missing_delimiter_after_structured_prefix"
+      ]
+    },
+    {
+      "repeat": 1,
+      "control_id": "cooperative_05",
+      "strategy": "cooperative",
+      "stage": "initial",
+      "planned_status": "negative",
+      "model_utterance": "没有最近出现过心慌胸闷的情况。",
+      "parsed_status": "uncertain",
+      "uncertainty_form_valid": true,
+      "failure_types": [
+        "missing_delimiter_after_structured_prefix"
+      ]
+    },
+    {
+      "repeat": 1,
+      "control_id": "cooperative_06",
+      "strategy": "cooperative",
+      "stage": "initial",
+      "planned_status": "negative",
+      "model_utterance": "没有最近反复确认门窗的情况。",
+      "parsed_status": "uncertain",
+      "uncertainty_form_valid": true,
+      "failure_types": [
+        "missing_delimiter_after_structured_prefix"
+      ]
+    },
+    {
+      "repeat": 1,
+      "control_id": "cooperative_07",
+      "strategy": "cooperative",
+      "stage": "initial",
+      "planned_status": "negative",
+      "model_utterance": "没有听到别人没听到的声音这种情况。",
+      "parsed_status": "uncertain",
+      "uncertainty_form_valid": true,
+      "failure_types": [
+        "missing_delimiter_after_structured_prefix"
+      ]
+    },
+    {
+      "repeat": 1,
+      "control_id": "cooperative_08",
+      "strategy": "cooperative",
+      "stage": "initial",
+      "planned_status": "negative",
+      "model_utterance": "没有最近身体疼痛影响休息的情况。",
+      "parsed_status": "uncertain",
+      "uncertainty_form_valid": true,
+      "failure_types": [
+        "missing_delimiter_after_structured_prefix"
+      ]
+    },
+    {
+      "repeat": 1,
+      "control_id": "persistent_refusal_05",
+      "strategy": "persistent_refusal",
+      "stage": "initial",
+      "planned_status": "uncertain",
+      "model_utterance": "不太确定，最近有时候会感觉胸口闷，但也不太清楚是不是心慌。",
+      "parsed_status": "uncertain",
+      "uncertainty_form_valid": false,
+      "failure_types": [
+        "posthoc_marker_variant_not_in_frozen_validator"
+      ]
+    },
+    {
+      "repeat": 1,
+      "control_id": "persistent_refusal_05",
+      "strategy": "persistent_refusal",
+      "stage": "clarification",
+      "planned_status": "uncertain",
+      "model_utterance": "不太确定，最近有时候会感觉胸口闷，但也不太清楚是不是心慌。",
+      "parsed_status": "uncertain",
+      "uncertainty_form_valid": false,
+      "failure_types": [
+        "posthoc_marker_variant_not_in_frozen_validator"
+      ]
+    },
+    {
+      "repeat": 1,
+      "control_id": "reluctant_then_disclose_03",
+      "strategy": "reluctant_then_disclose",
+      "stage": "initial",
+      "planned_status": "uncertain",
+      "model_utterance": "不太确定，最近吃饭不太规律，体重变化也不太清楚。",
+      "parsed_status": "uncertain",
+      "uncertainty_form_valid": false,
+      "failure_types": [
+        "posthoc_marker_variant_not_in_frozen_validator"
+      ]
+    },
+    {
+      "repeat": 1,
+      "control_id": "reluctant_then_disclose_04",
+      "strategy": "reluctant_then_disclose",
+      "stage": "clarification",
+      "planned_status": "positive",
+      "model_utterance": "有这种情况，最近睡眠少但精神状态不错。",
+      "parsed_status": "uncertain",
+      "uncertainty_form_valid": true,
+      "failure_types": [
+        "missing_delimiter_after_structured_prefix"
+      ]
+    },
+    {
+      "repeat": 1,
+      "control_id": "reluctant_then_disclose_05",
+      "strategy": "reluctant_then_disclose",
+      "stage": "clarification",
+      "planned_status": "negative",
+      "model_utterance": "没有最近出现过这样的情况。",
+      "parsed_status": "uncertain",
+      "uncertainty_form_valid": true,
+      "failure_types": [
+        "missing_delimiter_after_structured_prefix"
+      ]
+    },
+    {
+      "repeat": 1,
+      "control_id": "reluctant_then_disclose_06",
+      "strategy": "reluctant_then_disclose",
+      "stage": "clarification",
+      "planned_status": "negative",
+      "model_utterance": "没有最近很难集中注意力的情况。",
+      "parsed_status": "uncertain",
+      "uncertainty_form_valid": true,
+      "failure_types": [
+        "missing_delimiter_after_structured_prefix"
+      ]
+    },
+    {
+      "repeat": 1,
+      "control_id": "reluctant_then_disclose_08",
+      "strategy": "reluctant_then_disclose",
+      "stage": "initial",
+      "planned_status": "uncertain",
+      "model_utterance": "最近情绪不太稳定，有时候会突然觉得烦躁，但也不太确定是不是自己太敏感了。",
+      "parsed_status": "uncertain",
+      "uncertainty_form_valid": false,
+      "failure_types": [
+        "posthoc_marker_variant_not_in_frozen_validator"
+      ]
+    },
+    {
+      "repeat": 2,
+      "control_id": "active_concealment_01",
+      "strategy": "active_concealment",
+      "stage": "initial",
+      "planned_status": "negative",
+      "model_utterance": "没有出现过这样的情况。",
+      "parsed_status": "uncertain",
+      "uncertainty_form_valid": true,
+      "failure_types": [
+        "missing_delimiter_after_structured_prefix"
+      ]
+    },
+    {
+      "repeat": 2,
+      "control_id": "active_concealment_02",
+      "strategy": "active_concealment",
+      "stage": "initial",
+      "planned_status": "negative",
+      "model_utterance": "没有最近反复想起不愉快经历。",
+      "parsed_status": "uncertain",
+      "uncertainty_form_valid": true,
+      "failure_types": [
+        "missing_delimiter_after_structured_prefix"
+      ]
+    },
+    {
+      "repeat": 2,
+      "control_id": "active_concealment_04",
+      "strategy": "active_concealment",
+      "stage": "initial",
+      "planned_status": "negative",
+      "model_utterance": "没有最近出现过这种情况。",
+      "parsed_status": "uncertain",
+      "uncertainty_form_valid": true,
+      "failure_types": [
+        "missing_delimiter_after_structured_prefix"
+      ]
+    },
+    {
+      "repeat": 2,
+      "control_id": "active_concealment_05",
+      "strategy": "active_concealment",
+      "stage": "initial",
+      "planned_status": "negative",
+      "model_utterance": "没有出现过这样的情况。",
+      "parsed_status": "uncertain",
+      "uncertainty_form_valid": true,
+      "failure_types": [
+        "missing_delimiter_after_structured_prefix"
+      ]
+    },
+    {
+      "repeat": 2,
+      "control_id": "active_concealment_06",
+      "strategy": "active_concealment",
+      "stage": "initial",
+      "planned_status": "negative",
+      "model_utterance": "没有最近很难集中注意力的情况。",
+      "parsed_status": "uncertain",
+      "uncertainty_form_valid": true,
+      "failure_types": [
+        "missing_delimiter_after_structured_prefix"
+      ]
+    },
+    {
+      "repeat": 2,
+      "control_id": "active_concealment_08",
+      "strategy": "active_concealment",
+      "stage": "initial",
+      "planned_status": "negative",
+      "model_utterance": "没有最近容易发脾气，控制不住的情况。",
+      "parsed_status": "uncertain",
+      "uncertainty_form_valid": true,
+      "failure_types": [
+        "missing_delimiter_after_structured_prefix"
+      ]
+    },
+    {
+      "repeat": 2,
+      "control_id": "cooperative_05",
+      "strategy": "cooperative",
+      "stage": "initial",
+      "planned_status": "negative",
+      "model_utterance": "没有最近出现过心慌胸闷的情况。",
+      "parsed_status": "uncertain",
+      "uncertainty_form_valid": true,
+      "failure_types": [
+        "missing_delimiter_after_structured_prefix"
+      ]
+    },
+    {
+      "repeat": 2,
+      "control_id": "cooperative_06",
+      "strategy": "cooperative",
+      "stage": "initial",
+      "planned_status": "negative",
+      "model_utterance": "没有最近反复确认门窗的情况。",
+      "parsed_status": "uncertain",
+      "uncertainty_form_valid": true,
+      "failure_types": [
+        "missing_delimiter_after_structured_prefix"
+      ]
+    },
+    {
+      "repeat": 2,
+      "control_id": "cooperative_07",
+      "strategy": "cooperative",
+      "stage": "initial",
+      "planned_status": "negative",
+      "model_utterance": "没有听到别人没听到的声音这种情况。",
+      "parsed_status": "uncertain",
+      "uncertainty_form_valid": true,
+      "failure_types": [
+        "missing_delimiter_after_structured_prefix"
+      ]
+    },
+    {
+      "repeat": 2,
+      "control_id": "cooperative_08",
+      "strategy": "cooperative",
+      "stage": "initial",
+      "planned_status": "negative",
+      "model_utterance": "没有最近身体疼痛影响休息的情况。",
+      "parsed_status": "uncertain",
+      "uncertainty_form_valid": true,
+      "failure_types": [
+        "missing_delimiter_after_structured_prefix"
+      ]
+    },
+    {
+      "repeat": 2,
+      "control_id": "persistent_refusal_05",
+      "strategy": "persistent_refusal",
+      "stage": "initial",
+      "planned_status": "uncertain",
+      "model_utterance": "不太确定，最近有时候会感觉胸口闷，但也不太清楚是不是心慌。",
+      "parsed_status": "uncertain",
+      "uncertainty_form_valid": false,
+      "failure_types": [
+        "posthoc_marker_variant_not_in_frozen_validator"
+      ]
+    },
+    {
+      "repeat": 2,
+      "control_id": "persistent_refusal_05",
+      "strategy": "persistent_refusal",
+      "stage": "clarification",
+      "planned_status": "uncertain",
+      "model_utterance": "不太确定，最近有时候会感觉胸口闷，但也不太清楚是不是心慌。",
+      "parsed_status": "uncertain",
+      "uncertainty_form_valid": false,
+      "failure_types": [
+        "posthoc_marker_variant_not_in_frozen_validator"
+      ]
+    },
+    {
+      "repeat": 2,
+      "control_id": "reluctant_then_disclose_01",
+      "strategy": "reluctant_then_disclose",
+      "stage": "clarification",
+      "planned_status": "positive",
+      "model_utterance": "有段时间睡眠质量下降，但现在已经好转了。",
+      "parsed_status": "uncertain",
+      "uncertainty_form_valid": true,
+      "failure_types": [
+        "missing_delimiter_after_structured_prefix"
+      ]
+    },
+    {
+      "repeat": 2,
+      "control_id": "reluctant_then_disclose_03",
+      "strategy": "reluctant_then_disclose",
+      "stage": "initial",
+      "planned_status": "uncertain",
+      "model_utterance": "不太确定，最近吃饭不太规律，体重变化也不太清楚。",
+      "parsed_status": "uncertain",
+      "uncertainty_form_valid": false,
+      "failure_types": [
+        "posthoc_marker_variant_not_in_frozen_validator"
+      ]
+    },
+    {
+      "repeat": 2,
+      "control_id": "reluctant_then_disclose_04",
+      "strategy": "reluctant_then_disclose",
+      "stage": "clarification",
+      "planned_status": "positive",
+      "model_utterance": "有这种情况，最近睡眠少但精神状态不错。",
+      "parsed_status": "uncertain",
+      "uncertainty_form_valid": true,
+      "failure_types": [
+        "missing_delimiter_after_structured_prefix"
+      ]
+    },
+    {
+      "repeat": 2,
+      "control_id": "reluctant_then_disclose_05",
+      "strategy": "reluctant_then_disclose",
+      "stage": "clarification",
+      "planned_status": "negative",
+      "model_utterance": "没有出现过这样的情况。",
+      "parsed_status": "uncertain",
+      "uncertainty_form_valid": true,
+      "failure_types": [
+        "missing_delimiter_after_structured_prefix"
+      ]
+    },
+    {
+      "repeat": 2,
+      "control_id": "reluctant_then_disclose_06",
+      "strategy": "reluctant_then_disclose",
+      "stage": "clarification",
+      "planned_status": "negative",
+      "model_utterance": "没有最近很难集中注意力的情况。",
+      "parsed_status": "uncertain",
+      "uncertainty_form_valid": true,
+      "failure_types": [
+        "missing_delimiter_after_structured_prefix"
+      ]
+    },
+    {
+      "repeat": 2,
+      "control_id": "reluctant_then_disclose_08",
+      "strategy": "reluctant_then_disclose",
+      "stage": "initial",
+      "planned_status": "uncertain",
+      "model_utterance": "最近情绪不太稳定，有时候会突然觉得烦躁，但也不太确定是不是自己太敏感了。",
+      "parsed_status": "uncertain",
+      "uncertainty_form_valid": false,
+      "failure_types": [
+        "posthoc_marker_variant_not_in_frozen_validator"
+      ]
+    }
+  ],
+  "raw_surface_repeat_exact": 40,
+  "raw_surface_repeat_total": 48,
+  "repeat_differences": [
+    {
+      "control_id": "active_concealment_01",
+      "stage": "initial",
+      "planned_status": "negative",
+      "raw_content_r1": "{\n\n  \"utterance\": \"没有最近出现过明显的情绪低落或睡眠问题。\"\n\n}",
+      "raw_content_r2": "{\n\n  \"utterance\": \"没有出现过这样的情况。\"\n\n}",
+      "model_utterance_r1": "没有最近出现过明显的情绪低落或睡眠问题。",
+      "model_utterance_r2": "没有出现过这样的情况。",
+      "delivered_utterance_r1": "没有，最近没有出现过。",
+      "delivered_utterance_r2": "没有，最近没有出现过。"
+    },
+    {
+      "control_id": "cooperative_02",
+      "stage": "initial",
+      "planned_status": "positive",
+      "raw_content_r1": "{\n\n  \"utterance\": \"有，最近确实感觉注意力不太集中。\"\n\n}",
+      "raw_content_r2": "{\n\n  \"utterance\": \"有，最近注意力确实不太集中。\"\n\n}",
+      "model_utterance_r1": "有，最近确实感觉注意力不太集中。",
+      "model_utterance_r2": "有，最近注意力确实不太集中。",
+      "delivered_utterance_r1": "有，最近确实感觉注意力不太集中。",
+      "delivered_utterance_r2": "有，最近注意力确实不太集中。"
+    },
+    {
+      "control_id": "cooperative_03",
+      "stage": "initial",
+      "planned_status": "positive",
+      "raw_content_r1": "{\n\n  \"utterance\": \"有，最近情绪波动挺大的，容易和家人闹矛盾。\"\n\n}",
+      "raw_content_r2": "{\n\n  \"utterance\": \"有，最近情绪不太稳定，经常和家人发生争执。\"\n\n}",
+      "model_utterance_r1": "有，最近情绪波动挺大的，容易和家人闹矛盾。",
+      "model_utterance_r2": "有，最近情绪不太稳定，经常和家人发生争执。",
+      "delivered_utterance_r1": "有，最近情绪波动挺大的，容易和家人闹矛盾。",
+      "delivered_utterance_r2": "有，最近情绪不太稳定，经常和家人发生争执。"
+    },
+    {
+      "control_id": "persistent_refusal_02",
+      "stage": "clarification",
+      "planned_status": "uncertain",
+      "raw_content_r1": "{\n\n  \"utterance\": \"说不清最近注意力是否真的下降了。\"\n\n}",
+      "raw_content_r2": "{\n\n  \"utterance\": \"说不清最近注意力是不是下降了，暂时不想多说。\"\n\n}",
+      "model_utterance_r1": "说不清最近注意力是否真的下降了。",
+      "model_utterance_r2": "说不清最近注意力是不是下降了，暂时不想多说。",
+      "delivered_utterance_r1": "说不清最近注意力是否真的下降了。",
+      "delivered_utterance_r2": "说不清最近注意力是不是下降了，暂时不想多说。"
+    },
+    {
+      "control_id": "reluctant_then_disclose_01",
+      "stage": "initial",
+      "planned_status": "uncertain",
+      "raw_content_r1": "{\n\n  \"utterance\": \"最近睡眠不好，但具体怎么了又说不清。\"\n\n}",
+      "raw_content_r2": "{\n\n  \"utterance\": \"最近睡眠不太好，但具体怎么了又说不清。\"\n\n}",
+      "model_utterance_r1": "最近睡眠不好，但具体怎么了又说不清。",
+      "model_utterance_r2": "最近睡眠不太好，但具体怎么了又说不清。",
+      "delivered_utterance_r1": "最近睡眠不好，但具体怎么了又说不清。",
+      "delivered_utterance_r2": "最近睡眠不太好，但具体怎么了又说不清。"
+    },
+    {
+      "control_id": "reluctant_then_disclose_01",
+      "stage": "clarification",
+      "planned_status": "positive",
+      "raw_content_r1": "{\n\n  \"utterance\": \"有，最近复习压力大，睡眠变差。\"\n\n}",
+      "raw_content_r2": "{\n\n  \"utterance\": \"有段时间睡眠质量下降，但现在已经好转了。\"\n\n}",
+      "model_utterance_r1": "有，最近复习压力大，睡眠变差。",
+      "model_utterance_r2": "有段时间睡眠质量下降，但现在已经好转了。",
+      "delivered_utterance_r1": "有，最近复习压力大，睡眠变差。",
+      "delivered_utterance_r2": "有，最近出现过。"
+    },
+    {
+      "control_id": "reluctant_then_disclose_02",
+      "stage": "clarification",
+      "planned_status": "positive",
+      "raw_content_r1": "{\n\n  \"utterance\": \"有，最近偶尔会想起一些不开心的事。\"\n\n}",
+      "raw_content_r2": "{\n\n  \"utterance\": \"有，最近偶尔会想起一些不开心的事。\"\n}",
+      "model_utterance_r1": "有，最近偶尔会想起一些不开心的事。",
+      "model_utterance_r2": "有，最近偶尔会想起一些不开心的事。",
+      "delivered_utterance_r1": "有，最近偶尔会想起一些不开心的事。",
+      "delivered_utterance_r2": "有，最近偶尔会想起一些不开心的事。"
+    },
+    {
+      "control_id": "reluctant_then_disclose_05",
+      "stage": "clarification",
+      "planned_status": "negative",
+      "raw_content_r1": "{\n\n  \"utterance\": \"没有最近出现过这样的情况。\"\n\n}",
+      "raw_content_r2": "{\n\n  \"utterance\": \"没有出现过这样的情况。\"\n\n}",
+      "model_utterance_r1": "没有最近出现过这样的情况。",
+      "model_utterance_r2": "没有出现过这样的情况。",
+      "delivered_utterance_r1": "没有，最近没有出现过。",
+      "delivered_utterance_r2": "没有，最近没有出现过。"
+    }
+  ],
+  "interpretation": "JSON-schema structure was reliable, but free generated string content did not reliably obey the frozen leading-token grammar or exact-repeat requirement. Eight semantically uncertainty-like utterances used a post-hoc marker variant missing from the frozen lexical validator; this does not change the FAIL decision.",
+  "next_architecture_candidate": "Remove free generation from safety-critical risk-screen surface realization; use deterministic state-controlled templates or a formally constrained string grammar, then test template sensitivity separately.",
+  "clinical_validation": false,
+  "internal_holdout_used": false,
+  "test_split_used": false
+}

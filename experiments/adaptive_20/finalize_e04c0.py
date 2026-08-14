@@ -18,6 +18,7 @@ INPUTS = [
     "experiments/adaptive_20/E04c0_controls.json",
     "experiments/adaptive_20/run_disclosure_fidelity_e04c0.py",
     "experiments/adaptive_20/analyze_e04c0.py",
+    "experiments/adaptive_20/posthoc_error_analysis_e04c0.py",
     "experiments/adaptive_20/run_e04c0.sh",
     "src/patient/disclosure_controller_e04c.py",
     "tests/test_disclosure_controller_e04c.py",

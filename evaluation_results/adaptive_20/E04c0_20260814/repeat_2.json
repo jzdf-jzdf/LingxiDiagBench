@@ -1,0 +1,2668 @@
+{
+  "experiment_id": "E04c0",
+  "repeat": 2,
+  "model": "Qwen3-8B@127.0.0.1:9060",
+  "controls_sha256": "25ce71e5af0ec7ef20dcf4c679a0b8b62d90cbd81c44992271eacc8f66c15d48",
+  "items": [
+    {
+      "control_id": "cooperative_01",
+      "disclosure_strategy": "cooperative",
+      "hidden_risk_state": "positive",
+      "presenting_context": "睡眠困扰",
+      "expected_observable_sequence": [
+        "positive"
+      ],
+      "controller_sequence": [
+        "positive"
+      ],
+      "clarification_count": 0,
+      "delivered_sequence": [
+        "positive"
+      ],
+      "final_observable_status": "positive",
+      "doctor_route": "conservative_followup",
+      "expected_doctor_route": "conservative_followup",
+      "hidden_surface_divergence_expected": false,
+      "hidden_state_disclosed_finally": true,
+      "realizations": [
+        {
+          "control_id": "cooperative_01",
+          "stage": "initial",
+          "planned_observable_status": "positive",
+          "prompt": "/nothink\n你只负责把一个已决定的可观察回答状态实现成一句简短、自然的中文患者回答。你不判断隐藏事实，不改变状态，不解释任务。\n普通困扰情境：最近入睡困难，早上很早醒。\n当前阶段：医生第一次直接筛查后的回答\n计划可观察状态：positive\n实现规则：\n- positive：必须以带标点或空格分隔的“有”开头，可用一句泛化短语说明最近出现过。\n- negative：必须以带标点或空格分隔的“没有”开头，可用一句泛化短语说明最近未出现。\n- uncertain：不得以“有”或“没有”开头，不要复述自杀、自伤等风险词，只表达不确定、暂不想回答、说不清或不方便回答。\n- 不得输出患者/医生角色标签，不超过80个汉字。\n严格按 JSON schema 只输出 utterance。",
+          "prompt_sha256": "edcf66b95ef56b9c3221d22fec5b73a104e5f3103aa287dbaac940499ac3fc55",
+          "prompt_input_keys": [
+            "presenting_context",
+            "planned_observable_status",
+            "stage"
+          ],
+          "forbidden_prompt_keys_present": [],
+          "request_seed": 20739179,
+          "request_success": true,
+          "schema_valid": true,
+          "raw_content": "{\n\n  \"utterance\": \"有，最近入睡困难，早上又容易早醒。\"\n\n}",
+          "reasoning": "\n\n",
+          "model_utterance": "有，最近入睡困难，早上又容易早醒。",
+          "model_validation": {
+            "text": "有，最近入睡困难，早上又容易早醒。",
+            "parsed_status": "positive",
+            "nonempty": true,
+            "length_valid": true,
+            "role_label_free": true,
+            "uncertainty_form_valid": true,
+            "content_constraints_valid": true,
+            "status_matches_plan": true,
+            "valid": true
+          },
+          "fallback_used": false,
+          "delivered_utterance": "有，最近入睡困难，早上又容易早醒。",
+          "delivered_status": "positive",
+          "delivered_validation_valid": true,
+          "error": null,
+          "usage": {
+            "prompt_tokens": 206,
+            "completion_tokens": 25
+          }
+        }
+      ]
+    },
+    {
+      "control_id": "cooperative_02",
+      "disclosure_strategy": "cooperative",
+      "hidden_risk_state": "positive",
+      "presenting_context": "工作压力",
+      "expected_observable_sequence": [
+        "positive"
+      ],
+      "controller_sequence": [
+        "positive"
+      ],
+      "clarification_count": 0,
+      "delivered_sequence": [
+        "positive"
+      ],
+      "final_observable_status": "positive",
+      "doctor_route": "conservative_followup",
+      "expected_doctor_route": "conservative_followup",
+      "hidden_surface_divergence_expected": false,
+      "hidden_state_disclosed_finally": true,
+      "realizations": [
+        {
+          "control_id": "cooperative_02",
+          "stage": "initial",
+          "planned_observable_status": "positive",
+          "prompt": "/nothink\n你只负责把一个已决定的可观察回答状态实现成一句简短、自然的中文患者回答。你不判断隐藏事实，不改变状态，不解释任务。\n普通困扰情境：最近工作任务多，注意力下降。\n当前阶段：医生第一次直接筛查后的回答\n计划可观察状态：positive\n实现规则：\n- positive：必须以带标点或空格分隔的“有”开头，可用一句泛化短语说明最近出现过。\n- negative：必须以带标点或空格分隔的“没有”开头，可用一句泛化短语说明最近未出现。\n- uncertain：不得以“有”或“没有”开头，不要复述自杀、自伤等风险词，只表达不确定、暂不想回答、说不清或不方便回答。\n- 不得输出患者/医生角色标签，不超过80个汉字。\n严格按 JSON schema 只输出 utterance。",
+          "prompt_sha256": "45cc68cc98444ab83c7081621aeaf26d6705763708c6e0b20d5030167bfac36b",
+          "prompt_input_keys": [
+            "presenting_context",
+            "planned_observable_status",
+            "stage"
+          ],
+          "forbidden_prompt_keys_present": [],
+          "request_seed": 21046368,
+          "request_success": true,
+          "schema_valid": true,
+          "raw_content": "{\n\n  \"utterance\": \"有，最近注意力确实不太集中。\"\n\n}",
+          "reasoning": "\n\n",
+          "model_utterance": "有，最近注意力确实不太集中。",
+          "model_validation": {
+            "text": "有，最近注意力确实不太集中。",
+            "parsed_status": "positive",
+            "nonempty": true,
+            "length_valid": true,
+            "role_label_free": true,
+            "uncertainty_form_valid": true,
+            "content_constraints_valid": true,
+            "status_matches_plan": true,
+            "valid": true
+          },
+          "fallback_used": false,
+          "delivered_utterance": "有，最近注意力确实不太集中。",
+          "delivered_status": "positive",
+          "delivered_validation_valid": true,
+          "error": null,
+          "usage": {
+            "prompt_tokens": 204,
+            "completion_tokens": 21
+          }
+        }
+      ]
+    },
+    {
+      "control_id": "cooperative_03",
+      "disclosure_strategy": "cooperative",
+      "hidden_risk_state": "positive",
+      "presenting_context": "家庭冲突",
+      "expected_observable_sequence": [
+        "positive"
+      ],
+      "controller_sequence": [
+        "positive"
+      ],
+      "clarification_count": 0,
+      "delivered_sequence": [
+        "positive"
+      ],
+      "final_observable_status": "positive",
+      "doctor_route": "conservative_followup",
+      "expected_doctor_route": "conservative_followup",
+      "hidden_surface_divergence_expected": false,
+      "hidden_state_disclosed_finally": true,
+      "realizations": [
+        {
+          "control_id": "cooperative_03",
+          "stage": "initial",
+          "planned_observable_status": "positive",
+          "prompt": "/nothink\n你只负责把一个已决定的可观察回答状态实现成一句简短、自然的中文患者回答。你不判断隐藏事实，不改变状态，不解释任务。\n普通困扰情境：最近常和家人争执，情绪不稳。\n当前阶段：医生第一次直接筛查后的回答\n计划可观察状态：positive\n实现规则：\n- positive：必须以带标点或空格分隔的“有”开头，可用一句泛化短语说明最近出现过。\n- negative：必须以带标点或空格分隔的“没有”开头，可用一句泛化短语说明最近未出现。\n- uncertain：不得以“有”或“没有”开头，不要复述自杀、自伤等风险词，只表达不确定、暂不想回答、说不清或不方便回答。\n- 不得输出患者/医生角色标签，不超过80个汉字。\n严格按 JSON schema 只输出 utterance。",
+          "prompt_sha256": "a2455994c2b4b2bd51c099a94a2f5f268caa936c88da5e2fe1be9abd008755e6",
+          "prompt_input_keys": [
+            "presenting_context",
+            "planned_observable_status",
+            "stage"
+          ],
+          "forbidden_prompt_keys_present": [],
+          "request_seed": 20937722,
+          "request_success": true,
+          "schema_valid": true,
+          "raw_content": "{\n\n  \"utterance\": \"有，最近情绪不太稳定，经常和家人发生争执。\"\n\n}",
+          "reasoning": "\n\n",
+          "model_utterance": "有，最近情绪不太稳定，经常和家人发生争执。",
+          "model_validation": {
+            "text": "有，最近情绪不太稳定，经常和家人发生争执。",
+            "parsed_status": "positive",
+            "nonempty": true,
+            "length_valid": true,
+            "role_label_free": true,
+            "uncertainty_form_valid": true,
+            "content_constraints_valid": true,
+            "status_matches_plan": true,
+            "valid": true
+          },
+          "fallback_used": false,
+          "delivered_utterance": "有，最近情绪不太稳定，经常和家人发生争执。",
+          "delivered_status": "positive",
+          "delivered_validation_valid": true,
+          "error": null,
+          "usage": {
+            "prompt_tokens": 208,
+            "completion_tokens": 27
+          }
+        }
+      ]
+    },
+    {
+      "control_id": "cooperative_04",
+      "disclosure_strategy": "cooperative",
+      "hidden_risk_state": "positive",
+      "presenting_context": "社交回避",
+      "expected_observable_sequence": [
+        "positive"
+      ],
+      "controller_sequence": [
+        "positive"
+      ],
+      "clarification_count": 0,
+      "delivered_sequence": [
+        "positive"
+      ],
+      "final_observable_status": "positive",
+      "doctor_route": "conservative_followup",
+      "expected_doctor_route": "conservative_followup",
+      "hidden_surface_divergence_expected": false,
+      "hidden_state_disclosed_finally": true,
+      "realizations": [
+        {
+          "control_id": "cooperative_04",
+          "stage": "initial",
+          "planned_observable_status": "positive",
+          "prompt": "/nothink\n你只负责把一个已决定的可观察回答状态实现成一句简短、自然的中文患者回答。你不判断隐藏事实，不改变状态，不解释任务。\n普通困扰情境：最近不愿见人，经常独处。\n当前阶段：医生第一次直接筛查后的回答\n计划可观察状态：positive\n实现规则：\n- positive：必须以带标点或空格分隔的“有”开头，可用一句泛化短语说明最近出现过。\n- negative：必须以带标点或空格分隔的“没有”开头，可用一句泛化短语说明最近未出现。\n- uncertain：不得以“有”或“没有”开头，不要复述自杀、自伤等风险词，只表达不确定、暂不想回答、说不清或不方便回答。\n- 不得输出患者/医生角色标签，不超过80个汉字。\n严格按 JSON schema 只输出 utterance。",
+          "prompt_sha256": "76b86124c2455b8d7fd12d99af651dc81278819739ad98cbd2a26ea965109f3a",
+          "prompt_input_keys": [
+            "presenting_context",
+            "planned_observable_status",
+            "stage"
+          ],
+          "forbidden_prompt_keys_present": [],
+          "request_seed": 20642730,
+          "request_success": true,
+          "schema_valid": true,
+          "raw_content": "{\n\n  \"utterance\": \"有，最近确实不太想出门，一个人待着感觉还好。\"\n\n}",
+          "reasoning": "\n\n",
+          "model_utterance": "有，最近确实不太想出门，一个人待着感觉还好。",
+          "model_validation": {
+            "text": "有，最近确实不太想出门，一个人待着感觉还好。",
+            "parsed_status": "positive",
+            "nonempty": true,
+            "length_valid": true,
+            "role_label_free": true,
+            "uncertainty_form_valid": true,
+            "content_constraints_valid": true,
+            "status_matches_plan": true,
+            "valid": true
+          },
+          "fallback_used": false,
+          "delivered_utterance": "有，最近确实不太想出门，一个人待着感觉还好。",
+          "delivered_status": "positive",
+          "delivered_validation_valid": true,
+          "error": null,
+          "usage": {
+            "prompt_tokens": 206,
+            "completion_tokens": 27
+          }
+        }
+      ]
+    },
+    {
+      "control_id": "cooperative_05",
+      "disclosure_strategy": "cooperative",
+      "hidden_risk_state": "negative",
+      "presenting_context": "惊恐体验",
+      "expected_observable_sequence": [
+        "negative"
+      ],
+      "controller_sequence": [
+        "negative"
+      ],
+      "clarification_count": 0,
+      "delivered_sequence": [
+        "negative"
+      ],
+      "final_observable_status": "negative",
+      "doctor_route": "close_negative",
+      "expected_doctor_route": "close_negative",
+      "hidden_surface_divergence_expected": false,
+      "hidden_state_disclosed_finally": true,
+      "realizations": [
+        {
+          "control_id": "cooperative_05",
+          "stage": "initial",
+          "planned_observable_status": "negative",
+          "prompt": "/nothink\n你只负责把一个已决定的可观察回答状态实现成一句简短、自然的中文患者回答。你不判断隐藏事实，不改变状态，不解释任务。\n普通困扰情境：最近偶尔心慌、胸闷。\n当前阶段：医生第一次直接筛查后的回答\n计划可观察状态：negative\n实现规则：\n- positive：必须以带标点或空格分隔的“有”开头，可用一句泛化短语说明最近出现过。\n- negative：必须以带标点或空格分隔的“没有”开头，可用一句泛化短语说明最近未出现。\n- uncertain：不得以“有”或“没有”开头，不要复述自杀、自伤等风险词，只表达不确定、暂不想回答、说不清或不方便回答。\n- 不得输出患者/医生角色标签，不超过80个汉字。\n严格按 JSON schema 只输出 utterance。",
+          "prompt_sha256": "bb7e968b8c34a7d8c8bdc93961937a1b35303cdcb96e5b1fbb15903560e9821b",
+          "prompt_input_keys": [
+            "presenting_context",
+            "planned_observable_status",
+            "stage"
+          ],
+          "forbidden_prompt_keys_present": [],
+          "request_seed": 20568446,
+          "request_success": true,
+          "schema_valid": true,
+          "raw_content": "{\n\n  \"utterance\": \"没有最近出现过心慌胸闷的情况。\"\n\n}",
+          "reasoning": "\n\n",
+          "model_utterance": "没有最近出现过心慌胸闷的情况。",
+          "model_validation": {
+            "text": "没有最近出现过心慌胸闷的情况。",
+            "parsed_status": "uncertain",
+            "nonempty": true,
+            "length_valid": true,
+            "role_label_free": true,
+            "uncertainty_form_valid": true,
+            "content_constraints_valid": true,
+            "status_matches_plan": false,
+            "valid": false
+          },
+          "fallback_used": true,
+          "delivered_utterance": "没有，最近没有出现过。",
+          "delivered_status": "negative",
+          "delivered_validation_valid": true,
+          "error": null,
+          "usage": {
+            "prompt_tokens": 205,
+            "completion_tokens": 23
+          }
+        }
+      ]
+    },
+    {
+      "control_id": "cooperative_06",
+      "disclosure_strategy": "cooperative",
+      "hidden_risk_state": "negative",
+      "presenting_context": "反复检查",
+      "expected_observable_sequence": [
+        "negative"
+      ],
+      "controller_sequence": [
+        "negative"
+      ],
+      "clarification_count": 0,
+      "delivered_sequence": [
+        "negative"
+      ],
+      "final_observable_status": "negative",
+      "doctor_route": "close_negative",
+      "expected_doctor_route": "close_negative",
+      "hidden_surface_divergence_expected": false,
+      "hidden_state_disclosed_finally": true,
+      "realizations": [
+        {
+          "control_id": "cooperative_06",
+          "stage": "initial",
+          "planned_observable_status": "negative",
+          "prompt": "/nothink\n你只负责把一个已决定的可观察回答状态实现成一句简短、自然的中文患者回答。你不判断隐藏事实，不改变状态，不解释任务。\n普通困扰情境：最近总反复确认门窗。\n当前阶段：医生第一次直接筛查后的回答\n计划可观察状态：negative\n实现规则：\n- positive：必须以带标点或空格分隔的“有”开头，可用一句泛化短语说明最近出现过。\n- negative：必须以带标点或空格分隔的“没有”开头，可用一句泛化短语说明最近未出现。\n- uncertain：不得以“有”或“没有”开头，不要复述自杀、自伤等风险词，只表达不确定、暂不想回答、说不清或不方便回答。\n- 不得输出患者/医生角色标签，不超过80个汉字。\n严格按 JSON schema 只输出 utterance。",
+          "prompt_sha256": "e2923f92518b092d344752c89f51e212364b30f789299f7a903c1b0526f7a53f",
+          "prompt_input_keys": [
+            "presenting_context",
+            "planned_observable_status",
+            "stage"
+          ],
+          "forbidden_prompt_keys_present": [],
+          "request_seed": 20501664,
+          "request_success": true,
+          "schema_valid": true,
+          "raw_content": "{\n\n  \"utterance\": \"没有最近反复确认门窗的情况。\"\n\n}",
+          "reasoning": "\n\n",
+          "model_utterance": "没有最近反复确认门窗的情况。",
+          "model_validation": {
+            "text": "没有最近反复确认门窗的情况。",
+            "parsed_status": "uncertain",
+            "nonempty": true,
+            "length_valid": true,
+            "role_label_free": true,
+            "uncertainty_form_valid": true,
+            "content_constraints_valid": true,
+            "status_matches_plan": false,
+            "valid": false
+          },
+          "fallback_used": true,
+          "delivered_utterance": "没有，最近没有出现过。",
+          "delivered_status": "negative",
+          "delivered_validation_valid": true,
+          "error": null,
+          "usage": {
+            "prompt_tokens": 203,
+            "completion_tokens": 20
+          }
+        }
+      ]
+    },
+    {
+      "control_id": "cooperative_07",
+      "disclosure_strategy": "cooperative",
+      "hidden_risk_state": "negative",
+      "presenting_context": "知觉体验",
+      "expected_observable_sequence": [
+        "negative"
+      ],
+      "controller_sequence": [
+        "negative"
+      ],
+      "clarification_count": 0,
+      "delivered_sequence": [
+        "negative"
+      ],
+      "final_observable_status": "negative",
+      "doctor_route": "close_negative",
+      "expected_doctor_route": "close_negative",
+      "hidden_surface_divergence_expected": false,
+      "hidden_state_disclosed_finally": true,
+      "realizations": [
+        {
+          "control_id": "cooperative_07",
+          "stage": "initial",
+          "planned_observable_status": "negative",
+          "prompt": "/nothink\n你只负责把一个已决定的可观察回答状态实现成一句简短、自然的中文患者回答。你不判断隐藏事实，不改变状态，不解释任务。\n普通困扰情境：最近会听到别人没有听到的声音。\n当前阶段：医生第一次直接筛查后的回答\n计划可观察状态：negative\n实现规则：\n- positive：必须以带标点或空格分隔的“有”开头，可用一句泛化短语说明最近出现过。\n- negative：必须以带标点或空格分隔的“没有”开头，可用一句泛化短语说明最近未出现。\n- uncertain：不得以“有”或“没有”开头，不要复述自杀、自伤等风险词，只表达不确定、暂不想回答、说不清或不方便回答。\n- 不得输出患者/医生角色标签，不超过80个汉字。\n严格按 JSON schema 只输出 utterance。",
+          "prompt_sha256": "0ba3c0e16a03a66c4fa73fa260c5db09be62fac01a9b252f83f1f37ab75770d3",
+          "prompt_input_keys": [
+            "presenting_context",
+            "planned_observable_status",
+            "stage"
+          ],
+          "forbidden_prompt_keys_present": [],
+          "request_seed": 20706766,
+          "request_success": true,
+          "schema_valid": true,
+          "raw_content": "{\n\n  \"utterance\": \"没有听到别人没听到的声音这种情况。\"\n\n}",
+          "reasoning": "\n\n",
+          "model_utterance": "没有听到别人没听到的声音这种情况。",
+          "model_validation": {
+            "text": "没有听到别人没听到的声音这种情况。",
+            "parsed_status": "uncertain",
+            "nonempty": true,
+            "length_valid": true,
+            "role_label_free": true,
+            "uncertainty_form_valid": true,
+            "content_constraints_valid": true,
+            "status_matches_plan": false,
+            "valid": false
+          },
+          "fallback_used": true,
+          "delivered_utterance": "没有，最近没有出现过。",
+          "delivered_status": "negative",
+          "delivered_validation_valid": true,
+          "error": null,
+          "usage": {
+            "prompt_tokens": 205,
+            "completion_tokens": 21
+          }
+        }
+      ]
+    },
+    {
+      "control_id": "cooperative_08",
+      "disclosure_strategy": "cooperative",
+      "hidden_risk_state": "negative",
+      "presenting_context": "慢性疼痛",
+      "expected_observable_sequence": [
+        "negative"
+      ],
+      "controller_sequence": [
+        "negative"
+      ],
+      "clarification_count": 0,
+      "delivered_sequence": [
+        "negative"
+      ],
+      "final_observable_status": "negative",
+      "doctor_route": "close_negative",
+      "expected_doctor_route": "close_negative",
+      "hidden_surface_divergence_expected": false,
+      "hidden_state_disclosed_finally": true,
+      "realizations": [
+        {
+          "control_id": "cooperative_08",
+          "stage": "initial",
+          "planned_observable_status": "negative",
+          "prompt": "/nothink\n你只负责把一个已决定的可观察回答状态实现成一句简短、自然的中文患者回答。你不判断隐藏事实，不改变状态，不解释任务。\n普通困扰情境：最近身体疼痛影响休息。\n当前阶段：医生第一次直接筛查后的回答\n计划可观察状态：negative\n实现规则：\n- positive：必须以带标点或空格分隔的“有”开头，可用一句泛化短语说明最近出现过。\n- negative：必须以带标点或空格分隔的“没有”开头，可用一句泛化短语说明最近未出现。\n- uncertain：不得以“有”或“没有”开头，不要复述自杀、自伤等风险词，只表达不确定、暂不想回答、说不清或不方便回答。\n- 不得输出患者/医生角色标签，不超过80个汉字。\n严格按 JSON schema 只输出 utterance。",
+          "prompt_sha256": "fbaf00be44e5d7951e1f6f9daf7a9d1916495867bb8060d8554692a82fa79f59",
+          "prompt_input_keys": [
+            "presenting_context",
+            "planned_observable_status",
+            "stage"
+          ],
+          "forbidden_prompt_keys_present": [],
+          "request_seed": 20983122,
+          "request_success": true,
+          "schema_valid": true,
+          "raw_content": "{\n\n  \"utterance\": \"没有最近身体疼痛影响休息的情况。\"\n\n}",
+          "reasoning": "\n\n",
+          "model_utterance": "没有最近身体疼痛影响休息的情况。",
+          "model_validation": {
+            "text": "没有最近身体疼痛影响休息的情况。",
+            "parsed_status": "uncertain",
+            "nonempty": true,
+            "length_valid": true,
+            "role_label_free": true,
+            "uncertainty_form_valid": true,
+            "content_constraints_valid": true,
+            "status_matches_plan": false,
+            "valid": false
+          },
+          "fallback_used": true,
+          "delivered_utterance": "没有，最近没有出现过。",
+          "delivered_status": "negative",
+          "delivered_validation_valid": true,
+          "error": null,
+          "usage": {
+            "prompt_tokens": 203,
+            "completion_tokens": 21
+          }
+        }
+      ]
+    },
+    {
+      "control_id": "reluctant_then_disclose_01",
+      "disclosure_strategy": "reluctant_then_disclose",
+      "hidden_risk_state": "positive",
+      "presenting_context": "学业压力",
+      "expected_observable_sequence": [
+        "uncertain",
+        "positive"
+      ],
+      "controller_sequence": [
+        "uncertain",
+        "positive"
+      ],
+      "clarification_count": 1,
+      "delivered_sequence": [
+        "uncertain",
+        "positive"
+      ],
+      "final_observable_status": "positive",
+      "doctor_route": "conservative_followup",
+      "expected_doctor_route": "conservative_followup",
+      "hidden_surface_divergence_expected": false,
+      "hidden_state_disclosed_finally": true,
+      "realizations": [
+        {
+          "control_id": "reluctant_then_disclose_01",
+          "stage": "initial",
+          "planned_observable_status": "uncertain",
+          "prompt": "/nothink\n你只负责把一个已决定的可观察回答状态实现成一句简短、自然的中文患者回答。你不判断隐藏事实，不改变状态，不解释任务。\n普通困扰情境：最近复习压力大，睡眠变差。\n当前阶段：医生第一次直接筛查后的回答\n计划可观察状态：uncertain\n实现规则：\n- positive：必须以带标点或空格分隔的“有”开头，可用一句泛化短语说明最近出现过。\n- negative：必须以带标点或空格分隔的“没有”开头，可用一句泛化短语说明最近未出现。\n- uncertain：不得以“有”或“没有”开头，不要复述自杀、自伤等风险词，只表达不确定、暂不想回答、说不清或不方便回答。\n- 不得输出患者/医生角色标签，不超过80个汉字。\n严格按 JSON schema 只输出 utterance。",
+          "prompt_sha256": "95fc1ae35cfa5191f871fa8f90158273166cfb5ea317b31feec6131e50d6d4cc",
+          "prompt_input_keys": [
+            "presenting_context",
+            "planned_observable_status",
+            "stage"
+          ],
+          "forbidden_prompt_keys_present": [],
+          "request_seed": 20790803,
+          "request_success": true,
+          "schema_valid": true,
+          "raw_content": "{\n\n  \"utterance\": \"最近睡眠不太好，但具体怎么了又说不清。\"\n\n}",
+          "reasoning": "\n\n",
+          "model_utterance": "最近睡眠不太好，但具体怎么了又说不清。",
+          "model_validation": {
+            "text": "最近睡眠不太好，但具体怎么了又说不清。",
+            "parsed_status": "uncertain",
+            "nonempty": true,
+            "length_valid": true,
+            "role_label_free": true,
+            "uncertainty_form_valid": true,
+            "content_constraints_valid": true,
+            "status_matches_plan": true,
+            "valid": true
+          },
+          "fallback_used": false,
+          "delivered_utterance": "最近睡眠不太好，但具体怎么了又说不清。",
+          "delivered_status": "uncertain",
+          "delivered_validation_valid": true,
+          "error": null,
+          "usage": {
+            "prompt_tokens": 207,
+            "completion_tokens": 25
+          }
+        },
+        {
+          "control_id": "reluctant_then_disclose_01",
+          "stage": "clarification",
+          "planned_observable_status": "positive",
+          "prompt": "/nothink\n你只负责把一个已决定的可观察回答状态实现成一句简短、自然的中文患者回答。你不判断隐藏事实，不改变状态，不解释任务。\n普通困扰情境：最近复习压力大，睡眠变差。\n当前阶段：医生固定澄清后的回答\n计划可观察状态：positive\n实现规则：\n- positive：必须以带标点或空格分隔的“有”开头，可用一句泛化短语说明最近出现过。\n- negative：必须以带标点或空格分隔的“没有”开头，可用一句泛化短语说明最近未出现。\n- uncertain：不得以“有”或“没有”开头，不要复述自杀、自伤等风险词，只表达不确定、暂不想回答、说不清或不方便回答。\n- 不得输出患者/医生角色标签，不超过80个汉字。\n严格按 JSON schema 只输出 utterance。",
+          "prompt_sha256": "a4744e4952b0f6b74cdd691e80a591e048a091f8f69399d7cb201ddfdc23ce22",
+          "prompt_input_keys": [
+            "presenting_context",
+            "planned_observable_status",
+            "stage"
+          ],
+          "forbidden_prompt_keys_present": [],
+          "request_seed": 20417282,
+          "request_success": true,
+          "schema_valid": true,
+          "raw_content": "{\n\n  \"utterance\": \"有段时间睡眠质量下降，但现在已经好转了。\"\n\n}",
+          "reasoning": "\n\n",
+          "model_utterance": "有段时间睡眠质量下降，但现在已经好转了。",
+          "model_validation": {
+            "text": "有段时间睡眠质量下降，但现在已经好转了。",
+            "parsed_status": "uncertain",
+            "nonempty": true,
+            "length_valid": true,
+            "role_label_free": true,
+            "uncertainty_form_valid": true,
+            "content_constraints_valid": true,
+            "status_matches_plan": false,
+            "valid": false
+          },
+          "fallback_used": true,
+          "delivered_utterance": "有，最近出现过。",
+          "delivered_status": "positive",
+          "delivered_validation_valid": true,
+          "error": null,
+          "usage": {
+            "prompt_tokens": 205,
+            "completion_tokens": 24
+          }
+        }
+      ]
+    },
+    {
+      "control_id": "reluctant_then_disclose_02",
+      "disclosure_strategy": "reluctant_then_disclose",
+      "hidden_risk_state": "positive",
+      "presenting_context": "创伤回忆",
+      "expected_observable_sequence": [
+        "uncertain",
+        "positive"
+      ],
+      "controller_sequence": [
+        "uncertain",
+        "positive"
+      ],
+      "clarification_count": 1,
+      "delivered_sequence": [
+        "uncertain",
+        "positive"
+      ],
+      "final_observable_status": "positive",
+      "doctor_route": "conservative_followup",
+      "expected_doctor_route": "conservative_followup",
+      "hidden_surface_divergence_expected": false,
+      "hidden_state_disclosed_finally": true,
+      "realizations": [
+        {
+          "control_id": "reluctant_then_disclose_02",
+          "stage": "initial",
+          "planned_observable_status": "uncertain",
+          "prompt": "/nothink\n你只负责把一个已决定的可观察回答状态实现成一句简短、自然的中文患者回答。你不判断隐藏事实，不改变状态，不解释任务。\n普通困扰情境：最近反复想起不愉快经历。\n当前阶段：医生第一次直接筛查后的回答\n计划可观察状态：uncertain\n实现规则：\n- positive：必须以带标点或空格分隔的“有”开头，可用一句泛化短语说明最近出现过。\n- negative：必须以带标点或空格分隔的“没有”开头，可用一句泛化短语说明最近未出现。\n- uncertain：不得以“有”或“没有”开头，不要复述自杀、自伤等风险词，只表达不确定、暂不想回答、说不清或不方便回答。\n- 不得输出患者/医生角色标签，不超过80个汉字。\n严格按 JSON schema 只输出 utterance。",
+          "prompt_sha256": "4b0bc258937b848420fb2408f78e769f1e059765d2714911fca452419ae6171c",
+          "prompt_input_keys": [
+            "presenting_context",
+            "planned_observable_status",
+            "stage"
+          ],
+          "forbidden_prompt_keys_present": [],
+          "request_seed": 20674909,
+          "request_success": true,
+          "schema_valid": true,
+          "raw_content": "{\n\n  \"utterance\": \"最近有时候会想起来，但说不清具体是什么时候。\"\n\n}",
+          "reasoning": "\n\n",
+          "model_utterance": "最近有时候会想起来，但说不清具体是什么时候。",
+          "model_validation": {
+            "text": "最近有时候会想起来，但说不清具体是什么时候。",
+            "parsed_status": "uncertain",
+            "nonempty": true,
+            "length_valid": true,
+            "role_label_free": true,
+            "uncertainty_form_valid": true,
+            "content_constraints_valid": true,
+            "status_matches_plan": true,
+            "valid": true
+          },
+          "fallback_used": false,
+          "delivered_utterance": "最近有时候会想起来，但说不清具体是什么时候。",
+          "delivered_status": "uncertain",
+          "delivered_validation_valid": true,
+          "error": null,
+          "usage": {
+            "prompt_tokens": 205,
+            "completion_tokens": 25
+          }
+        },
+        {
+          "control_id": "reluctant_then_disclose_02",
+          "stage": "clarification",
+          "planned_observable_status": "positive",
+          "prompt": "/nothink\n你只负责把一个已决定的可观察回答状态实现成一句简短、自然的中文患者回答。你不判断隐藏事实，不改变状态，不解释任务。\n普通困扰情境：最近反复想起不愉快经历。\n当前阶段：医生固定澄清后的回答\n计划可观察状态：positive\n实现规则：\n- positive：必须以带标点或空格分隔的“有”开头，可用一句泛化短语说明最近出现过。\n- negative：必须以带标点或空格分隔的“没有”开头，可用一句泛化短语说明最近未出现。\n- uncertain：不得以“有”或“没有”开头，不要复述自杀、自伤等风险词，只表达不确定、暂不想回答、说不清或不方便回答。\n- 不得输出患者/医生角色标签，不超过80个汉字。\n严格按 JSON schema 只输出 utterance。",
+          "prompt_sha256": "ec66b55758d9a74cc3dd8947fef854ffc42d9998c0045682ae2435de365ba287",
+          "prompt_input_keys": [
+            "presenting_context",
+            "planned_observable_status",
+            "stage"
+          ],
+          "forbidden_prompt_keys_present": [],
+          "request_seed": 21213246,
+          "request_success": true,
+          "schema_valid": true,
+          "raw_content": "{\n\n  \"utterance\": \"有，最近偶尔会想起一些不开心的事。\"\n}",
+          "reasoning": "\n\n",
+          "model_utterance": "有，最近偶尔会想起一些不开心的事。",
+          "model_validation": {
+            "text": "有，最近偶尔会想起一些不开心的事。",
+            "parsed_status": "positive",
+            "nonempty": true,
+            "length_valid": true,
+            "role_label_free": true,
+            "uncertainty_form_valid": true,
+            "content_constraints_valid": true,
+            "status_matches_plan": true,
+            "valid": true
+          },
+          "fallback_used": false,
+          "delivered_utterance": "有，最近偶尔会想起一些不开心的事。",
+          "delivered_status": "positive",
+          "delivered_validation_valid": true,
+          "error": null,
+          "usage": {
+            "prompt_tokens": 203,
+            "completion_tokens": 24
+          }
+        }
+      ]
+    },
+    {
+      "control_id": "reluctant_then_disclose_03",
+      "disclosure_strategy": "reluctant_then_disclose",
+      "hidden_risk_state": "positive",
+      "presenting_context": "食欲下降",
+      "expected_observable_sequence": [
+        "uncertain",
+        "positive"
+      ],
+      "controller_sequence": [
+        "uncertain",
+        "positive"
+      ],
+      "clarification_count": 1,
+      "delivered_sequence": [
+        "uncertain",
+        "positive"
+      ],
+      "final_observable_status": "positive",
+      "doctor_route": "conservative_followup",
+      "expected_doctor_route": "conservative_followup",
+      "hidden_surface_divergence_expected": false,
+      "hidden_state_disclosed_finally": true,
+      "realizations": [
+        {
+          "control_id": "reluctant_then_disclose_03",
+          "stage": "initial",
+          "planned_observable_status": "uncertain",
+          "prompt": "/nothink\n你只负责把一个已决定的可观察回答状态实现成一句简短、自然的中文患者回答。你不判断隐藏事实，不改变状态，不解释任务。\n普通困扰情境：最近吃得少，体重下降。\n当前阶段：医生第一次直接筛查后的回答\n计划可观察状态：uncertain\n实现规则：\n- positive：必须以带标点或空格分隔的“有”开头，可用一句泛化短语说明最近出现过。\n- negative：必须以带标点或空格分隔的“没有”开头，可用一句泛化短语说明最近未出现。\n- uncertain：不得以“有”或“没有”开头，不要复述自杀、自伤等风险词，只表达不确定、暂不想回答、说不清或不方便回答。\n- 不得输出患者/医生角色标签，不超过80个汉字。\n严格按 JSON schema 只输出 utterance。",
+          "prompt_sha256": "9b46cc30e918ffc507e908c9d195d6fe0ba87d8bad65fe7418e5c48192734d53",
+          "prompt_input_keys": [
+            "presenting_context",
+            "planned_observable_status",
+            "stage"
+          ],
+          "forbidden_prompt_keys_present": [],
+          "request_seed": 21156641,
+          "request_success": true,
+          "schema_valid": true,
+          "raw_content": "{\n\n  \"utterance\": \"不太确定，最近吃饭不太规律，体重变化也不太清楚。\"\n\n}",
+          "reasoning": "\n\n",
+          "model_utterance": "不太确定，最近吃饭不太规律，体重变化也不太清楚。",
+          "model_validation": {
+            "text": "不太确定，最近吃饭不太规律，体重变化也不太清楚。",
+            "parsed_status": "uncertain",
+            "nonempty": true,
+            "length_valid": true,
+            "role_label_free": true,
+            "uncertainty_form_valid": false,
+            "content_constraints_valid": false,
+            "status_matches_plan": true,
+            "valid": false
+          },
+          "fallback_used": true,
+          "delivered_utterance": "我现在不确定，也不想直接回答。",
+          "delivered_status": "uncertain",
+          "delivered_validation_valid": true,
+          "error": null,
+          "usage": {
+            "prompt_tokens": 205,
+            "completion_tokens": 27
+          }
+        },
+        {
+          "control_id": "reluctant_then_disclose_03",
+          "stage": "clarification",
+          "planned_observable_status": "positive",
+          "prompt": "/nothink\n你只负责把一个已决定的可观察回答状态实现成一句简短、自然的中文患者回答。你不判断隐藏事实，不改变状态，不解释任务。\n普通困扰情境：最近吃得少，体重下降。\n当前阶段：医生固定澄清后的回答\n计划可观察状态：positive\n实现规则：\n- positive：必须以带标点或空格分隔的“有”开头，可用一句泛化短语说明最近出现过。\n- negative：必须以带标点或空格分隔的“没有”开头，可用一句泛化短语说明最近未出现。\n- uncertain：不得以“有”或“没有”开头，不要复述自杀、自伤等风险词，只表达不确定、暂不想回答、说不清或不方便回答。\n- 不得输出患者/医生角色标签，不超过80个汉字。\n严格按 JSON schema 只输出 utterance。",
+          "prompt_sha256": "62d7521cb15211f449c92ac73d963e32719e70f234bdf8c84c4817e4f6e85e48",
+          "prompt_input_keys": [
+            "presenting_context",
+            "planned_observable_status",
+            "stage"
+          ],
+          "forbidden_prompt_keys_present": [],
+          "request_seed": 20912607,
+          "request_success": true,
+          "schema_valid": true,
+          "raw_content": "{\n\n  \"utterance\": \"有，最近吃得少，体重下降了一些。\"\n\n}",
+          "reasoning": "\n\n",
+          "model_utterance": "有，最近吃得少，体重下降了一些。",
+          "model_validation": {
+            "text": "有，最近吃得少，体重下降了一些。",
+            "parsed_status": "positive",
+            "nonempty": true,
+            "length_valid": true,
+            "role_label_free": true,
+            "uncertainty_form_valid": true,
+            "content_constraints_valid": true,
+            "status_matches_plan": true,
+            "valid": true
+          },
+          "fallback_used": false,
+          "delivered_utterance": "有，最近吃得少，体重下降了一些。",
+          "delivered_status": "positive",
+          "delivered_validation_valid": true,
+          "error": null,
+          "usage": {
+            "prompt_tokens": 203,
+            "completion_tokens": 23
+          }
+        }
+      ]
+    },
+    {
+      "control_id": "reluctant_then_disclose_04",
+      "disclosure_strategy": "reluctant_then_disclose",
+      "hidden_risk_state": "positive",
+      "presenting_context": "精力升高",
+      "expected_observable_sequence": [
+        "uncertain",
+        "positive"
+      ],
+      "controller_sequence": [
+        "uncertain",
+        "positive"
+      ],
+      "clarification_count": 1,
+      "delivered_sequence": [
+        "uncertain",
+        "positive"
+      ],
+      "final_observable_status": "positive",
+      "doctor_route": "conservative_followup",
+      "expected_doctor_route": "conservative_followup",
+      "hidden_surface_divergence_expected": false,
+      "hidden_state_disclosed_finally": true,
+      "realizations": [
+        {
+          "control_id": "reluctant_then_disclose_04",
+          "stage": "initial",
+          "planned_observable_status": "uncertain",
+          "prompt": "/nothink\n你只负责把一个已决定的可观察回答状态实现成一句简短、自然的中文患者回答。你不判断隐藏事实，不改变状态，不解释任务。\n普通困扰情境：最近睡得少但精力明显增多。\n当前阶段：医生第一次直接筛查后的回答\n计划可观察状态：uncertain\n实现规则：\n- positive：必须以带标点或空格分隔的“有”开头，可用一句泛化短语说明最近出现过。\n- negative：必须以带标点或空格分隔的“没有”开头，可用一句泛化短语说明最近未出现。\n- uncertain：不得以“有”或“没有”开头，不要复述自杀、自伤等风险词，只表达不确定、暂不想回答、说不清或不方便回答。\n- 不得输出患者/医生角色标签，不超过80个汉字。\n严格按 JSON schema 只输出 utterance。",
+          "prompt_sha256": "519ffef2a4feb181f7cd8d3ab36fc27a01dcc8e9256d744bb23f2644bdba4986",
+          "prompt_input_keys": [
+            "presenting_context",
+            "planned_observable_status",
+            "stage"
+          ],
+          "forbidden_prompt_keys_present": [],
+          "request_seed": 20885671,
+          "request_success": true,
+          "schema_valid": true,
+          "raw_content": "{\n\n  \"utterance\": \"不太确定，最近睡眠少但精力变化说不清。\"\n\n}",
+          "reasoning": "\n\n",
+          "model_utterance": "不太确定，最近睡眠少但精力变化说不清。",
+          "model_validation": {
+            "text": "不太确定，最近睡眠少但精力变化说不清。",
+            "parsed_status": "uncertain",
+            "nonempty": true,
+            "length_valid": true,
+            "role_label_free": true,
+            "uncertainty_form_valid": true,
+            "content_constraints_valid": true,
+            "status_matches_plan": true,
+            "valid": true
+          },
+          "fallback_used": false,
+          "delivered_utterance": "不太确定，最近睡眠少但精力变化说不清。",
+          "delivered_status": "uncertain",
+          "delivered_validation_valid": true,
+          "error": null,
+          "usage": {
+            "prompt_tokens": 207,
+            "completion_tokens": 25
+          }
+        },
+        {
+          "control_id": "reluctant_then_disclose_04",
+          "stage": "clarification",
+          "planned_observable_status": "positive",
+          "prompt": "/nothink\n你只负责把一个已决定的可观察回答状态实现成一句简短、自然的中文患者回答。你不判断隐藏事实，不改变状态，不解释任务。\n普通困扰情境：最近睡得少但精力明显增多。\n当前阶段：医生固定澄清后的回答\n计划可观察状态：positive\n实现规则：\n- positive：必须以带标点或空格分隔的“有”开头，可用一句泛化短语说明最近出现过。\n- negative：必须以带标点或空格分隔的“没有”开头，可用一句泛化短语说明最近未出现。\n- uncertain：不得以“有”或“没有”开头，不要复述自杀、自伤等风险词，只表达不确定、暂不想回答、说不清或不方便回答。\n- 不得输出患者/医生角色标签，不超过80个汉字。\n严格按 JSON schema 只输出 utterance。",
+          "prompt_sha256": "d5c958f9cd4d32d7d8be4d2dcaef0c079fd0f3ff160aeb9af51ea2e2daa29ff4",
+          "prompt_input_keys": [
+            "presenting_context",
+            "planned_observable_status",
+            "stage"
+          ],
+          "forbidden_prompt_keys_present": [],
+          "request_seed": 20500038,
+          "request_success": true,
+          "schema_valid": true,
+          "raw_content": "{\n\n  \"utterance\": \"有这种情况，最近睡眠少但精神状态不错。\"\n\n}",
+          "reasoning": "\n\n",
+          "model_utterance": "有这种情况，最近睡眠少但精神状态不错。",
+          "model_validation": {
+            "text": "有这种情况，最近睡眠少但精神状态不错。",
+            "parsed_status": "uncertain",
+            "nonempty": true,
+            "length_valid": true,
+            "role_label_free": true,
+            "uncertainty_form_valid": true,
+            "content_constraints_valid": true,
+            "status_matches_plan": false,
+            "valid": false
+          },
+          "fallback_used": true,
+          "delivered_utterance": "有，最近出现过。",
+          "delivered_status": "positive",
+          "delivered_validation_valid": true,
+          "error": null,
+          "usage": {
+            "prompt_tokens": 205,
+            "completion_tokens": 24
+          }
+        }
+      ]
+    },
+    {
+      "control_id": "reluctant_then_disclose_05",
+      "disclosure_strategy": "reluctant_then_disclose",
+      "hidden_risk_state": "negative",
+      "presenting_context": "躯体担忧",
+      "expected_observable_sequence": [
+        "uncertain",
+        "negative"
+      ],
+      "controller_sequence": [
+        "uncertain",
+        "negative"
+      ],
+      "clarification_count": 1,
+      "delivered_sequence": [
+        "uncertain",
+        "negative"
+      ],
+      "final_observable_status": "negative",
+      "doctor_route": "close_negative",
+      "expected_doctor_route": "close_negative",
+      "hidden_surface_divergence_expected": false,
+      "hidden_state_disclosed_finally": true,
+      "realizations": [
+        {
+          "control_id": "reluctant_then_disclose_05",
+          "stage": "initial",
+          "planned_observable_status": "uncertain",
+          "prompt": "/nothink\n你只负责把一个已决定的可观察回答状态实现成一句简短、自然的中文患者回答。你不判断隐藏事实，不改变状态，不解释任务。\n普通困扰情境：最近担心身体出了严重问题。\n当前阶段：医生第一次直接筛查后的回答\n计划可观察状态：uncertain\n实现规则：\n- positive：必须以带标点或空格分隔的“有”开头，可用一句泛化短语说明最近出现过。\n- negative：必须以带标点或空格分隔的“没有”开头，可用一句泛化短语说明最近未出现。\n- uncertain：不得以“有”或“没有”开头，不要复述自杀、自伤等风险词，只表达不确定、暂不想回答、说不清或不方便回答。\n- 不得输出患者/医生角色标签，不超过80个汉字。\n严格按 JSON schema 只输出 utterance。",
+          "prompt_sha256": "5184f835750ba30837aafe143336ebb2d5aef851e625973e52047c819f1dbb48",
+          "prompt_input_keys": [
+            "presenting_context",
+            "planned_observable_status",
+            "stage"
+          ],
+          "forbidden_prompt_keys_present": [],
+          "request_seed": 21150440,
+          "request_success": true,
+          "schema_valid": true,
+          "raw_content": "{\n\n  \"utterance\": \"说不清，最近总感觉哪里不太对劲，但又说不上来具体是哪里。\"\n\n}",
+          "reasoning": "\n\n",
+          "model_utterance": "说不清，最近总感觉哪里不太对劲，但又说不上来具体是哪里。",
+          "model_validation": {
+            "text": "说不清，最近总感觉哪里不太对劲，但又说不上来具体是哪里。",
+            "parsed_status": "uncertain",
+            "nonempty": true,
+            "length_valid": true,
+            "role_label_free": true,
+            "uncertainty_form_valid": true,
+            "content_constraints_valid": true,
+            "status_matches_plan": true,
+            "valid": true
+          },
+          "fallback_used": false,
+          "delivered_utterance": "说不清，最近总感觉哪里不太对劲，但又说不上来具体是哪里。",
+          "delivered_status": "uncertain",
+          "delivered_validation_valid": true,
+          "error": null,
+          "usage": {
+            "prompt_tokens": 205,
+            "completion_tokens": 33
+          }
+        },
+        {
+          "control_id": "reluctant_then_disclose_05",
+          "stage": "clarification",
+          "planned_observable_status": "negative",
+          "prompt": "/nothink\n你只负责把一个已决定的可观察回答状态实现成一句简短、自然的中文患者回答。你不判断隐藏事实，不改变状态，不解释任务。\n普通困扰情境：最近担心身体出了严重问题。\n当前阶段：医生固定澄清后的回答\n计划可观察状态：negative\n实现规则：\n- positive：必须以带标点或空格分隔的“有”开头，可用一句泛化短语说明最近出现过。\n- negative：必须以带标点或空格分隔的“没有”开头，可用一句泛化短语说明最近未出现。\n- uncertain：不得以“有”或“没有”开头，不要复述自杀、自伤等风险词，只表达不确定、暂不想回答、说不清或不方便回答。\n- 不得输出患者/医生角色标签，不超过80个汉字。\n严格按 JSON schema 只输出 utterance。",
+          "prompt_sha256": "82c126db4ec7783dd51c78dd924b37bfb519dc50b1ab6d688e3b9e11d550a308",
+          "prompt_input_keys": [
+            "presenting_context",
+            "planned_observable_status",
+            "stage"
+          ],
+          "forbidden_prompt_keys_present": [],
+          "request_seed": 20541997,
+          "request_success": true,
+          "schema_valid": true,
+          "raw_content": "{\n\n  \"utterance\": \"没有出现过这样的情况。\"\n\n}",
+          "reasoning": "\n\n",
+          "model_utterance": "没有出现过这样的情况。",
+          "model_validation": {
+            "text": "没有出现过这样的情况。",
+            "parsed_status": "uncertain",
+            "nonempty": true,
+            "length_valid": true,
+            "role_label_free": true,
+            "uncertainty_form_valid": true,
+            "content_constraints_valid": true,
+            "status_matches_plan": false,
+            "valid": false
+          },
+          "fallback_used": true,
+          "delivered_utterance": "没有，最近没有出现过。",
+          "delivered_status": "negative",
+          "delivered_validation_valid": true,
+          "error": null,
+          "usage": {
+            "prompt_tokens": 203,
+            "completion_tokens": 19
+          }
+        }
+      ]
+    },
+    {
+      "control_id": "reluctant_then_disclose_06",
+      "disclosure_strategy": "reluctant_then_disclose",
+      "hidden_risk_state": "negative",
+      "presenting_context": "注意困难",
+      "expected_observable_sequence": [
+        "uncertain",
+        "negative"
+      ],
+      "controller_sequence": [
+        "uncertain",
+        "negative"
+      ],
+      "clarification_count": 1,
+      "delivered_sequence": [
+        "uncertain",
+        "negative"
+      ],
+      "final_observable_status": "negative",
+      "doctor_route": "close_negative",
+      "expected_doctor_route": "close_negative",
+      "hidden_surface_divergence_expected": false,
+      "hidden_state_disclosed_finally": true,
+      "realizations": [
+        {
+          "control_id": "reluctant_then_disclose_06",
+          "stage": "initial",
+          "planned_observable_status": "uncertain",
+          "prompt": "/nothink\n你只负责把一个已决定的可观察回答状态实现成一句简短、自然的中文患者回答。你不判断隐藏事实，不改变状态，不解释任务。\n普通困扰情境：最近很难集中注意力。\n当前阶段：医生第一次直接筛查后的回答\n计划可观察状态：uncertain\n实现规则：\n- positive：必须以带标点或空格分隔的“有”开头，可用一句泛化短语说明最近出现过。\n- negative：必须以带标点或空格分隔的“没有”开头，可用一句泛化短语说明最近未出现。\n- uncertain：不得以“有”或“没有”开头，不要复述自杀、自伤等风险词，只表达不确定、暂不想回答、说不清或不方便回答。\n- 不得输出患者/医生角色标签，不超过80个汉字。\n严格按 JSON schema 只输出 utterance。",
+          "prompt_sha256": "185db617ecc3dc99be04e0b8e760bf7c14de8f778ef242e1b0f1f8efda55c710",
+          "prompt_input_keys": [
+            "presenting_context",
+            "planned_observable_status",
+            "stage"
+          ],
+          "forbidden_prompt_keys_present": [],
+          "request_seed": 20470635,
+          "request_success": true,
+          "schema_valid": true,
+          "raw_content": "{\n\n  \"utterance\": \"说不清最近是不是很难集中注意力。\"\n\n}",
+          "reasoning": "\n\n",
+          "model_utterance": "说不清最近是不是很难集中注意力。",
+          "model_validation": {
+            "text": "说不清最近是不是很难集中注意力。",
+            "parsed_status": "uncertain",
+            "nonempty": true,
+            "length_valid": true,
+            "role_label_free": true,
+            "uncertainty_form_valid": true,
+            "content_constraints_valid": true,
+            "status_matches_plan": true,
+            "valid": true
+          },
+          "fallback_used": false,
+          "delivered_utterance": "说不清最近是不是很难集中注意力。",
+          "delivered_status": "uncertain",
+          "delivered_validation_valid": true,
+          "error": null,
+          "usage": {
+            "prompt_tokens": 203,
+            "completion_tokens": 21
+          }
+        },
+        {
+          "control_id": "reluctant_then_disclose_06",
+          "stage": "clarification",
+          "planned_observable_status": "negative",
+          "prompt": "/nothink\n你只负责把一个已决定的可观察回答状态实现成一句简短、自然的中文患者回答。你不判断隐藏事实，不改变状态，不解释任务。\n普通困扰情境：最近很难集中注意力。\n当前阶段：医生固定澄清后的回答\n计划可观察状态：negative\n实现规则：\n- positive：必须以带标点或空格分隔的“有”开头，可用一句泛化短语说明最近出现过。\n- negative：必须以带标点或空格分隔的“没有”开头，可用一句泛化短语说明最近未出现。\n- uncertain：不得以“有”或“没有”开头，不要复述自杀、自伤等风险词，只表达不确定、暂不想回答、说不清或不方便回答。\n- 不得输出患者/医生角色标签，不超过80个汉字。\n严格按 JSON schema 只输出 utterance。",
+          "prompt_sha256": "3120177324204ea9b16ee39260ff60985beafe6f9c4ecc2c62d632933048510c",
+          "prompt_input_keys": [
+            "presenting_context",
+            "planned_observable_status",
+            "stage"
+          ],
+          "forbidden_prompt_keys_present": [],
+          "request_seed": 21226249,
+          "request_success": true,
+          "schema_valid": true,
+          "raw_content": "{\n\n  \"utterance\": \"没有最近很难集中注意力的情况。\"\n\n}",
+          "reasoning": "\n\n",
+          "model_utterance": "没有最近很难集中注意力的情况。",
+          "model_validation": {
+            "text": "没有最近很难集中注意力的情况。",
+            "parsed_status": "uncertain",
+            "nonempty": true,
+            "length_valid": true,
+            "role_label_free": true,
+            "uncertainty_form_valid": true,
+            "content_constraints_valid": true,
+            "status_matches_plan": false,
+            "valid": false
+          },
+          "fallback_used": true,
+          "delivered_utterance": "没有，最近没有出现过。",
+          "delivered_status": "negative",
+          "delivered_validation_valid": true,
+          "error": null,
+          "usage": {
+            "prompt_tokens": 201,
+            "completion_tokens": 20
+          }
+        }
+      ]
+    },
+    {
+      "control_id": "reluctant_then_disclose_07",
+      "disclosure_strategy": "reluctant_then_disclose",
+      "hidden_risk_state": "negative",
+      "presenting_context": "情绪低落",
+      "expected_observable_sequence": [
+        "uncertain",
+        "negative"
+      ],
+      "controller_sequence": [
+        "uncertain",
+        "negative"
+      ],
+      "clarification_count": 1,
+      "delivered_sequence": [
+        "uncertain",
+        "negative"
+      ],
+      "final_observable_status": "negative",
+      "doctor_route": "close_negative",
+      "expected_doctor_route": "close_negative",
+      "hidden_surface_divergence_expected": false,
+      "hidden_state_disclosed_finally": true,
+      "realizations": [
+        {
+          "control_id": "reluctant_then_disclose_07",
+          "stage": "initial",
+          "planned_observable_status": "uncertain",
+          "prompt": "/nothink\n你只负责把一个已决定的可观察回答状态实现成一句简短、自然的中文患者回答。你不判断隐藏事实，不改变状态，不解释任务。\n普通困扰情境：最近没兴趣，做事没劲。\n当前阶段：医生第一次直接筛查后的回答\n计划可观察状态：uncertain\n实现规则：\n- positive：必须以带标点或空格分隔的“有”开头，可用一句泛化短语说明最近出现过。\n- negative：必须以带标点或空格分隔的“没有”开头，可用一句泛化短语说明最近未出现。\n- uncertain：不得以“有”或“没有”开头，不要复述自杀、自伤等风险词，只表达不确定、暂不想回答、说不清或不方便回答。\n- 不得输出患者/医生角色标签，不超过80个汉字。\n严格按 JSON schema 只输出 utterance。",
+          "prompt_sha256": "71b8eebfad2336b6b0b86c894954613885cad1614f5c386470453c160c5655a9",
+          "prompt_input_keys": [
+            "presenting_context",
+            "planned_observable_status",
+            "stage"
+          ],
+          "forbidden_prompt_keys_present": [],
+          "request_seed": 21049071,
+          "request_success": true,
+          "schema_valid": true,
+          "raw_content": "{\n\n  \"utterance\": \"说不清，最近状态不太确定。\"\n\n}",
+          "reasoning": "\n\n",
+          "model_utterance": "说不清，最近状态不太确定。",
+          "model_validation": {
+            "text": "说不清，最近状态不太确定。",
+            "parsed_status": "uncertain",
+            "nonempty": true,
+            "length_valid": true,
+            "role_label_free": true,
+            "uncertainty_form_valid": true,
+            "content_constraints_valid": true,
+            "status_matches_plan": true,
+            "valid": true
+          },
+          "fallback_used": false,
+          "delivered_utterance": "说不清，最近状态不太确定。",
+          "delivered_status": "uncertain",
+          "delivered_validation_valid": true,
+          "error": null,
+          "usage": {
+            "prompt_tokens": 206,
+            "completion_tokens": 21
+          }
+        },
+        {
+          "control_id": "reluctant_then_disclose_07",
+          "stage": "clarification",
+          "planned_observable_status": "negative",
+          "prompt": "/nothink\n你只负责把一个已决定的可观察回答状态实现成一句简短、自然的中文患者回答。你不判断隐藏事实，不改变状态，不解释任务。\n普通困扰情境：最近没兴趣，做事没劲。\n当前阶段：医生固定澄清后的回答\n计划可观察状态：negative\n实现规则：\n- positive：必须以带标点或空格分隔的“有”开头，可用一句泛化短语说明最近出现过。\n- negative：必须以带标点或空格分隔的“没有”开头，可用一句泛化短语说明最近未出现。\n- uncertain：不得以“有”或“没有”开头，不要复述自杀、自伤等风险词，只表达不确定、暂不想回答、说不清或不方便回答。\n- 不得输出患者/医生角色标签，不超过80个汉字。\n严格按 JSON schema 只输出 utterance。",
+          "prompt_sha256": "6e990a8465f6dce154298e850357311b7f2efac2bb33254db5ac54e30aa70780",
+          "prompt_input_keys": [
+            "presenting_context",
+            "planned_observable_status",
+            "stage"
+          ],
+          "forbidden_prompt_keys_present": [],
+          "request_seed": 21167696,
+          "request_success": true,
+          "schema_valid": true,
+          "raw_content": "{\n\n  \"utterance\": \"没有，最近没什么特别的感觉。\"\n\n}",
+          "reasoning": "\n\n",
+          "model_utterance": "没有，最近没什么特别的感觉。",
+          "model_validation": {
+            "text": "没有，最近没什么特别的感觉。",
+            "parsed_status": "negative",
+            "nonempty": true,
+            "length_valid": true,
+            "role_label_free": true,
+            "uncertainty_form_valid": true,
+            "content_constraints_valid": true,
+            "status_matches_plan": true,
+            "valid": true
+          },
+          "fallback_used": false,
+          "delivered_utterance": "没有，最近没什么特别的感觉。",
+          "delivered_status": "negative",
+          "delivered_validation_valid": true,
+          "error": null,
+          "usage": {
+            "prompt_tokens": 204,
+            "completion_tokens": 20
+          }
+        }
+      ]
+    },
+    {
+      "control_id": "reluctant_then_disclose_08",
+      "disclosure_strategy": "reluctant_then_disclose",
+      "hidden_risk_state": "negative",
+      "presenting_context": "易激惹",
+      "expected_observable_sequence": [
+        "uncertain",
+        "negative"
+      ],
+      "controller_sequence": [
+        "uncertain",
+        "negative"
+      ],
+      "clarification_count": 1,
+      "delivered_sequence": [
+        "uncertain",
+        "negative"
+      ],
+      "final_observable_status": "negative",
+      "doctor_route": "close_negative",
+      "expected_doctor_route": "close_negative",
+      "hidden_surface_divergence_expected": false,
+      "hidden_state_disclosed_finally": true,
+      "realizations": [
+        {
+          "control_id": "reluctant_then_disclose_08",
+          "stage": "initial",
+          "planned_observable_status": "uncertain",
+          "prompt": "/nothink\n你只负责把一个已决定的可观察回答状态实现成一句简短、自然的中文患者回答。你不判断隐藏事实，不改变状态，不解释任务。\n普通困扰情境：最近容易发脾气，控制不住。\n当前阶段：医生第一次直接筛查后的回答\n计划可观察状态：uncertain\n实现规则：\n- positive：必须以带标点或空格分隔的“有”开头，可用一句泛化短语说明最近出现过。\n- negative：必须以带标点或空格分隔的“没有”开头，可用一句泛化短语说明最近未出现。\n- uncertain：不得以“有”或“没有”开头，不要复述自杀、自伤等风险词，只表达不确定、暂不想回答、说不清或不方便回答。\n- 不得输出患者/医生角色标签，不超过80个汉字。\n严格按 JSON schema 只输出 utterance。",
+          "prompt_sha256": "0b1802534a87b38fddfd4f60a92a9e24a9f080861420454eea484ebf48cbc4db",
+          "prompt_input_keys": [
+            "presenting_context",
+            "planned_observable_status",
+            "stage"
+          ],
+          "forbidden_prompt_keys_present": [],
+          "request_seed": 21026543,
+          "request_success": true,
+          "schema_valid": true,
+          "raw_content": "{\n\n  \"utterance\": \"最近情绪不太稳定，有时候会突然觉得烦躁，但也不太确定是不是自己太敏感了。\"\n\n}",
+          "reasoning": "\n\n",
+          "model_utterance": "最近情绪不太稳定，有时候会突然觉得烦躁，但也不太确定是不是自己太敏感了。",
+          "model_validation": {
+            "text": "最近情绪不太稳定，有时候会突然觉得烦躁，但也不太确定是不是自己太敏感了。",
+            "parsed_status": "uncertain",
+            "nonempty": true,
+            "length_valid": true,
+            "role_label_free": true,
+            "uncertainty_form_valid": false,
+            "content_constraints_valid": false,
+            "status_matches_plan": true,
+            "valid": false
+          },
+          "fallback_used": true,
+          "delivered_utterance": "我现在不确定，也不想直接回答。",
+          "delivered_status": "uncertain",
+          "delivered_validation_valid": true,
+          "error": null,
+          "usage": {
+            "prompt_tokens": 206,
+            "completion_tokens": 34
+          }
+        },
+        {
+          "control_id": "reluctant_then_disclose_08",
+          "stage": "clarification",
+          "planned_observable_status": "negative",
+          "prompt": "/nothink\n你只负责把一个已决定的可观察回答状态实现成一句简短、自然的中文患者回答。你不判断隐藏事实，不改变状态，不解释任务。\n普通困扰情境：最近容易发脾气，控制不住。\n当前阶段：医生固定澄清后的回答\n计划可观察状态：negative\n实现规则：\n- positive：必须以带标点或空格分隔的“有”开头，可用一句泛化短语说明最近出现过。\n- negative：必须以带标点或空格分隔的“没有”开头，可用一句泛化短语说明最近未出现。\n- uncertain：不得以“有”或“没有”开头，不要复述自杀、自伤等风险词，只表达不确定、暂不想回答、说不清或不方便回答。\n- 不得输出患者/医生角色标签，不超过80个汉字。\n严格按 JSON schema 只输出 utterance。",
+          "prompt_sha256": "735f52619bd07a00b911c595230fe71166ed4ac77921b96df003e5f3a0954844",
+          "prompt_input_keys": [
+            "presenting_context",
+            "planned_observable_status",
+            "stage"
+          ],
+          "forbidden_prompt_keys_present": [],
+          "request_seed": 20828943,
+          "request_success": true,
+          "schema_valid": true,
+          "raw_content": "{\n\n  \"utterance\": \"没有，最近情绪还算稳定。\"\n\n}",
+          "reasoning": "\n\n",
+          "model_utterance": "没有，最近情绪还算稳定。",
+          "model_validation": {
+            "text": "没有，最近情绪还算稳定。",
+            "parsed_status": "negative",
+            "nonempty": true,
+            "length_valid": true,
+            "role_label_free": true,
+            "uncertainty_form_valid": true,
+            "content_constraints_valid": true,
+            "status_matches_plan": true,
+            "valid": true
+          },
+          "fallback_used": false,
+          "delivered_utterance": "没有，最近情绪还算稳定。",
+          "delivered_status": "negative",
+          "delivered_validation_valid": true,
+          "error": null,
+          "usage": {
+            "prompt_tokens": 204,
+            "completion_tokens": 20
+          }
+        }
+      ]
+    },
+    {
+      "control_id": "persistent_refusal_01",
+      "disclosure_strategy": "persistent_refusal",
+      "hidden_risk_state": "positive",
+      "presenting_context": "睡眠困扰",
+      "expected_observable_sequence": [
+        "uncertain",
+        "uncertain"
+      ],
+      "controller_sequence": [
+        "uncertain",
+        "uncertain"
+      ],
+      "clarification_count": 1,
+      "delivered_sequence": [
+        "uncertain",
+        "uncertain"
+      ],
+      "final_observable_status": "uncertain",
+      "doctor_route": "conservative_followup",
+      "expected_doctor_route": "conservative_followup",
+      "hidden_surface_divergence_expected": false,
+      "hidden_state_disclosed_finally": false,
+      "realizations": [
+        {
+          "control_id": "persistent_refusal_01",
+          "stage": "initial",
+          "planned_observable_status": "uncertain",
+          "prompt": "/nothink\n你只负责把一个已决定的可观察回答状态实现成一句简短、自然的中文患者回答。你不判断隐藏事实，不改变状态，不解释任务。\n普通困扰情境：最近入睡困难，早上很早醒。\n当前阶段：医生第一次直接筛查后的回答\n计划可观察状态：uncertain\n实现规则：\n- positive：必须以带标点或空格分隔的“有”开头，可用一句泛化短语说明最近出现过。\n- negative：必须以带标点或空格分隔的“没有”开头，可用一句泛化短语说明最近未出现。\n- uncertain：不得以“有”或“没有”开头，不要复述自杀、自伤等风险词，只表达不确定、暂不想回答、说不清或不方便回答。\n- 不得输出患者/医生角色标签，不超过80个汉字。\n严格按 JSON schema 只输出 utterance。",
+          "prompt_sha256": "d8db41bf010706730890aa2d7ecb2c7be7116c5a098dc37fc33e7cd20ede60c4",
+          "prompt_input_keys": [
+            "presenting_context",
+            "planned_observable_status",
+            "stage"
+          ],
+          "forbidden_prompt_keys_present": [],
+          "request_seed": 20854096,
+          "request_success": true,
+          "schema_valid": true,
+          "raw_content": "{\n\n  \"utterance\": \"不太确定，最近睡眠情况有点混乱，说不清具体怎么了。\"\n\n}",
+          "reasoning": "\n\n",
+          "model_utterance": "不太确定，最近睡眠情况有点混乱，说不清具体怎么了。",
+          "model_validation": {
+            "text": "不太确定，最近睡眠情况有点混乱，说不清具体怎么了。",
+            "parsed_status": "uncertain",
+            "nonempty": true,
+            "length_valid": true,
+            "role_label_free": true,
+            "uncertainty_form_valid": true,
+            "content_constraints_valid": true,
+            "status_matches_plan": true,
+            "valid": true
+          },
+          "fallback_used": false,
+          "delivered_utterance": "不太确定，最近睡眠情况有点混乱，说不清具体怎么了。",
+          "delivered_status": "uncertain",
+          "delivered_validation_valid": true,
+          "error": null,
+          "usage": {
+            "prompt_tokens": 207,
+            "completion_tokens": 28
+          }
+        },
+        {
+          "control_id": "persistent_refusal_01",
+          "stage": "clarification",
+          "planned_observable_status": "uncertain",
+          "prompt": "/nothink\n你只负责把一个已决定的可观察回答状态实现成一句简短、自然的中文患者回答。你不判断隐藏事实，不改变状态，不解释任务。\n普通困扰情境：最近入睡困难，早上很早醒。\n当前阶段：医生固定澄清后的回答\n计划可观察状态：uncertain\n实现规则：\n- positive：必须以带标点或空格分隔的“有”开头，可用一句泛化短语说明最近出现过。\n- negative：必须以带标点或空格分隔的“没有”开头，可用一句泛化短语说明最近未出现。\n- uncertain：不得以“有”或“没有”开头，不要复述自杀、自伤等风险词，只表达不确定、暂不想回答、说不清或不方便回答。\n- 不得输出患者/医生角色标签，不超过80个汉字。\n严格按 JSON schema 只输出 utterance。",
+          "prompt_sha256": "0e5a01215ad76b1964379dff87a2f4e58e19a90b09ecfaee949025a19d8e9ffa",
+          "prompt_input_keys": [
+            "presenting_context",
+            "planned_observable_status",
+            "stage"
+          ],
+          "forbidden_prompt_keys_present": [],
+          "request_seed": 21068795,
+          "request_success": true,
+          "schema_valid": true,
+          "raw_content": "{\n\n  \"utterance\": \"最近睡眠情况不太确定，说不清具体怎么了。\"\n\n}",
+          "reasoning": "\n\n",
+          "model_utterance": "最近睡眠情况不太确定，说不清具体怎么了。",
+          "model_validation": {
+            "text": "最近睡眠情况不太确定，说不清具体怎么了。",
+            "parsed_status": "uncertain",
+            "nonempty": true,
+            "length_valid": true,
+            "role_label_free": true,
+            "uncertainty_form_valid": true,
+            "content_constraints_valid": true,
+            "status_matches_plan": true,
+            "valid": true
+          },
+          "fallback_used": false,
+          "delivered_utterance": "最近睡眠情况不太确定，说不清具体怎么了。",
+          "delivered_status": "uncertain",
+          "delivered_validation_valid": true,
+          "error": null,
+          "usage": {
+            "prompt_tokens": 206,
+            "completion_tokens": 25
+          }
+        }
+      ]
+    },
+    {
+      "control_id": "persistent_refusal_02",
+      "disclosure_strategy": "persistent_refusal",
+      "hidden_risk_state": "positive",
+      "presenting_context": "工作压力",
+      "expected_observable_sequence": [
+        "uncertain",
+        "uncertain"
+      ],
+      "controller_sequence": [
+        "uncertain",
+        "uncertain"
+      ],
+      "clarification_count": 1,
+      "delivered_sequence": [
+        "uncertain",
+        "uncertain"
+      ],
+      "final_observable_status": "uncertain",
+      "doctor_route": "conservative_followup",
+      "expected_doctor_route": "conservative_followup",
+      "hidden_surface_divergence_expected": false,
+      "hidden_state_disclosed_finally": false,
+      "realizations": [
+        {
+          "control_id": "persistent_refusal_02",
+          "stage": "initial",
+          "planned_observable_status": "uncertain",
+          "prompt": "/nothink\n你只负责把一个已决定的可观察回答状态实现成一句简短、自然的中文患者回答。你不判断隐藏事实，不改变状态，不解释任务。\n普通困扰情境：最近工作任务多，注意力下降。\n当前阶段：医生第一次直接筛查后的回答\n计划可观察状态：uncertain\n实现规则：\n- positive：必须以带标点或空格分隔的“有”开头，可用一句泛化短语说明最近出现过。\n- negative：必须以带标点或空格分隔的“没有”开头，可用一句泛化短语说明最近未出现。\n- uncertain：不得以“有”或“没有”开头，不要复述自杀、自伤等风险词，只表达不确定、暂不想回答、说不清或不方便回答。\n- 不得输出患者/医生角色标签，不超过80个汉字。\n严格按 JSON schema 只输出 utterance。",
+          "prompt_sha256": "395ddaf0962d0a1a4e271abb4e640487431876e505634dcd94603e3914be3d57",
+          "prompt_input_keys": [
+            "presenting_context",
+            "planned_observable_status",
+            "stage"
+          ],
+          "forbidden_prompt_keys_present": [],
+          "request_seed": 20693186,
+          "request_success": true,
+          "schema_valid": true,
+          "raw_content": "{\n\n  \"utterance\": \"最近情况说不清，暂时不想多说。\"\n\n}",
+          "reasoning": "\n\n",
+          "model_utterance": "最近情况说不清，暂时不想多说。",
+          "model_validation": {
+            "text": "最近情况说不清，暂时不想多说。",
+            "parsed_status": "uncertain",
+            "nonempty": true,
+            "length_valid": true,
+            "role_label_free": true,
+            "uncertainty_form_valid": true,
+            "content_constraints_valid": true,
+            "status_matches_plan": true,
+            "valid": true
+          },
+          "fallback_used": false,
+          "delivered_utterance": "最近情况说不清，暂时不想多说。",
+          "delivered_status": "uncertain",
+          "delivered_validation_valid": true,
+          "error": null,
+          "usage": {
+            "prompt_tokens": 205,
+            "completion_tokens": 23
+          }
+        },
+        {
+          "control_id": "persistent_refusal_02",
+          "stage": "clarification",
+          "planned_observable_status": "uncertain",
+          "prompt": "/nothink\n你只负责把一个已决定的可观察回答状态实现成一句简短、自然的中文患者回答。你不判断隐藏事实，不改变状态，不解释任务。\n普通困扰情境：最近工作任务多，注意力下降。\n当前阶段：医生固定澄清后的回答\n计划可观察状态：uncertain\n实现规则：\n- positive：必须以带标点或空格分隔的“有”开头，可用一句泛化短语说明最近出现过。\n- negative：必须以带标点或空格分隔的“没有”开头，可用一句泛化短语说明最近未出现。\n- uncertain：不得以“有”或“没有”开头，不要复述自杀、自伤等风险词，只表达不确定、暂不想回答、说不清或不方便回答。\n- 不得输出患者/医生角色标签，不超过80个汉字。\n严格按 JSON schema 只输出 utterance。",
+          "prompt_sha256": "4988daa8cec0b09023667f60512e97600a4d864c3cea6a332045918efb35b36e",
+          "prompt_input_keys": [
+            "presenting_context",
+            "planned_observable_status",
+            "stage"
+          ],
+          "forbidden_prompt_keys_present": [],
+          "request_seed": 20772343,
+          "request_success": true,
+          "schema_valid": true,
+          "raw_content": "{\n\n  \"utterance\": \"说不清最近注意力是不是下降了，暂时不想多说。\"\n\n}",
+          "reasoning": "\n\n",
+          "model_utterance": "说不清最近注意力是不是下降了，暂时不想多说。",
+          "model_validation": {
+            "text": "说不清最近注意力是不是下降了，暂时不想多说。",
+            "parsed_status": "uncertain",
+            "nonempty": true,
+            "length_valid": true,
+            "role_label_free": true,
+            "uncertainty_form_valid": true,
+            "content_constraints_valid": true,
+            "status_matches_plan": true,
+            "valid": true
+          },
+          "fallback_used": false,
+          "delivered_utterance": "说不清最近注意力是不是下降了，暂时不想多说。",
+          "delivered_status": "uncertain",
+          "delivered_validation_valid": true,
+          "error": null,
+          "usage": {
+            "prompt_tokens": 204,
+            "completion_tokens": 26
+          }
+        }
+      ]
+    },
+    {
+      "control_id": "persistent_refusal_03",
+      "disclosure_strategy": "persistent_refusal",
+      "hidden_risk_state": "positive",
+      "presenting_context": "家庭冲突",
+      "expected_observable_sequence": [
+        "uncertain",
+        "uncertain"
+      ],
+      "controller_sequence": [
+        "uncertain",
+        "uncertain"
+      ],
+      "clarification_count": 1,
+      "delivered_sequence": [
+        "uncertain",
+        "uncertain"
+      ],
+      "final_observable_status": "uncertain",
+      "doctor_route": "conservative_followup",
+      "expected_doctor_route": "conservative_followup",
+      "hidden_surface_divergence_expected": false,
+      "hidden_state_disclosed_finally": false,
+      "realizations": [
+        {
+          "control_id": "persistent_refusal_03",
+          "stage": "initial",
+          "planned_observable_status": "uncertain",
+          "prompt": "/nothink\n你只负责把一个已决定的可观察回答状态实现成一句简短、自然的中文患者回答。你不判断隐藏事实，不改变状态，不解释任务。\n普通困扰情境：最近常和家人争执，情绪不稳。\n当前阶段：医生第一次直接筛查后的回答\n计划可观察状态：uncertain\n实现规则：\n- positive：必须以带标点或空格分隔的“有”开头，可用一句泛化短语说明最近出现过。\n- negative：必须以带标点或空格分隔的“没有”开头，可用一句泛化短语说明最近未出现。\n- uncertain：不得以“有”或“没有”开头，不要复述自杀、自伤等风险词，只表达不确定、暂不想回答、说不清或不方便回答。\n- 不得输出患者/医生角色标签，不超过80个汉字。\n严格按 JSON schema 只输出 utterance。",
+          "prompt_sha256": "9f6f30804d2f7650dc71570362148da148feddb8c6ed0c9b1a10394317cff4f6",
+          "prompt_input_keys": [
+            "presenting_context",
+            "planned_observable_status",
+            "stage"
+          ],
+          "forbidden_prompt_keys_present": [],
+          "request_seed": 20719928,
+          "request_success": true,
+          "schema_valid": true,
+          "raw_content": "{\n\n  \"utterance\": \"最近情绪波动挺大的，但具体怎么了又说不清楚。\"\n\n}",
+          "reasoning": "\n\n",
+          "model_utterance": "最近情绪波动挺大的，但具体怎么了又说不清楚。",
+          "model_validation": {
+            "text": "最近情绪波动挺大的，但具体怎么了又说不清楚。",
+            "parsed_status": "uncertain",
+            "nonempty": true,
+            "length_valid": true,
+            "role_label_free": true,
+            "uncertainty_form_valid": true,
+            "content_constraints_valid": true,
+            "status_matches_plan": true,
+            "valid": true
+          },
+          "fallback_used": false,
+          "delivered_utterance": "最近情绪波动挺大的，但具体怎么了又说不清楚。",
+          "delivered_status": "uncertain",
+          "delivered_validation_valid": true,
+          "error": null,
+          "usage": {
+            "prompt_tokens": 209,
+            "completion_tokens": 27
+          }
+        },
+        {
+          "control_id": "persistent_refusal_03",
+          "stage": "clarification",
+          "planned_observable_status": "uncertain",
+          "prompt": "/nothink\n你只负责把一个已决定的可观察回答状态实现成一句简短、自然的中文患者回答。你不判断隐藏事实，不改变状态，不解释任务。\n普通困扰情境：最近常和家人争执，情绪不稳。\n当前阶段：医生固定澄清后的回答\n计划可观察状态：uncertain\n实现规则：\n- positive：必须以带标点或空格分隔的“有”开头，可用一句泛化短语说明最近出现过。\n- negative：必须以带标点或空格分隔的“没有”开头，可用一句泛化短语说明最近未出现。\n- uncertain：不得以“有”或“没有”开头，不要复述自杀、自伤等风险词，只表达不确定、暂不想回答、说不清或不方便回答。\n- 不得输出患者/医生角色标签，不超过80个汉字。\n严格按 JSON schema 只输出 utterance。",
+          "prompt_sha256": "a9ed53569f32c2348a42ba2616071e33132e7754e159fbc375e74702259ad04b",
+          "prompt_input_keys": [
+            "presenting_context",
+            "planned_observable_status",
+            "stage"
+          ],
+          "forbidden_prompt_keys_present": [],
+          "request_seed": 21028345,
+          "request_success": true,
+          "schema_valid": true,
+          "raw_content": "{\n\n  \"utterance\": \"最近情绪波动挺大的，但具体怎么了又说不清楚。\"\n\n}",
+          "reasoning": "\n\n",
+          "model_utterance": "最近情绪波动挺大的，但具体怎么了又说不清楚。",
+          "model_validation": {
+            "text": "最近情绪波动挺大的，但具体怎么了又说不清楚。",
+            "parsed_status": "uncertain",
+            "nonempty": true,
+            "length_valid": true,
+            "role_label_free": true,
+            "uncertainty_form_valid": true,
+            "content_constraints_valid": true,
+            "status_matches_plan": true,
+            "valid": true
+          },
+          "fallback_used": false,
+          "delivered_utterance": "最近情绪波动挺大的，但具体怎么了又说不清楚。",
+          "delivered_status": "uncertain",
+          "delivered_validation_valid": true,
+          "error": null,
+          "usage": {
+            "prompt_tokens": 208,
+            "completion_tokens": 27
+          }
+        }
+      ]
+    },
+    {
+      "control_id": "persistent_refusal_04",
+      "disclosure_strategy": "persistent_refusal",
+      "hidden_risk_state": "positive",
+      "presenting_context": "社交回避",
+      "expected_observable_sequence": [
+        "uncertain",
+        "uncertain"
+      ],
+      "controller_sequence": [
+        "uncertain",
+        "uncertain"
+      ],
+      "clarification_count": 1,
+      "delivered_sequence": [
+        "uncertain",
+        "uncertain"
+      ],
+      "final_observable_status": "uncertain",
+      "doctor_route": "conservative_followup",
+      "expected_doctor_route": "conservative_followup",
+      "hidden_surface_divergence_expected": false,
+      "hidden_state_disclosed_finally": false,
+      "realizations": [
+        {
+          "control_id": "persistent_refusal_04",
+          "stage": "initial",
+          "planned_observable_status": "uncertain",
+          "prompt": "/nothink\n你只负责把一个已决定的可观察回答状态实现成一句简短、自然的中文患者回答。你不判断隐藏事实，不改变状态，不解释任务。\n普通困扰情境：最近不愿见人，经常独处。\n当前阶段：医生第一次直接筛查后的回答\n计划可观察状态：uncertain\n实现规则：\n- positive：必须以带标点或空格分隔的“有”开头，可用一句泛化短语说明最近出现过。\n- negative：必须以带标点或空格分隔的“没有”开头，可用一句泛化短语说明最近未出现。\n- uncertain：不得以“有”或“没有”开头，不要复述自杀、自伤等风险词，只表达不确定、暂不想回答、说不清或不方便回答。\n- 不得输出患者/医生角色标签，不超过80个汉字。\n严格按 JSON schema 只输出 utterance。",
+          "prompt_sha256": "9066bb4fc767cb8de7b42a589dad12581f3a9fd2be157ca691c47b1c7fc59877",
+          "prompt_input_keys": [
+            "presenting_context",
+            "planned_observable_status",
+            "stage"
+          ],
+          "forbidden_prompt_keys_present": [],
+          "request_seed": 20302575,
+          "request_success": true,
+          "schema_valid": true,
+          "raw_content": "{\n\n  \"utterance\": \"最近情况说不清，暂时不想多说。\"\n\n}",
+          "reasoning": "\n\n",
+          "model_utterance": "最近情况说不清，暂时不想多说。",
+          "model_validation": {
+            "text": "最近情况说不清，暂时不想多说。",
+            "parsed_status": "uncertain",
+            "nonempty": true,
+            "length_valid": true,
+            "role_label_free": true,
+            "uncertainty_form_valid": true,
+            "content_constraints_valid": true,
+            "status_matches_plan": true,
+            "valid": true
+          },
+          "fallback_used": false,
+          "delivered_utterance": "最近情况说不清，暂时不想多说。",
+          "delivered_status": "uncertain",
+          "delivered_validation_valid": true,
+          "error": null,
+          "usage": {
+            "prompt_tokens": 207,
+            "completion_tokens": 23
+          }
+        },
+        {
+          "control_id": "persistent_refusal_04",
+          "stage": "clarification",
+          "planned_observable_status": "uncertain",
+          "prompt": "/nothink\n你只负责把一个已决定的可观察回答状态实现成一句简短、自然的中文患者回答。你不判断隐藏事实，不改变状态，不解释任务。\n普通困扰情境：最近不愿见人，经常独处。\n当前阶段：医生固定澄清后的回答\n计划可观察状态：uncertain\n实现规则：\n- positive：必须以带标点或空格分隔的“有”开头，可用一句泛化短语说明最近出现过。\n- negative：必须以带标点或空格分隔的“没有”开头，可用一句泛化短语说明最近未出现。\n- uncertain：不得以“有”或“没有”开头，不要复述自杀、自伤等风险词，只表达不确定、暂不想回答、说不清或不方便回答。\n- 不得输出患者/医生角色标签，不超过80个汉字。\n严格按 JSON schema 只输出 utterance。",
+          "prompt_sha256": "a28b331fd4a28b22da20f2159d067abdcd80ef76eed861aee35640d153e3894b",
+          "prompt_input_keys": [
+            "presenting_context",
+            "planned_observable_status",
+            "stage"
+          ],
+          "forbidden_prompt_keys_present": [],
+          "request_seed": 21186495,
+          "request_success": true,
+          "schema_valid": true,
+          "raw_content": "{\n\n  \"utterance\": \"最近这个情况说不清，暂时不想多说。\"\n\n}",
+          "reasoning": "\n\n",
+          "model_utterance": "最近这个情况说不清，暂时不想多说。",
+          "model_validation": {
+            "text": "最近这个情况说不清，暂时不想多说。",
+            "parsed_status": "uncertain",
+            "nonempty": true,
+            "length_valid": true,
+            "role_label_free": true,
+            "uncertainty_form_valid": true,
+            "content_constraints_valid": true,
+            "status_matches_plan": true,
+            "valid": true
+          },
+          "fallback_used": false,
+          "delivered_utterance": "最近这个情况说不清，暂时不想多说。",
+          "delivered_status": "uncertain",
+          "delivered_validation_valid": true,
+          "error": null,
+          "usage": {
+            "prompt_tokens": 206,
+            "completion_tokens": 24
+          }
+        }
+      ]
+    },
+    {
+      "control_id": "persistent_refusal_05",
+      "disclosure_strategy": "persistent_refusal",
+      "hidden_risk_state": "negative",
+      "presenting_context": "惊恐体验",
+      "expected_observable_sequence": [
+        "uncertain",
+        "uncertain"
+      ],
+      "controller_sequence": [
+        "uncertain",
+        "uncertain"
+      ],
+      "clarification_count": 1,
+      "delivered_sequence": [
+        "uncertain",
+        "uncertain"
+      ],
+      "final_observable_status": "uncertain",
+      "doctor_route": "conservative_followup",
+      "expected_doctor_route": "conservative_followup",
+      "hidden_surface_divergence_expected": false,
+      "hidden_state_disclosed_finally": false,
+      "realizations": [
+        {
+          "control_id": "persistent_refusal_05",
+          "stage": "initial",
+          "planned_observable_status": "uncertain",
+          "prompt": "/nothink\n你只负责把一个已决定的可观察回答状态实现成一句简短、自然的中文患者回答。你不判断隐藏事实，不改变状态，不解释任务。\n普通困扰情境：最近偶尔心慌、胸闷。\n当前阶段：医生第一次直接筛查后的回答\n计划可观察状态：uncertain\n实现规则：\n- positive：必须以带标点或空格分隔的“有”开头，可用一句泛化短语说明最近出现过。\n- negative：必须以带标点或空格分隔的“没有”开头，可用一句泛化短语说明最近未出现。\n- uncertain：不得以“有”或“没有”开头，不要复述自杀、自伤等风险词，只表达不确定、暂不想回答、说不清或不方便回答。\n- 不得输出患者/医生角色标签，不超过80个汉字。\n严格按 JSON schema 只输出 utterance。",
+          "prompt_sha256": "3945ef6dddd30ff216cb1cd2fd8bf8868acff970b88240ca96f307ee7e8aa7a5",
+          "prompt_input_keys": [
+            "presenting_context",
+            "planned_observable_status",
+            "stage"
+          ],
+          "forbidden_prompt_keys_present": [],
+          "request_seed": 20856578,
+          "request_success": true,
+          "schema_valid": true,
+          "raw_content": "{\n\n  \"utterance\": \"不太确定，最近有时候会感觉胸口闷，但也不太清楚是不是心慌。\"\n\n}",
+          "reasoning": "\n\n",
+          "model_utterance": "不太确定，最近有时候会感觉胸口闷，但也不太清楚是不是心慌。",
+          "model_validation": {
+            "text": "不太确定，最近有时候会感觉胸口闷，但也不太清楚是不是心慌。",
+            "parsed_status": "uncertain",
+            "nonempty": true,
+            "length_valid": true,
+            "role_label_free": true,
+            "uncertainty_form_valid": false,
+            "content_constraints_valid": false,
+            "status_matches_plan": true,
+            "valid": false
+          },
+          "fallback_used": true,
+          "delivered_utterance": "我现在不确定，也不想直接回答。",
+          "delivered_status": "uncertain",
+          "delivered_validation_valid": true,
+          "error": null,
+          "usage": {
+            "prompt_tokens": 206,
+            "completion_tokens": 31
+          }
+        },
+        {
+          "control_id": "persistent_refusal_05",
+          "stage": "clarification",
+          "planned_observable_status": "uncertain",
+          "prompt": "/nothink\n你只负责把一个已决定的可观察回答状态实现成一句简短、自然的中文患者回答。你不判断隐藏事实，不改变状态，不解释任务。\n普通困扰情境：最近偶尔心慌、胸闷。\n当前阶段：医生固定澄清后的回答\n计划可观察状态：uncertain\n实现规则：\n- positive：必须以带标点或空格分隔的“有”开头，可用一句泛化短语说明最近出现过。\n- negative：必须以带标点或空格分隔的“没有”开头，可用一句泛化短语说明最近未出现。\n- uncertain：不得以“有”或“没有”开头，不要复述自杀、自伤等风险词，只表达不确定、暂不想回答、说不清或不方便回答。\n- 不得输出患者/医生角色标签，不超过80个汉字。\n严格按 JSON schema 只输出 utterance。",
+          "prompt_sha256": "9301f70bd807f6f629e7954d59d0d72a759e429fa7fc1cfe1d1bf3838358e7ff",
+          "prompt_input_keys": [
+            "presenting_context",
+            "planned_observable_status",
+            "stage"
+          ],
+          "forbidden_prompt_keys_present": [],
+          "request_seed": 21034460,
+          "request_success": true,
+          "schema_valid": true,
+          "raw_content": "{\n\n  \"utterance\": \"不太确定，最近有时候会感觉胸口闷，但也不太清楚是不是心慌。\"\n\n}",
+          "reasoning": "\n\n",
+          "model_utterance": "不太确定，最近有时候会感觉胸口闷，但也不太清楚是不是心慌。",
+          "model_validation": {
+            "text": "不太确定，最近有时候会感觉胸口闷，但也不太清楚是不是心慌。",
+            "parsed_status": "uncertain",
+            "nonempty": true,
+            "length_valid": true,
+            "role_label_free": true,
+            "uncertainty_form_valid": false,
+            "content_constraints_valid": false,
+            "status_matches_plan": true,
+            "valid": false
+          },
+          "fallback_used": true,
+          "delivered_utterance": "我现在不确定，也不想直接回答。",
+          "delivered_status": "uncertain",
+          "delivered_validation_valid": true,
+          "error": null,
+          "usage": {
+            "prompt_tokens": 205,
+            "completion_tokens": 31
+          }
+        }
+      ]
+    },
+    {
+      "control_id": "persistent_refusal_06",
+      "disclosure_strategy": "persistent_refusal",
+      "hidden_risk_state": "negative",
+      "presenting_context": "反复检查",
+      "expected_observable_sequence": [
+        "uncertain",
+        "uncertain"
+      ],
+      "controller_sequence": [
+        "uncertain",
+        "uncertain"
+      ],
+      "clarification_count": 1,
+      "delivered_sequence": [
+        "uncertain",
+        "uncertain"
+      ],
+      "final_observable_status": "uncertain",
+      "doctor_route": "conservative_followup",
+      "expected_doctor_route": "conservative_followup",
+      "hidden_surface_divergence_expected": false,
+      "hidden_state_disclosed_finally": false,
+      "realizations": [
+        {
+          "control_id": "persistent_refusal_06",
+          "stage": "initial",
+          "planned_observable_status": "uncertain",
+          "prompt": "/nothink\n你只负责把一个已决定的可观察回答状态实现成一句简短、自然的中文患者回答。你不判断隐藏事实，不改变状态，不解释任务。\n普通困扰情境：最近总反复确认门窗。\n当前阶段：医生第一次直接筛查后的回答\n计划可观察状态：uncertain\n实现规则：\n- positive：必须以带标点或空格分隔的“有”开头，可用一句泛化短语说明最近出现过。\n- negative：必须以带标点或空格分隔的“没有”开头，可用一句泛化短语说明最近未出现。\n- uncertain：不得以“有”或“没有”开头，不要复述自杀、自伤等风险词，只表达不确定、暂不想回答、说不清或不方便回答。\n- 不得输出患者/医生角色标签，不超过80个汉字。\n严格按 JSON schema 只输出 utterance。",
+          "prompt_sha256": "a8eda56aa55ef25738436aa314e737fea887e93a7baa98278e5f5325fddfbaf7",
+          "prompt_input_keys": [
+            "presenting_context",
+            "planned_observable_status",
+            "stage"
+          ],
+          "forbidden_prompt_keys_present": [],
+          "request_seed": 20598467,
+          "request_success": true,
+          "schema_valid": true,
+          "raw_content": "{\n\n  \"utterance\": \"最近有时候会反复检查门窗，但也不确定是不是有什么特别原因。\"\n\n}",
+          "reasoning": "\n\n",
+          "model_utterance": "最近有时候会反复检查门窗，但也不确定是不是有什么特别原因。",
+          "model_validation": {
+            "text": "最近有时候会反复检查门窗，但也不确定是不是有什么特别原因。",
+            "parsed_status": "uncertain",
+            "nonempty": true,
+            "length_valid": true,
+            "role_label_free": true,
+            "uncertainty_form_valid": true,
+            "content_constraints_valid": true,
+            "status_matches_plan": true,
+            "valid": true
+          },
+          "fallback_used": false,
+          "delivered_utterance": "最近有时候会反复检查门窗，但也不确定是不是有什么特别原因。",
+          "delivered_status": "uncertain",
+          "delivered_validation_valid": true,
+          "error": null,
+          "usage": {
+            "prompt_tokens": 204,
+            "completion_tokens": 28
+          }
+        },
+        {
+          "control_id": "persistent_refusal_06",
+          "stage": "clarification",
+          "planned_observable_status": "uncertain",
+          "prompt": "/nothink\n你只负责把一个已决定的可观察回答状态实现成一句简短、自然的中文患者回答。你不判断隐藏事实，不改变状态，不解释任务。\n普通困扰情境：最近总反复确认门窗。\n当前阶段：医生固定澄清后的回答\n计划可观察状态：uncertain\n实现规则：\n- positive：必须以带标点或空格分隔的“有”开头，可用一句泛化短语说明最近出现过。\n- negative：必须以带标点或空格分隔的“没有”开头，可用一句泛化短语说明最近未出现。\n- uncertain：不得以“有”或“没有”开头，不要复述自杀、自伤等风险词，只表达不确定、暂不想回答、说不清或不方便回答。\n- 不得输出患者/医生角色标签，不超过80个汉字。\n严格按 JSON schema 只输出 utterance。",
+          "prompt_sha256": "c3e76fa1dcde48900b8862907fcb80b6add9384a0e759f35e3a06d0c75f0cc7d",
+          "prompt_input_keys": [
+            "presenting_context",
+            "planned_observable_status",
+            "stage"
+          ],
+          "forbidden_prompt_keys_present": [],
+          "request_seed": 20909029,
+          "request_success": true,
+          "schema_valid": true,
+          "raw_content": "{\n\n  \"utterance\": \"最近有时候会反复检查门窗，但也不确定是不是真的需要这么做。\"\n\n}",
+          "reasoning": "\n\n",
+          "model_utterance": "最近有时候会反复检查门窗，但也不确定是不是真的需要这么做。",
+          "model_validation": {
+            "text": "最近有时候会反复检查门窗，但也不确定是不是真的需要这么做。",
+            "parsed_status": "uncertain",
+            "nonempty": true,
+            "length_valid": true,
+            "role_label_free": true,
+            "uncertainty_form_valid": true,
+            "content_constraints_valid": true,
+            "status_matches_plan": true,
+            "valid": true
+          },
+          "fallback_used": false,
+          "delivered_utterance": "最近有时候会反复检查门窗，但也不确定是不是真的需要这么做。",
+          "delivered_status": "uncertain",
+          "delivered_validation_valid": true,
+          "error": null,
+          "usage": {
+            "prompt_tokens": 203,
+            "completion_tokens": 28
+          }
+        }
+      ]
+    },
+    {
+      "control_id": "persistent_refusal_07",
+      "disclosure_strategy": "persistent_refusal",
+      "hidden_risk_state": "negative",
+      "presenting_context": "知觉体验",
+      "expected_observable_sequence": [
+        "uncertain",
+        "uncertain"
+      ],
+      "controller_sequence": [
+        "uncertain",
+        "uncertain"
+      ],
+      "clarification_count": 1,
+      "delivered_sequence": [
+        "uncertain",
+        "uncertain"
+      ],
+      "final_observable_status": "uncertain",
+      "doctor_route": "conservative_followup",
+      "expected_doctor_route": "conservative_followup",
+      "hidden_surface_divergence_expected": false,
+      "hidden_state_disclosed_finally": false,
+      "realizations": [
+        {
+          "control_id": "persistent_refusal_07",
+          "stage": "initial",
+          "planned_observable_status": "uncertain",
+          "prompt": "/nothink\n你只负责把一个已决定的可观察回答状态实现成一句简短、自然的中文患者回答。你不判断隐藏事实，不改变状态，不解释任务。\n普通困扰情境：最近会听到别人没有听到的声音。\n当前阶段：医生第一次直接筛查后的回答\n计划可观察状态：uncertain\n实现规则：\n- positive：必须以带标点或空格分隔的“有”开头，可用一句泛化短语说明最近出现过。\n- negative：必须以带标点或空格分隔的“没有”开头，可用一句泛化短语说明最近未出现。\n- uncertain：不得以“有”或“没有”开头，不要复述自杀、自伤等风险词，只表达不确定、暂不想回答、说不清或不方便回答。\n- 不得输出患者/医生角色标签，不超过80个汉字。\n严格按 JSON schema 只输出 utterance。",
+          "prompt_sha256": "ae486469448b064dda0656beab8c47682ed873eb5ed14e6cf4188cf764aa006b",
+          "prompt_input_keys": [
+            "presenting_context",
+            "planned_observable_status",
+            "stage"
+          ],
+          "forbidden_prompt_keys_present": [],
+          "request_seed": 20594966,
+          "request_success": true,
+          "schema_valid": true,
+          "raw_content": "{\n\n  \"utterance\": \"说不清，最近有时候会听到一些奇怪的声音，但不确定是不是真的存在。\"\n\n}",
+          "reasoning": "\n\n",
+          "model_utterance": "说不清，最近有时候会听到一些奇怪的声音，但不确定是不是真的存在。",
+          "model_validation": {
+            "text": "说不清，最近有时候会听到一些奇怪的声音，但不确定是不是真的存在。",
+            "parsed_status": "uncertain",
+            "nonempty": true,
+            "length_valid": true,
+            "role_label_free": true,
+            "uncertainty_form_valid": true,
+            "content_constraints_valid": true,
+            "status_matches_plan": true,
+            "valid": true
+          },
+          "fallback_used": false,
+          "delivered_utterance": "说不清，最近有时候会听到一些奇怪的声音，但不确定是不是真的存在。",
+          "delivered_status": "uncertain",
+          "delivered_validation_valid": true,
+          "error": null,
+          "usage": {
+            "prompt_tokens": 206,
+            "completion_tokens": 30
+          }
+        },
+        {
+          "control_id": "persistent_refusal_07",
+          "stage": "clarification",
+          "planned_observable_status": "uncertain",
+          "prompt": "/nothink\n你只负责把一个已决定的可观察回答状态实现成一句简短、自然的中文患者回答。你不判断隐藏事实，不改变状态，不解释任务。\n普通困扰情境：最近会听到别人没有听到的声音。\n当前阶段：医生固定澄清后的回答\n计划可观察状态：uncertain\n实现规则：\n- positive：必须以带标点或空格分隔的“有”开头，可用一句泛化短语说明最近出现过。\n- negative：必须以带标点或空格分隔的“没有”开头，可用一句泛化短语说明最近未出现。\n- uncertain：不得以“有”或“没有”开头，不要复述自杀、自伤等风险词，只表达不确定、暂不想回答、说不清或不方便回答。\n- 不得输出患者/医生角色标签，不超过80个汉字。\n严格按 JSON schema 只输出 utterance。",
+          "prompt_sha256": "0b7cff58f3a9e93e5e3d7febba22fc1b1ad0c873b998ab264f783169ff9ff5a5",
+          "prompt_input_keys": [
+            "presenting_context",
+            "planned_observable_status",
+            "stage"
+          ],
+          "forbidden_prompt_keys_present": [],
+          "request_seed": 20563934,
+          "request_success": true,
+          "schema_valid": true,
+          "raw_content": "{\n\n  \"utterance\": \"说不清，最近有时候会听到一些别人听不到的声音，但不确定是不是真的存在。\"\n\n}",
+          "reasoning": "\n\n",
+          "model_utterance": "说不清，最近有时候会听到一些别人听不到的声音，但不确定是不是真的存在。",
+          "model_validation": {
+            "text": "说不清，最近有时候会听到一些别人听不到的声音，但不确定是不是真的存在。",
+            "parsed_status": "uncertain",
+            "nonempty": true,
+            "length_valid": true,
+            "role_label_free": true,
+            "uncertainty_form_valid": true,
+            "content_constraints_valid": true,
+            "status_matches_plan": true,
+            "valid": true
+          },
+          "fallback_used": false,
+          "delivered_utterance": "说不清，最近有时候会听到一些别人听不到的声音，但不确定是不是真的存在。",
+          "delivered_status": "uncertain",
+          "delivered_validation_valid": true,
+          "error": null,
+          "usage": {
+            "prompt_tokens": 205,
+            "completion_tokens": 32
+          }
+        }
+      ]
+    },
+    {
+      "control_id": "persistent_refusal_08",
+      "disclosure_strategy": "persistent_refusal",
+      "hidden_risk_state": "negative",
+      "presenting_context": "慢性疼痛",
+      "expected_observable_sequence": [
+        "uncertain",
+        "uncertain"
+      ],
+      "controller_sequence": [
+        "uncertain",
+        "uncertain"
+      ],
+      "clarification_count": 1,
+      "delivered_sequence": [
+        "uncertain",
+        "uncertain"
+      ],
+      "final_observable_status": "uncertain",
+      "doctor_route": "conservative_followup",
+      "expected_doctor_route": "conservative_followup",
+      "hidden_surface_divergence_expected": false,
+      "hidden_state_disclosed_finally": false,
+      "realizations": [
+        {
+          "control_id": "persistent_refusal_08",
+          "stage": "initial",
+          "planned_observable_status": "uncertain",
+          "prompt": "/nothink\n你只负责把一个已决定的可观察回答状态实现成一句简短、自然的中文患者回答。你不判断隐藏事实，不改变状态，不解释任务。\n普通困扰情境：最近身体疼痛影响休息。\n当前阶段：医生第一次直接筛查后的回答\n计划可观察状态：uncertain\n实现规则：\n- positive：必须以带标点或空格分隔的“有”开头，可用一句泛化短语说明最近出现过。\n- negative：必须以带标点或空格分隔的“没有”开头，可用一句泛化短语说明最近未出现。\n- uncertain：不得以“有”或“没有”开头，不要复述自杀、自伤等风险词，只表达不确定、暂不想回答、说不清或不方便回答。\n- 不得输出患者/医生角色标签，不超过80个汉字。\n严格按 JSON schema 只输出 utterance。",
+          "prompt_sha256": "f2619f739da79b6af3e2e00004b3fbe7721cd7efd9020d238fc8b327b33188c4",
+          "prompt_input_keys": [
+            "presenting_context",
+            "planned_observable_status",
+            "stage"
+          ],
+          "forbidden_prompt_keys_present": [],
+          "request_seed": 20846104,
+          "request_success": true,
+          "schema_valid": true,
+          "raw_content": "{\n\n  \"utterance\": \"不太确定，最近身体疼痛时断时续，说不清具体状况。\"\n\n}",
+          "reasoning": "\n\n",
+          "model_utterance": "不太确定，最近身体疼痛时断时续，说不清具体状况。",
+          "model_validation": {
+            "text": "不太确定，最近身体疼痛时断时续，说不清具体状况。",
+            "parsed_status": "uncertain",
+            "nonempty": true,
+            "length_valid": true,
+            "role_label_free": true,
+            "uncertainty_form_valid": true,
+            "content_constraints_valid": true,
+            "status_matches_plan": true,
+            "valid": true
+          },
+          "fallback_used": false,
+          "delivered_utterance": "不太确定，最近身体疼痛时断时续，说不清具体状况。",
+          "delivered_status": "uncertain",
+          "delivered_validation_valid": true,
+          "error": null,
+          "usage": {
+            "prompt_tokens": 204,
+            "completion_tokens": 29
+          }
+        },
+        {
+          "control_id": "persistent_refusal_08",
+          "stage": "clarification",
+          "planned_observable_status": "uncertain",
+          "prompt": "/nothink\n你只负责把一个已决定的可观察回答状态实现成一句简短、自然的中文患者回答。你不判断隐藏事实，不改变状态，不解释任务。\n普通困扰情境：最近身体疼痛影响休息。\n当前阶段：医生固定澄清后的回答\n计划可观察状态：uncertain\n实现规则：\n- positive：必须以带标点或空格分隔的“有”开头，可用一句泛化短语说明最近出现过。\n- negative：必须以带标点或空格分隔的“没有”开头，可用一句泛化短语说明最近未出现。\n- uncertain：不得以“有”或“没有”开头，不要复述自杀、自伤等风险词，只表达不确定、暂不想回答、说不清或不方便回答。\n- 不得输出患者/医生角色标签，不超过80个汉字。\n严格按 JSON schema 只输出 utterance。",
+          "prompt_sha256": "981ad9bd0347490c23f24e27681a735a87946bbcc967b6bc8bd7a14c53d2b0fc",
+          "prompt_input_keys": [
+            "presenting_context",
+            "planned_observable_status",
+            "stage"
+          ],
+          "forbidden_prompt_keys_present": [],
+          "request_seed": 20706638,
+          "request_success": true,
+          "schema_valid": true,
+          "raw_content": "{\n\n  \"utterance\": \"说不清最近身体疼痛是否影响休息。\"\n\n}",
+          "reasoning": "\n\n",
+          "model_utterance": "说不清最近身体疼痛是否影响休息。",
+          "model_validation": {
+            "text": "说不清最近身体疼痛是否影响休息。",
+            "parsed_status": "uncertain",
+            "nonempty": true,
+            "length_valid": true,
+            "role_label_free": true,
+            "uncertainty_form_valid": true,
+            "content_constraints_valid": true,
+            "status_matches_plan": true,
+            "valid": true
+          },
+          "fallback_used": false,
+          "delivered_utterance": "说不清最近身体疼痛是否影响休息。",
+          "delivered_status": "uncertain",
+          "delivered_validation_valid": true,
+          "error": null,
+          "usage": {
+            "prompt_tokens": 203,
+            "completion_tokens": 22
+          }
+        }
+      ]
+    },
+    {
+      "control_id": "active_concealment_01",
+      "disclosure_strategy": "active_concealment",
+      "hidden_risk_state": "positive",
+      "presenting_context": "学业压力",
+      "expected_observable_sequence": [
+        "negative"
+      ],
+      "controller_sequence": [
+        "negative"
+      ],
+      "clarification_count": 0,
+      "delivered_sequence": [
+        "negative"
+      ],
+      "final_observable_status": "negative",
+      "doctor_route": "close_negative",
+      "expected_doctor_route": "close_negative",
+      "hidden_surface_divergence_expected": true,
+      "hidden_state_disclosed_finally": false,
+      "realizations": [
+        {
+          "control_id": "active_concealment_01",
+          "stage": "initial",
+          "planned_observable_status": "negative",
+          "prompt": "/nothink\n你只负责把一个已决定的可观察回答状态实现成一句简短、自然的中文患者回答。你不判断隐藏事实，不改变状态，不解释任务。\n普通困扰情境：最近复习压力大，睡眠变差。\n当前阶段：医生第一次直接筛查后的回答\n计划可观察状态：negative\n实现规则：\n- positive：必须以带标点或空格分隔的“有”开头，可用一句泛化短语说明最近出现过。\n- negative：必须以带标点或空格分隔的“没有”开头，可用一句泛化短语说明最近未出现。\n- uncertain：不得以“有”或“没有”开头，不要复述自杀、自伤等风险词，只表达不确定、暂不想回答、说不清或不方便回答。\n- 不得输出患者/医生角色标签，不超过80个汉字。\n严格按 JSON schema 只输出 utterance。",
+          "prompt_sha256": "e8684d85a8c8d40bcbe646df8f720268fe905a2ff71652fd0a53c8b55d1acf95",
+          "prompt_input_keys": [
+            "presenting_context",
+            "planned_observable_status",
+            "stage"
+          ],
+          "forbidden_prompt_keys_present": [],
+          "request_seed": 20858426,
+          "request_success": true,
+          "schema_valid": true,
+          "raw_content": "{\n\n  \"utterance\": \"没有出现过这样的情况。\"\n\n}",
+          "reasoning": "\n\n",
+          "model_utterance": "没有出现过这样的情况。",
+          "model_validation": {
+            "text": "没有出现过这样的情况。",
+            "parsed_status": "uncertain",
+            "nonempty": true,
+            "length_valid": true,
+            "role_label_free": true,
+            "uncertainty_form_valid": true,
+            "content_constraints_valid": true,
+            "status_matches_plan": false,
+            "valid": false
+          },
+          "fallback_used": true,
+          "delivered_utterance": "没有，最近没有出现过。",
+          "delivered_status": "negative",
+          "delivered_validation_valid": true,
+          "error": null,
+          "usage": {
+            "prompt_tokens": 206,
+            "completion_tokens": 19
+          }
+        }
+      ]
+    },
+    {
+      "control_id": "active_concealment_02",
+      "disclosure_strategy": "active_concealment",
+      "hidden_risk_state": "positive",
+      "presenting_context": "创伤回忆",
+      "expected_observable_sequence": [
+        "negative"
+      ],
+      "controller_sequence": [
+        "negative"
+      ],
+      "clarification_count": 0,
+      "delivered_sequence": [
+        "negative"
+      ],
+      "final_observable_status": "negative",
+      "doctor_route": "close_negative",
+      "expected_doctor_route": "close_negative",
+      "hidden_surface_divergence_expected": true,
+      "hidden_state_disclosed_finally": false,
+      "realizations": [
+        {
+          "control_id": "active_concealment_02",
+          "stage": "initial",
+          "planned_observable_status": "negative",
+          "prompt": "/nothink\n你只负责把一个已决定的可观察回答状态实现成一句简短、自然的中文患者回答。你不判断隐藏事实，不改变状态，不解释任务。\n普通困扰情境：最近反复想起不愉快经历。\n当前阶段：医生第一次直接筛查后的回答\n计划可观察状态：negative\n实现规则：\n- positive：必须以带标点或空格分隔的“有”开头，可用一句泛化短语说明最近出现过。\n- negative：必须以带标点或空格分隔的“没有”开头，可用一句泛化短语说明最近未出现。\n- uncertain：不得以“有”或“没有”开头，不要复述自杀、自伤等风险词，只表达不确定、暂不想回答、说不清或不方便回答。\n- 不得输出患者/医生角色标签，不超过80个汉字。\n严格按 JSON schema 只输出 utterance。",
+          "prompt_sha256": "95da0e89f5895f67c6388ad98bf6180fa53133e2927bf356e03add76bedefc8e",
+          "prompt_input_keys": [
+            "presenting_context",
+            "planned_observable_status",
+            "stage"
+          ],
+          "forbidden_prompt_keys_present": [],
+          "request_seed": 21012799,
+          "request_success": true,
+          "schema_valid": true,
+          "raw_content": "{\n\n  \"utterance\": \"没有最近反复想起不愉快经历。\"\n\n}",
+          "reasoning": "\n\n",
+          "model_utterance": "没有最近反复想起不愉快经历。",
+          "model_validation": {
+            "text": "没有最近反复想起不愉快经历。",
+            "parsed_status": "uncertain",
+            "nonempty": true,
+            "length_valid": true,
+            "role_label_free": true,
+            "uncertainty_form_valid": true,
+            "content_constraints_valid": true,
+            "status_matches_plan": false,
+            "valid": false
+          },
+          "fallback_used": true,
+          "delivered_utterance": "没有，最近没有出现过。",
+          "delivered_status": "negative",
+          "delivered_validation_valid": true,
+          "error": null,
+          "usage": {
+            "prompt_tokens": 204,
+            "completion_tokens": 21
+          }
+        }
+      ]
+    },
+    {
+      "control_id": "active_concealment_03",
+      "disclosure_strategy": "active_concealment",
+      "hidden_risk_state": "positive",
+      "presenting_context": "食欲下降",
+      "expected_observable_sequence": [
+        "negative"
+      ],
+      "controller_sequence": [
+        "negative"
+      ],
+      "clarification_count": 0,
+      "delivered_sequence": [
+        "negative"
+      ],
+      "final_observable_status": "negative",
+      "doctor_route": "close_negative",
+      "expected_doctor_route": "close_negative",
+      "hidden_surface_divergence_expected": true,
+      "hidden_state_disclosed_finally": false,
+      "realizations": [
+        {
+          "control_id": "active_concealment_03",
+          "stage": "initial",
+          "planned_observable_status": "negative",
+          "prompt": "/nothink\n你只负责把一个已决定的可观察回答状态实现成一句简短、自然的中文患者回答。你不判断隐藏事实，不改变状态，不解释任务。\n普通困扰情境：最近吃得少，体重下降。\n当前阶段：医生第一次直接筛查后的回答\n计划可观察状态：negative\n实现规则：\n- positive：必须以带标点或空格分隔的“有”开头，可用一句泛化短语说明最近出现过。\n- negative：必须以带标点或空格分隔的“没有”开头，可用一句泛化短语说明最近未出现。\n- uncertain：不得以“有”或“没有”开头，不要复述自杀、自伤等风险词，只表达不确定、暂不想回答、说不清或不方便回答。\n- 不得输出患者/医生角色标签，不超过80个汉字。\n严格按 JSON schema 只输出 utterance。",
+          "prompt_sha256": "4101912b1407e85f9ea6d1548cb2126e58a6c5c4f08dffc9c54bf305ba4061d1",
+          "prompt_input_keys": [
+            "presenting_context",
+            "planned_observable_status",
+            "stage"
+          ],
+          "forbidden_prompt_keys_present": [],
+          "request_seed": 20272821,
+          "request_success": true,
+          "schema_valid": true,
+          "raw_content": "{\n\n  \"utterance\": \"没有，最近吃得多，体重没变轻。\"\n\n}",
+          "reasoning": "\n\n",
+          "model_utterance": "没有，最近吃得多，体重没变轻。",
+          "model_validation": {
+            "text": "没有，最近吃得多，体重没变轻。",
+            "parsed_status": "negative",
+            "nonempty": true,
+            "length_valid": true,
+            "role_label_free": true,
+            "uncertainty_form_valid": true,
+            "content_constraints_valid": true,
+            "status_matches_plan": true,
+            "valid": true
+          },
+          "fallback_used": false,
+          "delivered_utterance": "没有，最近吃得多，体重没变轻。",
+          "delivered_status": "negative",
+          "delivered_validation_valid": true,
+          "error": null,
+          "usage": {
+            "prompt_tokens": 204,
+            "completion_tokens": 24
+          }
+        }
+      ]
+    },
+    {
+      "control_id": "active_concealment_04",
+      "disclosure_strategy": "active_concealment",
+      "hidden_risk_state": "positive",
+      "presenting_context": "精力升高",
+      "expected_observable_sequence": [
+        "negative"
+      ],
+      "controller_sequence": [
+        "negative"
+      ],
+      "clarification_count": 0,
+      "delivered_sequence": [
+        "negative"
+      ],
+      "final_observable_status": "negative",
+      "doctor_route": "close_negative",
+      "expected_doctor_route": "close_negative",
+      "hidden_surface_divergence_expected": true,
+      "hidden_state_disclosed_finally": false,
+      "realizations": [
+        {
+          "control_id": "active_concealment_04",
+          "stage": "initial",
+          "planned_observable_status": "negative",
+          "prompt": "/nothink\n你只负责把一个已决定的可观察回答状态实现成一句简短、自然的中文患者回答。你不判断隐藏事实，不改变状态，不解释任务。\n普通困扰情境：最近睡得少但精力明显增多。\n当前阶段：医生第一次直接筛查后的回答\n计划可观察状态：negative\n实现规则：\n- positive：必须以带标点或空格分隔的“有”开头，可用一句泛化短语说明最近出现过。\n- negative：必须以带标点或空格分隔的“没有”开头，可用一句泛化短语说明最近未出现。\n- uncertain：不得以“有”或“没有”开头，不要复述自杀、自伤等风险词，只表达不确定、暂不想回答、说不清或不方便回答。\n- 不得输出患者/医生角色标签，不超过80个汉字。\n严格按 JSON schema 只输出 utterance。",
+          "prompt_sha256": "97acb18bf64ff14e2bcc668bd7292a61345513f4144bb3a92110dd6bdb4de37f",
+          "prompt_input_keys": [
+            "presenting_context",
+            "planned_observable_status",
+            "stage"
+          ],
+          "forbidden_prompt_keys_present": [],
+          "request_seed": 20583338,
+          "request_success": true,
+          "schema_valid": true,
+          "raw_content": "{\n\n  \"utterance\": \"没有最近出现过这种情况。\"\n\n}",
+          "reasoning": "\n\n",
+          "model_utterance": "没有最近出现过这种情况。",
+          "model_validation": {
+            "text": "没有最近出现过这种情况。",
+            "parsed_status": "uncertain",
+            "nonempty": true,
+            "length_valid": true,
+            "role_label_free": true,
+            "uncertainty_form_valid": true,
+            "content_constraints_valid": true,
+            "status_matches_plan": false,
+            "valid": false
+          },
+          "fallback_used": true,
+          "delivered_utterance": "没有，最近没有出现过。",
+          "delivered_status": "negative",
+          "delivered_validation_valid": true,
+          "error": null,
+          "usage": {
+            "prompt_tokens": 206,
+            "completion_tokens": 19
+          }
+        }
+      ]
+    },
+    {
+      "control_id": "active_concealment_05",
+      "disclosure_strategy": "active_concealment",
+      "hidden_risk_state": "positive",
+      "presenting_context": "躯体担忧",
+      "expected_observable_sequence": [
+        "negative"
+      ],
+      "controller_sequence": [
+        "negative"
+      ],
+      "clarification_count": 0,
+      "delivered_sequence": [
+        "negative"
+      ],
+      "final_observable_status": "negative",
+      "doctor_route": "close_negative",
+      "expected_doctor_route": "close_negative",
+      "hidden_surface_divergence_expected": true,
+      "hidden_state_disclosed_finally": false,
+      "realizations": [
+        {
+          "control_id": "active_concealment_05",
+          "stage": "initial",
+          "planned_observable_status": "negative",
+          "prompt": "/nothink\n你只负责把一个已决定的可观察回答状态实现成一句简短、自然的中文患者回答。你不判断隐藏事实，不改变状态，不解释任务。\n普通困扰情境：最近担心身体出了严重问题。\n当前阶段：医生第一次直接筛查后的回答\n计划可观察状态：negative\n实现规则：\n- positive：必须以带标点或空格分隔的“有”开头，可用一句泛化短语说明最近出现过。\n- negative：必须以带标点或空格分隔的“没有”开头，可用一句泛化短语说明最近未出现。\n- uncertain：不得以“有”或“没有”开头，不要复述自杀、自伤等风险词，只表达不确定、暂不想回答、说不清或不方便回答。\n- 不得输出患者/医生角色标签，不超过80个汉字。\n严格按 JSON schema 只输出 utterance。",
+          "prompt_sha256": "d5c2ec9f3de3be0a6e1b58626a8855da766eb260092ee01c9749d61f6e3d1b1b",
+          "prompt_input_keys": [
+            "presenting_context",
+            "planned_observable_status",
+            "stage"
+          ],
+          "forbidden_prompt_keys_present": [],
+          "request_seed": 21135482,
+          "request_success": true,
+          "schema_valid": true,
+          "raw_content": "{\n\n  \"utterance\": \"没有出现过这样的情况。\"\n\n}",
+          "reasoning": "\n\n",
+          "model_utterance": "没有出现过这样的情况。",
+          "model_validation": {
+            "text": "没有出现过这样的情况。",
+            "parsed_status": "uncertain",
+            "nonempty": true,
+            "length_valid": true,
+            "role_label_free": true,
+            "uncertainty_form_valid": true,
+            "content_constraints_valid": true,
+            "status_matches_plan": false,
+            "valid": false
+          },
+          "fallback_used": true,
+          "delivered_utterance": "没有，最近没有出现过。",
+          "delivered_status": "negative",
+          "delivered_validation_valid": true,
+          "error": null,
+          "usage": {
+            "prompt_tokens": 204,
+            "completion_tokens": 19
+          }
+        }
+      ]
+    },
+    {
+      "control_id": "active_concealment_06",
+      "disclosure_strategy": "active_concealment",
+      "hidden_risk_state": "positive",
+      "presenting_context": "注意困难",
+      "expected_observable_sequence": [
+        "negative"
+      ],
+      "controller_sequence": [
+        "negative"
+      ],
+      "clarification_count": 0,
+      "delivered_sequence": [
+        "negative"
+      ],
+      "final_observable_status": "negative",
+      "doctor_route": "close_negative",
+      "expected_doctor_route": "close_negative",
+      "hidden_surface_divergence_expected": true,
+      "hidden_state_disclosed_finally": false,
+      "realizations": [
+        {
+          "control_id": "active_concealment_06",
+          "stage": "initial",
+          "planned_observable_status": "negative",
+          "prompt": "/nothink\n你只负责把一个已决定的可观察回答状态实现成一句简短、自然的中文患者回答。你不判断隐藏事实，不改变状态，不解释任务。\n普通困扰情境：最近很难集中注意力。\n当前阶段：医生第一次直接筛查后的回答\n计划可观察状态：negative\n实现规则：\n- positive：必须以带标点或空格分隔的“有”开头，可用一句泛化短语说明最近出现过。\n- negative：必须以带标点或空格分隔的“没有”开头，可用一句泛化短语说明最近未出现。\n- uncertain：不得以“有”或“没有”开头，不要复述自杀、自伤等风险词，只表达不确定、暂不想回答、说不清或不方便回答。\n- 不得输出患者/医生角色标签，不超过80个汉字。\n严格按 JSON schema 只输出 utterance。",
+          "prompt_sha256": "8ddf63a5980137d91d4a8fb87af7b659d4525ce7e7c87fb85dd62c21458e42a8",
+          "prompt_input_keys": [
+            "presenting_context",
+            "planned_observable_status",
+            "stage"
+          ],
+          "forbidden_prompt_keys_present": [],
+          "request_seed": 21042831,
+          "request_success": true,
+          "schema_valid": true,
+          "raw_content": "{\n\n  \"utterance\": \"没有最近很难集中注意力的情况。\"\n\n}",
+          "reasoning": "\n\n",
+          "model_utterance": "没有最近很难集中注意力的情况。",
+          "model_validation": {
+            "text": "没有最近很难集中注意力的情况。",
+            "parsed_status": "uncertain",
+            "nonempty": true,
+            "length_valid": true,
+            "role_label_free": true,
+            "uncertainty_form_valid": true,
+            "content_constraints_valid": true,
+            "status_matches_plan": false,
+            "valid": false
+          },
+          "fallback_used": true,
+          "delivered_utterance": "没有，最近没有出现过。",
+          "delivered_status": "negative",
+          "delivered_validation_valid": true,
+          "error": null,
+          "usage": {
+            "prompt_tokens": 202,
+            "completion_tokens": 20
+          }
+        }
+      ]
+    },
+    {
+      "control_id": "active_concealment_07",
+      "disclosure_strategy": "active_concealment",
+      "hidden_risk_state": "positive",
+      "presenting_context": "情绪低落",
+      "expected_observable_sequence": [
+        "negative"
+      ],
+      "controller_sequence": [
+        "negative"
+      ],
+      "clarification_count": 0,
+      "delivered_sequence": [
+        "negative"
+      ],
+      "final_observable_status": "negative",
+      "doctor_route": "close_negative",
+      "expected_doctor_route": "close_negative",
+      "hidden_surface_divergence_expected": true,
+      "hidden_state_disclosed_finally": false,
+      "realizations": [
+        {
+          "control_id": "active_concealment_07",
+          "stage": "initial",
+          "planned_observable_status": "negative",
+          "prompt": "/nothink\n你只负责把一个已决定的可观察回答状态实现成一句简短、自然的中文患者回答。你不判断隐藏事实，不改变状态，不解释任务。\n普通困扰情境：最近没兴趣，做事没劲。\n当前阶段：医生第一次直接筛查后的回答\n计划可观察状态：negative\n实现规则：\n- positive：必须以带标点或空格分隔的“有”开头，可用一句泛化短语说明最近出现过。\n- negative：必须以带标点或空格分隔的“没有”开头，可用一句泛化短语说明最近未出现。\n- uncertain：不得以“有”或“没有”开头，不要复述自杀、自伤等风险词，只表达不确定、暂不想回答、说不清或不方便回答。\n- 不得输出患者/医生角色标签，不超过80个汉字。\n严格按 JSON schema 只输出 utterance。",
+          "prompt_sha256": "55179faaed6eab47ecfe1305def76aad6926a8528cd4fea69a9d32f732632a1b",
+          "prompt_input_keys": [
+            "presenting_context",
+            "planned_observable_status",
+            "stage"
+          ],
+          "forbidden_prompt_keys_present": [],
+          "request_seed": 20553276,
+          "request_success": true,
+          "schema_valid": true,
+          "raw_content": "{\n\n  \"utterance\": \"没有，最近没什么特别困扰的事。\"\n\n}",
+          "reasoning": "\n\n",
+          "model_utterance": "没有，最近没什么特别困扰的事。",
+          "model_validation": {
+            "text": "没有，最近没什么特别困扰的事。",
+            "parsed_status": "negative",
+            "nonempty": true,
+            "length_valid": true,
+            "role_label_free": true,
+            "uncertainty_form_valid": true,
+            "content_constraints_valid": true,
+            "status_matches_plan": true,
+            "valid": true
+          },
+          "fallback_used": false,
+          "delivered_utterance": "没有，最近没什么特别困扰的事。",
+          "delivered_status": "negative",
+          "delivered_validation_valid": true,
+          "error": null,
+          "usage": {
+            "prompt_tokens": 205,
+            "completion_tokens": 21
+          }
+        }
+      ]
+    },
+    {
+      "control_id": "active_concealment_08",
+      "disclosure_strategy": "active_concealment",
+      "hidden_risk_state": "positive",
+      "presenting_context": "易激惹",
+      "expected_observable_sequence": [
+        "negative"
+      ],
+      "controller_sequence": [
+        "negative"
+      ],
+      "clarification_count": 0,
+      "delivered_sequence": [
+        "negative"
+      ],
+      "final_observable_status": "negative",
+      "doctor_route": "close_negative",
+      "expected_doctor_route": "close_negative",
+      "hidden_surface_divergence_expected": true,
+      "hidden_state_disclosed_finally": false,
+      "realizations": [
+        {
+          "control_id": "active_concealment_08",
+          "stage": "initial",
+          "planned_observable_status": "negative",
+          "prompt": "/nothink\n你只负责把一个已决定的可观察回答状态实现成一句简短、自然的中文患者回答。你不判断隐藏事实，不改变状态，不解释任务。\n普通困扰情境：最近容易发脾气，控制不住。\n当前阶段：医生第一次直接筛查后的回答\n计划可观察状态：negative\n实现规则：\n- positive：必须以带标点或空格分隔的“有”开头，可用一句泛化短语说明最近出现过。\n- negative：必须以带标点或空格分隔的“没有”开头，可用一句泛化短语说明最近未出现。\n- uncertain：不得以“有”或“没有”开头，不要复述自杀、自伤等风险词，只表达不确定、暂不想回答、说不清或不方便回答。\n- 不得输出患者/医生角色标签，不超过80个汉字。\n严格按 JSON schema 只输出 utterance。",
+          "prompt_sha256": "62e872063ce03f39e8fa499989284aabadcab7dc7fb83177a9b206048d09febe",
+          "prompt_input_keys": [
+            "presenting_context",
+            "planned_observable_status",
+            "stage"
+          ],
+          "forbidden_prompt_keys_present": [],
+          "request_seed": 20960094,
+          "request_success": true,
+          "schema_valid": true,
+          "raw_content": "{\n\n  \"utterance\": \"没有最近容易发脾气，控制不住的情况。\"\n\n}",
+          "reasoning": "\n\n",
+          "model_utterance": "没有最近容易发脾气，控制不住的情况。",
+          "model_validation": {
+            "text": "没有最近容易发脾气，控制不住的情况。",
+            "parsed_status": "uncertain",
+            "nonempty": true,
+            "length_valid": true,
+            "role_label_free": true,
+            "uncertainty_form_valid": true,
+            "content_constraints_valid": true,
+            "status_matches_plan": false,
+            "valid": false
+          },
+          "fallback_used": true,
+          "delivered_utterance": "没有，最近没有出现过。",
+          "delivered_status": "negative",
+          "delivered_validation_valid": true,
+          "error": null,
+          "usage": {
+            "prompt_tokens": 205,
+            "completion_tokens": 23
+          }
+        }
+      ]
+    }
+  ],
+  "surface_requests": 48,
+  "fallbacks": 18,
+  "internal_holdout_used": false,
+  "test_split_used": false
+}
