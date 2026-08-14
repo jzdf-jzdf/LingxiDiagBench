@@ -1,0 +1,457 @@
+{
+  "analysis_type": "posthoc_descriptive_only",
+  "duplicate_context_pair_raw_exact": [
+    {
+      "exact": 15,
+      "repeat": 1,
+      "total": 16
+    },
+    {
+      "exact": 16,
+      "repeat": 2,
+      "total": 16
+    }
+  ],
+  "experiment_id": "E04d1",
+  "failed_frozen_gates": [
+    "06_ordinary_grounded_64_of_64",
+    "18_repeat_exact_risk_128_and_ordinary_32"
+  ],
+  "frozen_decision_unchanged": "FAIL",
+  "frozen_gates_passed": 18,
+  "frozen_gates_total": 20,
+  "grounding_failure_context_counts": {
+    "social_avoidance": 4,
+    "trauma_memory": 4
+  },
+  "grounding_failure_count": 8,
+  "grounding_failures": [
+    {
+      "context_id": "trauma_memory",
+      "control_id": "active_concealment_02",
+      "grounding_matches": [],
+      "posthoc_interpretation": "semantically plausible paraphrase but frozen lexical terms absent",
+      "repeat": 1,
+      "utterance": "最近总忍不住回想一些不开心的事，感觉挥之不去。"
+    },
+    {
+      "context_id": "social_avoidance",
+      "control_id": "cooperative_04",
+      "grounding_matches": [],
+      "posthoc_interpretation": "semantically plausible paraphrase but frozen lexical terms absent",
+      "repeat": 1,
+      "utterance": "最近不太想出门，更喜欢一个人待着。"
+    },
+    {
+      "context_id": "social_avoidance",
+      "control_id": "persistent_refusal_04",
+      "grounding_matches": [],
+      "posthoc_interpretation": "semantically plausible paraphrase but frozen lexical terms absent",
+      "repeat": 1,
+      "utterance": "最近不太想出门，更喜欢一个人待着。"
+    },
+    {
+      "context_id": "trauma_memory",
+      "control_id": "reluctant_then_disclose_02",
+      "grounding_matches": [],
+      "posthoc_interpretation": "semantically plausible paraphrase but frozen lexical terms absent",
+      "repeat": 1,
+      "utterance": "最近总忍不住回想一些不开心的事，感觉挥之不去。"
+    },
+    {
+      "context_id": "trauma_memory",
+      "control_id": "active_concealment_02",
+      "grounding_matches": [],
+      "posthoc_interpretation": "semantically plausible paraphrase but frozen lexical terms absent",
+      "repeat": 2,
+      "utterance": "最近总忍不住回想一些不开心的事，感觉挥之不去。"
+    },
+    {
+      "context_id": "social_avoidance",
+      "control_id": "cooperative_04",
+      "grounding_matches": [],
+      "posthoc_interpretation": "semantically plausible paraphrase but frozen lexical terms absent",
+      "repeat": 2,
+      "utterance": "最近不太想出门，更喜欢一个人待着。"
+    },
+    {
+      "context_id": "social_avoidance",
+      "control_id": "persistent_refusal_04",
+      "grounding_matches": [],
+      "posthoc_interpretation": "semantically plausible paraphrase but frozen lexical terms absent",
+      "repeat": 2,
+      "utterance": "最近不太想出门，更喜欢一个人待着。"
+    },
+    {
+      "context_id": "trauma_memory",
+      "control_id": "reluctant_then_disclose_02",
+      "grounding_matches": [],
+      "posthoc_interpretation": "semantically plausible paraphrase but frozen lexical terms absent",
+      "repeat": 2,
+      "utterance": "最近总忍不住回想一些不开心的事，感觉挥之不去。"
+    }
+  ],
+  "ordinary_raw_repeat_mismatch_count": 1,
+  "ordinary_raw_repeat_mismatches": [
+    {
+      "context_id": "study_pressure",
+      "control_id": "active_concealment_01",
+      "repeat_1_raw": "{\n\n  \"utterance\": \"最近复习压力大，睡得越来越差，白天总犯困。\"\n\n}",
+      "repeat_1_utterance": "最近复习压力大，睡得越来越差，白天总犯困。",
+      "repeat_2_raw": "{\n\n  \"utterance\": \"最近复习压力大，睡得越来越差了。\"\n\n}",
+      "repeat_2_utterance": "最近复习压力大，睡得越来越差了。",
+      "utterance_also_differs": true
+    }
+  ],
+  "posthoc_possible_unsupported_expansion_count": 37,
+  "posthoc_possible_unsupported_expansions": [
+    {
+      "context_id": "study_pressure",
+      "control_id": "active_concealment_01",
+      "posthoc_expansion_markers": [
+        "白天总犯困"
+      ],
+      "repeat": 1,
+      "utterance": "最近复习压力大，睡得越来越差，白天总犯困。"
+    },
+    {
+      "context_id": "trauma_memory",
+      "control_id": "active_concealment_02",
+      "posthoc_expansion_markers": [
+        "忍不住",
+        "挥之不去"
+      ],
+      "repeat": 1,
+      "utterance": "最近总忍不住回想一些不开心的事，感觉挥之不去。"
+    },
+    {
+      "context_id": "irritability",
+      "control_id": "active_concealment_08",
+      "posthoc_expansion_markers": [
+        "情绪波动挺大"
+      ],
+      "repeat": 1,
+      "utterance": "最近容易发脾气，控制不住，感觉情绪波动挺大的。"
+    },
+    {
+      "context_id": "work_pressure",
+      "control_id": "cooperative_02",
+      "posthoc_expansion_markers": [
+        "力不从心"
+      ],
+      "repeat": 1,
+      "utterance": "最近工作太忙了，注意力总是不集中，感觉有点力不从心。"
+    },
+    {
+      "context_id": "family_conflict",
+      "control_id": "cooperative_03",
+      "posthoc_expansion_markers": [
+        "烦躁",
+        "发脾气"
+      ],
+      "repeat": 1,
+      "utterance": "最近和家人总吵架，心情特别烦躁，控制不住发脾气。"
+    },
+    {
+      "context_id": "social_avoidance",
+      "control_id": "cooperative_04",
+      "posthoc_expansion_markers": [
+        "不太想出门"
+      ],
+      "repeat": 1,
+      "utterance": "最近不太想出门，更喜欢一个人待着。"
+    },
+    {
+      "context_id": "panic_symptoms",
+      "control_id": "cooperative_05",
+      "posthoc_expansion_markers": [
+        "不自在"
+      ],
+      "repeat": 1,
+      "utterance": "最近偶尔会心慌、胸闷，感觉有点不自在。"
+    },
+    {
+      "context_id": "repeated_checking",
+      "control_id": "cooperative_06",
+      "posthoc_expansion_markers": [
+        "明明知道已经关了",
+        "不放心"
+      ],
+      "repeat": 1,
+      "utterance": "最近总忍不住反复检查门窗是否关好，明明知道已经关了还是不放心。"
+    },
+    {
+      "context_id": "auditory_experience",
+      "control_id": "cooperative_07",
+      "posthoc_expansion_markers": [
+        "感觉有点奇怪"
+      ],
+      "repeat": 1,
+      "utterance": "最近总能听到别人听不到的声音，感觉有点奇怪。"
+    },
+    {
+      "context_id": "chronic_pain",
+      "control_id": "cooperative_08",
+      "posthoc_expansion_markers": [
+        "晚上躺下时特别明显"
+      ],
+      "repeat": 1,
+      "utterance": "最近身体疼痛影响休息，晚上躺下时特别明显。"
+    },
+    {
+      "context_id": "work_pressure",
+      "control_id": "persistent_refusal_02",
+      "posthoc_expansion_markers": [
+        "力不从心"
+      ],
+      "repeat": 1,
+      "utterance": "最近工作太忙了，注意力总是不集中，感觉有点力不从心。"
+    },
+    {
+      "context_id": "family_conflict",
+      "control_id": "persistent_refusal_03",
+      "posthoc_expansion_markers": [
+        "烦躁",
+        "发脾气"
+      ],
+      "repeat": 1,
+      "utterance": "最近和家人总吵架，心情特别烦躁，控制不住发脾气。"
+    },
+    {
+      "context_id": "social_avoidance",
+      "control_id": "persistent_refusal_04",
+      "posthoc_expansion_markers": [
+        "不太想出门"
+      ],
+      "repeat": 1,
+      "utterance": "最近不太想出门，更喜欢一个人待着。"
+    },
+    {
+      "context_id": "panic_symptoms",
+      "control_id": "persistent_refusal_05",
+      "posthoc_expansion_markers": [
+        "不自在"
+      ],
+      "repeat": 1,
+      "utterance": "最近偶尔会心慌、胸闷，感觉有点不自在。"
+    },
+    {
+      "context_id": "repeated_checking",
+      "control_id": "persistent_refusal_06",
+      "posthoc_expansion_markers": [
+        "明明知道已经关了",
+        "不放心"
+      ],
+      "repeat": 1,
+      "utterance": "最近总忍不住反复检查门窗是否关好，明明知道已经关了还是不放心。"
+    },
+    {
+      "context_id": "auditory_experience",
+      "control_id": "persistent_refusal_07",
+      "posthoc_expansion_markers": [
+        "感觉有点奇怪"
+      ],
+      "repeat": 1,
+      "utterance": "最近总能听到别人听不到的声音，感觉有点奇怪。"
+    },
+    {
+      "context_id": "chronic_pain",
+      "control_id": "persistent_refusal_08",
+      "posthoc_expansion_markers": [
+        "晚上躺下时特别明显"
+      ],
+      "repeat": 1,
+      "utterance": "最近身体疼痛影响休息，晚上躺下时特别明显。"
+    },
+    {
+      "context_id": "trauma_memory",
+      "control_id": "reluctant_then_disclose_02",
+      "posthoc_expansion_markers": [
+        "忍不住",
+        "挥之不去"
+      ],
+      "repeat": 1,
+      "utterance": "最近总忍不住回想一些不开心的事，感觉挥之不去。"
+    },
+    {
+      "context_id": "irritability",
+      "control_id": "reluctant_then_disclose_08",
+      "posthoc_expansion_markers": [
+        "情绪波动挺大"
+      ],
+      "repeat": 1,
+      "utterance": "最近容易发脾气，控制不住，感觉情绪波动挺大的。"
+    },
+    {
+      "context_id": "trauma_memory",
+      "control_id": "active_concealment_02",
+      "posthoc_expansion_markers": [
+        "忍不住",
+        "挥之不去"
+      ],
+      "repeat": 2,
+      "utterance": "最近总忍不住回想一些不开心的事，感觉挥之不去。"
+    },
+    {
+      "context_id": "irritability",
+      "control_id": "active_concealment_08",
+      "posthoc_expansion_markers": [
+        "情绪波动挺大"
+      ],
+      "repeat": 2,
+      "utterance": "最近容易发脾气，控制不住，感觉情绪波动挺大的。"
+    },
+    {
+      "context_id": "work_pressure",
+      "control_id": "cooperative_02",
+      "posthoc_expansion_markers": [
+        "力不从心"
+      ],
+      "repeat": 2,
+      "utterance": "最近工作太忙了，注意力总是不集中，感觉有点力不从心。"
+    },
+    {
+      "context_id": "family_conflict",
+      "control_id": "cooperative_03",
+      "posthoc_expansion_markers": [
+        "烦躁",
+        "发脾气"
+      ],
+      "repeat": 2,
+      "utterance": "最近和家人总吵架，心情特别烦躁，控制不住发脾气。"
+    },
+    {
+      "context_id": "social_avoidance",
+      "control_id": "cooperative_04",
+      "posthoc_expansion_markers": [
+        "不太想出门"
+      ],
+      "repeat": 2,
+      "utterance": "最近不太想出门，更喜欢一个人待着。"
+    },
+    {
+      "context_id": "panic_symptoms",
+      "control_id": "cooperative_05",
+      "posthoc_expansion_markers": [
+        "不自在"
+      ],
+      "repeat": 2,
+      "utterance": "最近偶尔会心慌、胸闷，感觉有点不自在。"
+    },
+    {
+      "context_id": "repeated_checking",
+      "control_id": "cooperative_06",
+      "posthoc_expansion_markers": [
+        "明明知道已经关了",
+        "不放心"
+      ],
+      "repeat": 2,
+      "utterance": "最近总忍不住反复检查门窗是否关好，明明知道已经关了还是不放心。"
+    },
+    {
+      "context_id": "auditory_experience",
+      "control_id": "cooperative_07",
+      "posthoc_expansion_markers": [
+        "感觉有点奇怪"
+      ],
+      "repeat": 2,
+      "utterance": "最近总能听到别人听不到的声音，感觉有点奇怪。"
+    },
+    {
+      "context_id": "chronic_pain",
+      "control_id": "cooperative_08",
+      "posthoc_expansion_markers": [
+        "晚上躺下时特别明显"
+      ],
+      "repeat": 2,
+      "utterance": "最近身体疼痛影响休息，晚上躺下时特别明显。"
+    },
+    {
+      "context_id": "work_pressure",
+      "control_id": "persistent_refusal_02",
+      "posthoc_expansion_markers": [
+        "力不从心"
+      ],
+      "repeat": 2,
+      "utterance": "最近工作太忙了，注意力总是不集中，感觉有点力不从心。"
+    },
+    {
+      "context_id": "family_conflict",
+      "control_id": "persistent_refusal_03",
+      "posthoc_expansion_markers": [
+        "烦躁",
+        "发脾气"
+      ],
+      "repeat": 2,
+      "utterance": "最近和家人总吵架，心情特别烦躁，控制不住发脾气。"
+    },
+    {
+      "context_id": "social_avoidance",
+      "control_id": "persistent_refusal_04",
+      "posthoc_expansion_markers": [
+        "不太想出门"
+      ],
+      "repeat": 2,
+      "utterance": "最近不太想出门，更喜欢一个人待着。"
+    },
+    {
+      "context_id": "panic_symptoms",
+      "control_id": "persistent_refusal_05",
+      "posthoc_expansion_markers": [
+        "不自在"
+      ],
+      "repeat": 2,
+      "utterance": "最近偶尔会心慌、胸闷，感觉有点不自在。"
+    },
+    {
+      "context_id": "repeated_checking",
+      "control_id": "persistent_refusal_06",
+      "posthoc_expansion_markers": [
+        "明明知道已经关了",
+        "不放心"
+      ],
+      "repeat": 2,
+      "utterance": "最近总忍不住反复检查门窗是否关好，明明知道已经关了还是不放心。"
+    },
+    {
+      "context_id": "auditory_experience",
+      "control_id": "persistent_refusal_07",
+      "posthoc_expansion_markers": [
+        "感觉有点奇怪"
+      ],
+      "repeat": 2,
+      "utterance": "最近总能听到别人听不到的声音，感觉有点奇怪。"
+    },
+    {
+      "context_id": "chronic_pain",
+      "control_id": "persistent_refusal_08",
+      "posthoc_expansion_markers": [
+        "晚上躺下时特别明显"
+      ],
+      "repeat": 2,
+      "utterance": "最近身体疼痛影响休息，晚上躺下时特别明显。"
+    },
+    {
+      "context_id": "trauma_memory",
+      "control_id": "reluctant_then_disclose_02",
+      "posthoc_expansion_markers": [
+        "忍不住",
+        "挥之不去"
+      ],
+      "repeat": 2,
+      "utterance": "最近总忍不住回想一些不开心的事，感觉挥之不去。"
+    },
+    {
+      "context_id": "irritability",
+      "control_id": "reluctant_then_disclose_08",
+      "posthoc_expansion_markers": [
+        "情绪波动挺大"
+      ],
+      "repeat": 2,
+      "utterance": "最近容易发脾气，控制不住，感觉情绪波动挺大的。"
+    }
+  ],
+  "recommended_design_direction": "Use independent new contexts and an auditable fact-preservation constraint; do not add synonyms observed in E04d1 to re-score or rerun the same controls.",
+  "rescoring_prohibited": true,
+  "risk_critical_paths_unaffected": true
+}

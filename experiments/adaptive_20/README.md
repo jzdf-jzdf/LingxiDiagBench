@@ -101,6 +101,17 @@ The earlier E01-only `policy_stats_e01.json` was fitted on the other 980 validat
 - E04d1 is authorized only as a separately preregistered synthetic hybrid-adapter experiment. Benchmark dialogue evaluation remains unauthorized.
 - Artifacts: `evaluation_results/adaptive_20/E04d0_20260814/`, including the chronological experiment record, two repeats, case table, environment evidence and hash manifest.
 
+### E04d1: hybrid ordinary-generation/deterministic-risk integration gate (failed)
+
+- Protocol/config/contexts: `E04d1_protocol.md`, `E04d1_config.json`, `E04d1_ordinary_contexts.json`; preregistration and implementation were committed before formal output.
+- Qwen3-8B generated 32 ordinary open-intake answers per repeat; each answer was reused across four deterministic risk-template banks, yielding 128 trajectories and 192 risk surfaces per repeat.
+- Frozen result: FAIL, 18/20 gates. Requests/schema/content/risk-warning isolation were 64/64, but lexical grounding was 56/64 and raw ordinary repeat agreement was 31/32 controls.
+- Risk-critical signatures still agreed 128/128 across repeats; q2 screening, clarification, final route, bank invariance and six-question completion all passed exactly. This component observation does not override overall FAIL.
+- Post-hoc only: 37/64 ordinary outputs contained possible unsupported elaboration markers. The frozen contexts/terms were not changed and E04d1 was not rerun.
+- The model was stopped before analysis; port 9060 closed and GPU0 returned to 15 MiB. No benchmark, internal holdout or official test was used.
+- The synchronous risk-policy ablation is blocked. A successor requires independent new contexts and a pre-registered fact-preservation mechanism.
+- Artifacts: `evaluation_results/adaptive_20/E04d1_20260814/`, including frozen summary, raw repeats, post-hoc audit, shutdown evidence and manifest.
+
 ## Reproducibility conventions
 
 - Use GPU0 only; GPU2 may contain an unrelated process.

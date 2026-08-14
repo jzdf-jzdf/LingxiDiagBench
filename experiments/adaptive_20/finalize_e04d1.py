@@ -22,6 +22,7 @@ INPUTS = [
     "experiments/adaptive_20/E04d0_templates.json",
     "experiments/adaptive_20/run_hybrid_adapter_e04d1.py",
     "experiments/adaptive_20/analyze_e04d1.py",
+    "experiments/adaptive_20/posthoc_error_analysis_e04d1.py",
     "experiments/adaptive_20/run_e04d1.sh",
     "src/doctor/adaptive_policy_risk_clarify_e04b.py",
     "src/patient/deterministic_risk_surface_e04d.py",
