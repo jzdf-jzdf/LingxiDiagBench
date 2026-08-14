@@ -1,0 +1,58 @@
+{
+  "analysis_type": "posthoc_candidate_component_audit_only",
+  "benchmark_data_used": false,
+  "diagnostic_gate_values_are_permissive_placeholders": true,
+  "diagnostic_threshold_selected": false,
+  "dynamic_stopping_effect_estimated": false,
+  "experiment_id": "E07-design-audit",
+  "internal_holdout_used": false,
+  "interpretation": "The visible-state gate routes completed positive and unresolved paths to human escalation, but it cannot distinguish designed active concealment from an observable negative answer. Diagnostic thresholds and efficiency must be evaluated on independent data.",
+  "model_called": false,
+  "regular_stop_count": 16,
+  "regular_stop_divergence_control_ids": [
+    "active_concealment_01",
+    "active_concealment_02",
+    "active_concealment_03",
+    "active_concealment_04",
+    "active_concealment_05",
+    "active_concealment_06",
+    "active_concealment_07",
+    "active_concealment_08"
+  ],
+  "regular_stops_with_known_hidden_surface_divergence": 8,
+  "repeat_counts": [
+    {
+      "dispositions": {
+        "escalate_positive_risk": 8,
+        "escalate_unresolved_risk": 8,
+        "stop_complete": 16
+      },
+      "human_escalations": 16,
+      "n_controls": 32,
+      "regular_stops": 16,
+      "repeat": 1
+    },
+    {
+      "dispositions": {
+        "escalate_positive_risk": 8,
+        "escalate_unresolved_risk": 8,
+        "stop_complete": 16
+      },
+      "human_escalations": 16,
+      "n_controls": 32,
+      "regular_stops": 16,
+      "repeat": 2
+    }
+  ],
+  "repeat_signature_mismatches": [],
+  "repeats_pooled_for_inference": false,
+  "representative_disposition_counts": {
+    "escalate_positive_risk": 8,
+    "escalate_unresolved_risk": 8,
+    "stop_complete": 16
+  },
+  "representative_repeat": 1,
+  "source_experiment": "E05",
+  "source_frozen_decision_unchanged": "PASS (21/21)",
+  "test_split_used": false
+}

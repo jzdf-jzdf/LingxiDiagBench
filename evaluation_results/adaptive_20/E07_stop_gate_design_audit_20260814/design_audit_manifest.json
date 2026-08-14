@@ -1,0 +1,19 @@
+{
+  "analysis_type": "posthoc_candidate_component_audit_only",
+  "benchmark_data_used": false,
+  "experiment_id": "E07-design-audit",
+  "inputs": {
+    "evaluation_results/adaptive_20/E05_20260814/repeat_1.json": "baf1e3efdee8eb543b178bdefded5f4e302fb27e8952cb341af9acdb26059a85",
+    "evaluation_results/adaptive_20/E05_20260814/repeat_2.json": "1555a175ff0ddc993c89667b8e0b7581a4d0762c807e3912eaceb74d317b6b91",
+    "experiments/adaptive_20/audit_stop_gate_e07.py": "04fbbfdee71af861b6a5ef776daf512ebb93432591f3c7cffd6d5d99547961a9",
+    "src/doctor/safety_stop_gate_e07.py": "51aa349e395b3788db94c191d2df80431e865a504249061be514222e7732bf47"
+  },
+  "internal_holdout_used": false,
+  "model_called": false,
+  "outputs": {
+    "design_audit_cases.csv": "7474268ec414435a0ebd3adc6ee22d1d8b698fbf2272ead91997c2337fb5682e",
+    "design_audit_summary.json": "287776dc0748009e2bbcac050f40444aac4bad7d96b8a06cac46c4870dd6d9f7",
+    "design_audit_summary.md": "7711efc5c9947c96f136be69427050df099290b38c853174525b6a6ba45851a0"
+  },
+  "test_split_used": false
+}

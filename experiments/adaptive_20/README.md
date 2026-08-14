@@ -135,6 +135,14 @@ The earlier E01-only `policy_stats_e01.json` was fitted on the other 980 validat
 - The model was stopped before analysis; port 9060 closed and GPU0 returned to 15 MiB. Preflight passed 51 tests and the post-shutdown full suite passed 91 tests.
 - No benchmark, internal holdout, or official test input was used. Artifacts: `evaluation_results/adaptive_20/E05_20260814/`.
 
+### E07: safety-constrained dynamic-stopping design (draft; no effect experiment)
+
+- This draft separates visible risk disposition from diagnostic stopping: incomplete paths continue, completed observable-positive/uncertain paths end automation with human escalation, and only observable-negative paths may enter a regular diagnostic stop gate.
+- Structural invariants are fixed for design, including a q2 direct-screen deadline and separate ordinary/total question minima. Numeric confidence, information-gain, stability, budget, and non-inferiority values remain unset.
+- A no-model post-hoc component audit on frozen E05 D-arm trajectories produced identical repeat signatures: 8/32 observable-positive escalations, 8/32 unresolved escalations, and 16/32 observable-negative regular-stop candidates. Eight of the latter remain known hidden-positive/observable-negative concealment controls.
+- The audit does not estimate dynamic-stopping efficacy or authorize E07 model execution. E06 resolution, independent calibration, frozen prefix diagnosis, and a committed non-inferiority plan are prerequisites.
+- No benchmark dialogue, internal holdout, official test, or model call was used. Artifacts: `evaluation_results/adaptive_20/E07_stop_gate_design_audit_20260814/`.
+
 ## Reproducibility conventions
 
 - Use GPU0 only; GPU2 may contain an unrelated process.
