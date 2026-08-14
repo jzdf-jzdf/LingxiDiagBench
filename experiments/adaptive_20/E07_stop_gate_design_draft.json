@@ -30,11 +30,6 @@
     "escalate_unresolved_risk",
     "escalate_protocol_violation"
   ],
-  "planned_strategy_families": {
-    "S0_fixed_budget": "risk-aware policy asks to the frozen maximum budget",
-    "S1_confidence_information_gain": "regular stop requires the structural gate plus minimum ordinary evidence, confidence, and strict low information gain",
-    "S2_stability_enhanced": "S1 plus a frozen multi-turn top-diagnosis stability requirement"
-  },
   "numeric_parameters": {
     "min_total_questions": null,
     "min_ordinary_questions": null,
@@ -66,10 +61,10 @@
     "dynamic_stopping_effect_estimated": false
   },
   "formal_preregistration_prerequisites": [
-    "complete_or_explicitly_resolve_the_E06_human_surface_gate",
-    "authorize_an_independent_calibration_source",
+    "keep_E06_deferred_and_exclude_natural_language_or_clinical_safety_claims",
+    "review_and_authorize_the_fit830_calibration100_candidate_before_materialization",
     "freeze_prefix_diagnosis_generation_and_batch_invariant_verification",
-    "freeze_S0_S1_S2_numeric_rules",
+    "freeze_question_selection_controls_and_S0_S1_S2_S3_Full_rules",
     "freeze_diagnostic_noninferiority_margin_and_sample_size",
     "freeze_primary_efficiency_and_visible_risk_endpoints",
     "commit_all_rules_before_any_internal_holdout_access"
@@ -78,5 +73,33 @@
   "benchmark_dialogue_authorized": false,
   "internal_holdout_used": false,
   "test_split_used": false,
-  "model_called_in_design_audit": false
+  "model_called_in_design_audit": false,
+  "planned_comparison_layers": {
+    "question_selection_at_fixed_budget": [
+      "fixed_order",
+      "random_order",
+      "information_gain"
+    ],
+    "diagnostic_stopping_on_observable_negative_paths": {
+      "S0_fixed_budget": "frozen information-gain selector continues to the maximum budget",
+      "S1_confidence_only": "minimum ordinary evidence plus confidence threshold",
+      "S2_confidence_low_information_gain": "S1 plus strict low-information-gain threshold",
+      "S3_stability_enhanced": "S2 plus a frozen multi-turn top-diagnosis stability requirement"
+    },
+    "risk_gate_on_deterministic_mixed_risk_controls": {
+      "Full_risk_gated": "S3, but an incomplete, observable-positive, or observable-uncertain risk path takes precedence over every diagnostic stop condition",
+      "ungated_counterfactual": "protocol-audit comparator only; never a candidate for real-patient use"
+    }
+  },
+  "calibration_split_candidate": {
+    "manifest": "experiments/adaptive_20/E07_calibration_split_candidate.json",
+    "manifest_sha256": "48a43fcbe9bf6c571a02c6ca6b96d9571121aa937afec4885f1e048cd8459215",
+    "parent_scope": "paper_fit_side_only",
+    "selection": "deterministic SHA-256 rank, 25 cases per frozen four-class label",
+    "e07_policy_fit_count": 830,
+    "e07_calibration_count": 100,
+    "fit_calibration_overlap": 0,
+    "calibration_cases_materialized": false,
+    "candidate_reviewed_and_authorized": false
+  }
 }

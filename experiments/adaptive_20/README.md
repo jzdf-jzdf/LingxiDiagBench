@@ -148,8 +148,9 @@ The earlier E01-only `policy_stats_e01.json` was fitted on the other 980 validat
 - This draft separates visible risk disposition from diagnostic stopping: incomplete paths continue, completed observable-positive/uncertain paths end automation with human escalation, and only observable-negative paths may enter a regular diagnostic stop gate.
 - Structural invariants are fixed for design, including a q2 direct-screen deadline and separate ordinary/total question minima. Numeric confidence, information-gain, stability, budget, and non-inferiority values remain unset.
 - A no-model post-hoc component audit on frozen E05 D-arm trajectories produced identical repeat signatures: 8/32 observable-positive escalations, 8/32 unresolved escalations, and 16/32 observable-negative regular-stop candidates. Eight of the latter remain known hidden-positive/observable-negative concealment controls.
-- The audit does not estimate dynamic-stopping efficacy or authorize E07 model execution. E06 resolution, independent calibration, frozen prefix diagnosis, and a committed non-inferiority plan are prerequisites.
+- The audit does not estimate dynamic-stopping efficacy or authorize E07 model execution. E06 is deferred and natural-language/clinical claims remain excluded; candidate-split authorization, frozen prefix diagnosis, thresholds, and a committed non-inferiority plan are prerequisites.
 - No benchmark dialogue, internal holdout, official test, or model call was used. Artifacts: `evaluation_results/adaptive_20/E07_stop_gate_design_audit_20260814/`.
+- Literature-aligned E07 revision: question selection is separated from stopping; stopping candidates are now S0 fixed budget, S1 confidence only, S2 confidence + low IG, S3 stability enhanced, and Full risk gated. A proposed 830-fit/100-calibration split was deterministically derived only from the existing paper-fit side (25 cases per four-class label); calibration cases were not materialized, thresholds remain unset, and no model run was authorized.
 
 ## Reproducibility conventions
 

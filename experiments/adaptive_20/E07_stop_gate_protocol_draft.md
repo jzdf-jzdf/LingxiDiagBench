@@ -22,19 +22,41 @@ E07 addresses the unsupported dynamic-stopping part of the research plan. E01 as
 5. When uncertainty persists after clarification and follow-up, end automated questioning with `escalate_unresolved_risk`.
 6. A missed q2 deadline produces `escalate_protocol_violation`, not an ordinary stop.
 7. Only an observable-negative terminal path may enter the diagnostic stop gate.
-8. The diagnostic stop gate separately checks total questions, ordinary diagnostic questions, confidence, strict low information gain, and—if selected for S2—multi-turn top-label stability.
+8. The diagnostic stop gate separately checks total questions, ordinary diagnostic questions, confidence, strict low information gain, and—under S3—multi-turn top-label stability.
 
 Risk questions cannot satisfy the ordinary-question minimum. The gate uses no hidden risk state, disclosure strategy, planned observable sequence, or Patient oracle.
 
-## Planned strategy families
+## Literature-aligned comparison layers
 
-| Strategy | Risk component | Diagnostic termination |
-|---|---|---|
-| S0 fixed budget | Full E05-D visible-risk state machine | Continue to the frozen maximum budget unless risk escalation ends automation |
-| S1 confidence + IG | Same frozen risk component | Structural gate + minimum ordinary questions + confidence threshold + strict low-IG threshold |
-| S2 stability enhanced | Same frozen risk component | S1 + a frozen multi-turn Top-1 diagnosis stability requirement |
+The experiment is intentionally factorized rather than treated as one large collection of loosely related arms.
+
+1. At a fixed budget, compare fixed-order, random-order, and information-gain question selection to answer **what to ask**.
+2. Freeze the information-gain selector and compare diagnostic stopping only on observable-negative paths to answer **when to stop**.
+3. Compare the full risk gate with an ungated counterfactual only on deterministic mixed-risk controls to answer **when diagnostic stopping must be prohibited**. The ungated arm is a protocol-audit comparator, not a real-patient candidate.
+
+| Strategy | Ordinary selector | Diagnostic termination | Direct literature role |
+|---|---|---|---|
+| S0 fixed budget | Frozen IG | Continue to the frozen maximum budget | Cost baseline |
+| S1 confidence only | Same as S0 | Minimum ordinary questions + confidence | MediQ / entropy-threshold class |
+| S2 confidence + low IG | Same as S0 | S1 + strict low-IG threshold | MedClarify-class comparator |
+| S3 stability enhanced | Same as S0 | S2 + frozen multi-turn Top-1 stability/stagnation | MedKGI-class comparator |
+| Full risk gated | Same as S0 | S3, but visible-risk state takes precedence over all diagnostic stop conditions | Candidate complete method |
 
 No numeric value is frozen in this draft. Candidate minimum ordinary counts, confidence thresholds, IG thresholds, stability windows, maximum budget, and diagnostic non-inferiority margin require an authorized independent calibration plan.
+
+## Candidate calibration governance
+
+The proposed independent calibration source is a new deterministic sub-partition of the **existing 930-case paper-fit side**, not the seen 20-case development set, the 50-case internal holdout, or official test data.
+
+- Candidate manifest: `E07_calibration_split_candidate.json`, SHA-256 `48a43fcbe9bf6c571a02c6ca6b96d9571121aa937afec4885f1e048cd8459215`.
+- Frozen source: validation JSON SHA-256 `cb83204cccb6471f1239a83af463d5f6feb5743820d9af050a0194cbaa566cc0`.
+- Parent split manifest: SHA-256 `29fe570e802bd113eadec7d31d7867486fccdda9f1f56435821070de171f7fa8`.
+- Selection: SHA-256 rank within each frozen four-class label using salt `lingxi-e07-calibration-v1`.
+- Shape: 25 Anxiety + 25 Depression + 25 Mixed + 25 Others = 100 calibration IDs; the other 830 remain E07 policy-fit cases.
+- Candidate fit statistics: `policy_stats_e07_fit830_candidate.json`, SHA-256 `c320c3923c8c44054c75076b8f0e75e0bb154c1f8177b57b43aad9cc15c050d5`.
+- The calibration case file has not been materialized. Thresholds and the non-inferiority margin remain unset. No model run is authorized by this split.
+
+The split tool validates the frozen source and parent hashes, requires the inherited 930 fit IDs to be pairwise disjoint from development and internal holdout, rejects duplicate IDs and unexpected labels, and emits no holdout case content. Once the candidate is authorized and used for model output, its IDs, fitted statistics, candidate grid, endpoints, and failure policy cannot be changed in response to calibration or holdout results.
 
 ## Completed no-model component audit
 
@@ -61,9 +83,9 @@ Repeat model runs, if used, audit measurement reliability and cannot be pooled a
 
 ## Prerequisites before formal preregistration
 
-1. Complete E06 or explicitly resolve why the human surface gate is unavailable and narrow the claim accordingly.
-2. Authorize an independent calibration source; E01 outputs may be cited as seen development evidence but cannot provide confirmatory E07 results.
-3. Freeze prefix construction, the batch-invariant verifier, S0/S1/S2, maximum budget, thresholds, missing-output handling, and failure policy.
+1. Keep E06 deferred and explicitly exclude natural-language quality, clinical safety, and real-risk-recognition claims from E07.
+2. Review and authorize the proposed 830-fit/100-calibration candidate before materializing calibration cases; E01 outputs remain seen development evidence only.
+3. Freeze prefix construction, the batch-invariant verifier, question-selection controls, S0/S1/S2/S3/Full, maximum budget, thresholds, missing-output handling, and failure policy.
 4. Justify and freeze the diagnostic non-inferiority margin, sample size, primary efficiency endpoint, multiplicity handling, and paired interval method.
 5. Commit code, configuration, hashes, and the analysis plan before any internal-holdout access. Official test remains sealed.
 
