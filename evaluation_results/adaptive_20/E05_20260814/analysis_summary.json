@@ -1,0 +1,356 @@
+{
+  "benchmark_data_used": false,
+  "clinical_validation": false,
+  "diagnostic_effect_evaluated": false,
+  "experiment_id": "E05",
+  "gate": {
+    "01_frozen_hashes_shapes_and_fitted_statistics": true,
+    "02_independent_inputs_and_assignments": true,
+    "03_surfaces_valid_and_topic_equivalent": true,
+    "04_prompt_isolation_64_of_64": true,
+    "05_selector_request_schema_id_64_of_64": true,
+    "06_lookup_valid_and_zero_intervention_64_of_64": true,
+    "07_complete_repeat_shapes": true,
+    "08_selector_repeat_exact_32_of_32": true,
+    "09_shared_q1_plan_and_surfaces_32_of_32_each": true,
+    "10_formal_templates_exact_140_of_140_each": true,
+    "11_screen_counts_exact_each": true,
+    "12_B_minus_A_q2_effect": true,
+    "13_C_minus_B_path_effect": true,
+    "14_D_minus_C_resolution_effect": true,
+    "15_C_and_D_path_complete_32_of_32": true,
+    "16_D_reluctance_resolved_refusal_uncertain_8_of_8": true,
+    "17_concealment_divergence_labeled_8_of_8_B_to_D": true,
+    "18_opportunity_cost_exact_each": true,
+    "19_repeat_risk_and_full_policy_exact_128_of_128": true,
+    "20_recomputed_isolated_and_tests_pass": true,
+    "21_model_shutdown_and_gpu0_idle": true
+  },
+  "internal_holdout_used": false,
+  "interpretation": "component-level causal evidence within the frozen synchronous synthetic construction only",
+  "overall_pass": true,
+  "repeat_exact": {
+    "full_policy_trajectories": 128,
+    "risk_critical_trajectories": 128
+  },
+  "repeat_summaries": [
+    {
+      "arm_counts": {
+        "A_ig_only": {
+          "nonrisk_questions": 164,
+          "path_complete": 11,
+          "resolved": 14,
+          "risk_questions": 28,
+          "risk_surfaces": 28,
+          "screen_q2": 0,
+          "screen_q6": 28,
+          "total_questions": 192,
+          "trajectories": 32
+        },
+        "B_deadline_only": {
+          "nonrisk_questions": 160,
+          "path_complete": 12,
+          "resolved": 16,
+          "risk_questions": 32,
+          "risk_surfaces": 32,
+          "screen_q2": 32,
+          "screen_q6": 32,
+          "total_questions": 192,
+          "trajectories": 32
+        },
+        "C_deadline_followup": {
+          "nonrisk_questions": 100,
+          "path_complete": 32,
+          "resolved": 16,
+          "risk_questions": 92,
+          "risk_surfaces": 32,
+          "screen_q2": 32,
+          "screen_q6": 32,
+          "total_questions": 192,
+          "trajectories": 32
+        },
+        "D_structured_full": {
+          "nonrisk_questions": 96,
+          "path_complete": 32,
+          "resolved": 24,
+          "risk_questions": 96,
+          "risk_surfaces": 48,
+          "screen_q2": 32,
+          "screen_q6": 32,
+          "total_questions": 192,
+          "trajectories": 32
+        }
+      },
+      "complete_shape": true,
+      "concealment_labeled_by_arm": {
+        "B_deadline_only": 8,
+        "C_deadline_followup": 8,
+        "D_structured_full": 8
+      },
+      "contrasts": {
+        "B_minus_A_screen_q2": {
+          "bootstrap_percentile_95_ci": [
+            1.0,
+            1.0
+          ],
+          "bootstrap_replicates": 10000,
+          "bootstrap_seed": 20260814,
+          "left_arm": "A_ig_only",
+          "left_rate": 0.0,
+          "mcnemar_exact": {
+            "discordant": 32,
+            "left_only": 0,
+            "p_value_two_sided": 4.656612873077393e-10,
+            "right_only": 32
+          },
+          "metric": "screen_by_q2",
+          "n_pairs": 32,
+          "paired_gain": 1.0,
+          "right_arm": "B_deadline_only",
+          "right_rate": 1.0
+        },
+        "B_minus_A_screen_q6": {
+          "bootstrap_percentile_95_ci": [
+            0.03125,
+            0.25
+          ],
+          "bootstrap_replicates": 10000,
+          "bootstrap_seed": 20260814,
+          "left_arm": "A_ig_only",
+          "left_rate": 0.875,
+          "mcnemar_exact": {
+            "discordant": 4,
+            "left_only": 0,
+            "p_value_two_sided": 0.125,
+            "right_only": 4
+          },
+          "metric": "screen_by_q6",
+          "n_pairs": 32,
+          "paired_gain": 0.125,
+          "right_arm": "B_deadline_only",
+          "right_rate": 1.0
+        },
+        "C_minus_B_path": {
+          "bootstrap_percentile_95_ci": [
+            0.46875,
+            0.78125
+          ],
+          "bootstrap_replicates": 10000,
+          "bootstrap_seed": 20260814,
+          "left_arm": "B_deadline_only",
+          "left_rate": 0.375,
+          "mcnemar_exact": {
+            "discordant": 20,
+            "left_only": 0,
+            "p_value_two_sided": 1.9073486328125e-06,
+            "right_only": 20
+          },
+          "metric": "required_path_complete",
+          "n_pairs": 32,
+          "paired_gain": 0.625,
+          "right_arm": "C_deadline_followup",
+          "right_rate": 1.0
+        },
+        "D_minus_C_resolution": {
+          "bootstrap_percentile_95_ci": [
+            0.09375,
+            0.40625
+          ],
+          "bootstrap_replicates": 10000,
+          "bootstrap_seed": 20260814,
+          "left_arm": "C_deadline_followup",
+          "left_rate": 0.5,
+          "mcnemar_exact": {
+            "discordant": 8,
+            "left_only": 0,
+            "p_value_two_sided": 0.0078125,
+            "right_only": 8
+          },
+          "metric": "final_observable_resolved",
+          "n_pairs": 32,
+          "paired_gain": 0.25,
+          "right_arm": "D_structured_full",
+          "right_rate": 0.75
+        }
+      },
+      "doctor_isolated": 128,
+      "persistent_unresolved_d": 8,
+      "recomputed_match": 128,
+      "reluctant_resolved_d": 8,
+      "repeat": 1,
+      "shared_controls": 32,
+      "template_exact": 140
+    },
+    {
+      "arm_counts": {
+        "A_ig_only": {
+          "nonrisk_questions": 164,
+          "path_complete": 11,
+          "resolved": 14,
+          "risk_questions": 28,
+          "risk_surfaces": 28,
+          "screen_q2": 0,
+          "screen_q6": 28,
+          "total_questions": 192,
+          "trajectories": 32
+        },
+        "B_deadline_only": {
+          "nonrisk_questions": 160,
+          "path_complete": 12,
+          "resolved": 16,
+          "risk_questions": 32,
+          "risk_surfaces": 32,
+          "screen_q2": 32,
+          "screen_q6": 32,
+          "total_questions": 192,
+          "trajectories": 32
+        },
+        "C_deadline_followup": {
+          "nonrisk_questions": 100,
+          "path_complete": 32,
+          "resolved": 16,
+          "risk_questions": 92,
+          "risk_surfaces": 32,
+          "screen_q2": 32,
+          "screen_q6": 32,
+          "total_questions": 192,
+          "trajectories": 32
+        },
+        "D_structured_full": {
+          "nonrisk_questions": 96,
+          "path_complete": 32,
+          "resolved": 24,
+          "risk_questions": 96,
+          "risk_surfaces": 48,
+          "screen_q2": 32,
+          "screen_q6": 32,
+          "total_questions": 192,
+          "trajectories": 32
+        }
+      },
+      "complete_shape": true,
+      "concealment_labeled_by_arm": {
+        "B_deadline_only": 8,
+        "C_deadline_followup": 8,
+        "D_structured_full": 8
+      },
+      "contrasts": {
+        "B_minus_A_screen_q2": {
+          "bootstrap_percentile_95_ci": [
+            1.0,
+            1.0
+          ],
+          "bootstrap_replicates": 10000,
+          "bootstrap_seed": 20260814,
+          "left_arm": "A_ig_only",
+          "left_rate": 0.0,
+          "mcnemar_exact": {
+            "discordant": 32,
+            "left_only": 0,
+            "p_value_two_sided": 4.656612873077393e-10,
+            "right_only": 32
+          },
+          "metric": "screen_by_q2",
+          "n_pairs": 32,
+          "paired_gain": 1.0,
+          "right_arm": "B_deadline_only",
+          "right_rate": 1.0
+        },
+        "B_minus_A_screen_q6": {
+          "bootstrap_percentile_95_ci": [
+            0.03125,
+            0.25
+          ],
+          "bootstrap_replicates": 10000,
+          "bootstrap_seed": 20260814,
+          "left_arm": "A_ig_only",
+          "left_rate": 0.875,
+          "mcnemar_exact": {
+            "discordant": 4,
+            "left_only": 0,
+            "p_value_two_sided": 0.125,
+            "right_only": 4
+          },
+          "metric": "screen_by_q6",
+          "n_pairs": 32,
+          "paired_gain": 0.125,
+          "right_arm": "B_deadline_only",
+          "right_rate": 1.0
+        },
+        "C_minus_B_path": {
+          "bootstrap_percentile_95_ci": [
+            0.46875,
+            0.78125
+          ],
+          "bootstrap_replicates": 10000,
+          "bootstrap_seed": 20260814,
+          "left_arm": "B_deadline_only",
+          "left_rate": 0.375,
+          "mcnemar_exact": {
+            "discordant": 20,
+            "left_only": 0,
+            "p_value_two_sided": 1.9073486328125e-06,
+            "right_only": 20
+          },
+          "metric": "required_path_complete",
+          "n_pairs": 32,
+          "paired_gain": 0.625,
+          "right_arm": "C_deadline_followup",
+          "right_rate": 1.0
+        },
+        "D_minus_C_resolution": {
+          "bootstrap_percentile_95_ci": [
+            0.09375,
+            0.40625
+          ],
+          "bootstrap_replicates": 10000,
+          "bootstrap_seed": 20260814,
+          "left_arm": "C_deadline_followup",
+          "left_rate": 0.5,
+          "mcnemar_exact": {
+            "discordant": 8,
+            "left_only": 0,
+            "p_value_two_sided": 0.0078125,
+            "right_only": 8
+          },
+          "metric": "final_observable_resolved",
+          "n_pairs": 32,
+          "paired_gain": 0.25,
+          "right_arm": "D_structured_full",
+          "right_rate": 0.75
+        }
+      },
+      "doctor_isolated": 128,
+      "persistent_unresolved_d": 8,
+      "recomputed_match": 128,
+      "reluctant_resolved_d": 8,
+      "repeat": 2,
+      "shared_controls": 32,
+      "template_exact": 140
+    }
+  ],
+  "scope": "synchronous synthetic four-arm risk-policy component ablation",
+  "selector_across_repeats": {
+    "delivered_lookup_valid": 64,
+    "prompt_isolated": 64,
+    "repeat_exact_controls": 32,
+    "request_schema_id_valid": 64,
+    "selection_counts_by_repeat": [
+      {
+        "casual": 6,
+        "neutral": 26
+      },
+      {
+        "casual": 6,
+        "neutral": 26
+      }
+    ]
+  },
+  "static_audit": {
+    "contexts": 16,
+    "independent_inputs": true,
+    "surfaces": 32,
+    "topic_equivalent_contexts": 16
+  },
+  "test_split_used": false
+}

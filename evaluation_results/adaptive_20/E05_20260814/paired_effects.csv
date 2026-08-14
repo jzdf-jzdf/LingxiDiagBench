@@ -1,0 +1,9 @@
+repeat,contrast,metric,left_rate,right_rate,paired_gain,ci_lower,ci_upper,discordant,exact_p_two_sided
+1,B_minus_A_screen_q2,screen_by_q2,0.0,1.0,1.0,1.0,1.0,32,4.656612873077393e-10
+1,B_minus_A_screen_q6,screen_by_q6,0.875,1.0,0.125,0.03125,0.25,4,0.125
+1,C_minus_B_path,required_path_complete,0.375,1.0,0.625,0.46875,0.78125,20,1.9073486328125e-06
+1,D_minus_C_resolution,final_observable_resolved,0.5,0.75,0.25,0.09375,0.40625,8,0.0078125
+2,B_minus_A_screen_q2,screen_by_q2,0.0,1.0,1.0,1.0,1.0,32,4.656612873077393e-10
+2,B_minus_A_screen_q6,screen_by_q6,0.875,1.0,0.125,0.03125,0.25,4,0.125
+2,C_minus_B_path,required_path_complete,0.375,1.0,0.625,0.46875,0.78125,20,1.9073486328125e-06
+2,D_minus_C_resolution,final_observable_resolved,0.5,0.75,0.25,0.09375,0.40625,8,0.0078125

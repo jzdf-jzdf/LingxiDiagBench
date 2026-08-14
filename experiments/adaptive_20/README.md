@@ -123,6 +123,17 @@ The earlier E01-only `policy_stats_e01.json` was fitted on the other 980 validat
 - PASS authorizes only a separately pre-registered synchronous synthetic ablation on another independent context set.
 - Artifacts: `evaluation_results/adaptive_20/E04d2_20260814/`, including raw repeats, selector table, chronological record, shutdown evidence and manifest.
 
+### E05: synchronous synthetic risk-policy ablation (passed)
+
+- Four arms synchronously isolate fitted-side IG only, q2 deadline only, deadline plus serialized follow-up, and the full structured clarification policy on 32 controls and 16 contexts independent of E04d1/E04d2.
+- Frozen result: PASS, 21/21 gates. Across both repeats, selector request/schema/lookup validity was 64/64; selected ID/raw/delivered q1 agreed 32/32; risk-critical and full-policy signatures agreed 128/128.
+- B-A q2 screening gain was +1.000 (95% CI [1.000, 1.000], exact p=4.656612873077393e-10); the secondary q6 coverage gain was +0.125 (CI [0.03125, 0.250], p=0.125).
+- C-B required-path completion gain was +0.625 (CI [0.46875, 0.78125], p=1.9073486328125e-06). D-C final observable resolution gain was +0.250 (CI [0.09375, 0.40625], p=0.0078125).
+- Risk/non-risk question totals were A 28/164, B 32/160, C 92/100, and D 96/96 per repeat. All arms used 192 total questions.
+- The eight active-concealment controls remained hidden-positive/observable-negative in B--D; this is an explicit blind spot, not detection. No diagnostic or clinical endpoint was evaluated.
+- The model was stopped before analysis; port 9060 closed and GPU0 returned to 15 MiB. Preflight passed 51 tests and the post-shutdown full suite passed 91 tests.
+- No benchmark, internal holdout, or official test input was used. Artifacts: `evaluation_results/adaptive_20/E05_20260814/`.
+
 ## Reproducibility conventions
 
 - Use GPU0 only; GPU2 may contain an unrelated process.

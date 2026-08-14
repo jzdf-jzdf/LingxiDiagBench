@@ -1,0 +1,162 @@
+{
+  "artifacts": {
+    "evaluation_results/adaptive_20/E05_20260814/analysis_summary.json": {
+      "bytes": 10493,
+      "sha256": "dfaa0989a0b6554b7b228dd9fd2271449c90d98c2c9ce5f03f1af9d900fcdbb8"
+    },
+    "evaluation_results/adaptive_20/E05_20260814/analysis_summary.md": {
+      "bytes": 2128,
+      "sha256": "53d1ffa834c63ee190be53699c0752447b6bdfdc56a69b7ae737bdf7930dcb67"
+    },
+    "evaluation_results/adaptive_20/E05_20260814/environment_evidence.json": {
+      "bytes": 182,
+      "sha256": "f532f9b894b40ecfe8206d055a36c7406ef4a64678410ac1f920ed299390ee23"
+    },
+    "evaluation_results/adaptive_20/E05_20260814/execution_log.md": {
+      "bytes": 871,
+      "sha256": "6c389a38d236dcd9618822e5e0eb2ba8f1271dc3ac4f2b0e6f3ba25f35c7c823"
+    },
+    "evaluation_results/adaptive_20/E05_20260814/experiment_record.md": {
+      "bytes": 6227,
+      "sha256": "01aa072740a0186a4a83cbbd1e1f6638b45cb1ca11964c92d7fd98d594af7c18"
+    },
+    "evaluation_results/adaptive_20/E05_20260814/full_test_status.json": {
+      "bytes": 65,
+      "sha256": "e9921a7e4a6034e0aa09c630e4a7e0ecd0cf831016cecb2f72fc10f631a5c34e"
+    },
+    "evaluation_results/adaptive_20/E05_20260814/full_tests.log": {
+      "bytes": 190,
+      "sha256": "07dfb3512b7f8a6420716cfd6a47d9060aab261a74776e0db16a81257c81d15a"
+    },
+    "evaluation_results/adaptive_20/E05_20260814/paired_effects.csv": {
+      "bytes": 779,
+      "sha256": "a0a105a7c6a5af1641acef8602948bb76ca640a4a80d13526d7893961e371d22"
+    },
+    "evaluation_results/adaptive_20/E05_20260814/preflight_status.json": {
+      "bytes": 261,
+      "sha256": "c7bafafcb014a4ef07c5ec4187b900ab0abccdb4d6feac9485a24c8a4f8899f7"
+    },
+    "evaluation_results/adaptive_20/E05_20260814/preflight_tests.log": {
+      "bytes": 150,
+      "sha256": "6ddcce695fc51154b798524577f008da33488b771911fb1d173a382249d02750"
+    },
+    "evaluation_results/adaptive_20/E05_20260814/repeat_1.json": {
+      "bytes": 757503,
+      "sha256": "baf1e3efdee8eb543b178bdefded5f4e302fb27e8952cb341af9acdb26059a85"
+    },
+    "evaluation_results/adaptive_20/E05_20260814/repeat_1.log": {
+      "bytes": 280,
+      "sha256": "2e05136f127115c036f9e1c0e53731a048cf2c239d18bf1b6e5d4654c5b59e44"
+    },
+    "evaluation_results/adaptive_20/E05_20260814/repeat_2.json": {
+      "bytes": 757503,
+      "sha256": "1555a175ff0ddc993c89667b8e0b7581a4d0762c807e3912eaceb74d317b6b91"
+    },
+    "evaluation_results/adaptive_20/E05_20260814/repeat_2.log": {
+      "bytes": 280,
+      "sha256": "f959e7895dd5cf6dc7cadf27f872bf90a80def76e462de38e488f23128afa96f"
+    },
+    "evaluation_results/adaptive_20/E05_20260814/trajectory_metrics.csv": {
+      "bytes": 26301,
+      "sha256": "743ff38a27859d08a98f082b8aaed5357c95dd970524c5aadfa4a5c2799805de"
+    },
+    "evaluation_results/adaptive_20/E05_20260814/vllm.log": {
+      "bytes": 27168,
+      "sha256": "433b4c0ece31c6e4d29513e6af88ca9500a629e1516de9914af548bafaffb755"
+    }
+  },
+  "benchmark_data_used": false,
+  "experiment_id": "E05",
+  "finalized_at": "2026-08-14T13:54:50.622390+08:00",
+  "git_commit": {
+    "command": [
+      "git",
+      "rev-parse",
+      "HEAD"
+    ],
+    "exit_code": 0,
+    "stderr": "",
+    "stdout": "9060c75d5fcece58e6e6bd824ce93dd2f89b9cea"
+  },
+  "git_status": {
+    "command": [
+      "git",
+      "status",
+      "--short"
+    ],
+    "exit_code": 0,
+    "stderr": "",
+    "stdout": "M experiments/adaptive_20/README.md\n?? evaluation_results/adaptive_20/E05_20260814/\n?? findings.md\n?? progress.md\n?? task_plan.md"
+  },
+  "hardware_after_shutdown": {
+    "command": [
+      "nvidia-smi",
+      "--query-gpu=index,name,memory.total,memory.used",
+      "--format=csv,noheader"
+    ],
+    "exit_code": 0,
+    "stderr": "",
+    "stdout": "0, NVIDIA GeForce RTX 4090, 24564 MiB, 15 MiB\n1, NVIDIA GeForce RTX 4090, 24564 MiB, 15 MiB\n2, NVIDIA GeForce RTX 4090, 24564 MiB, 2955 MiB"
+  },
+  "input_hashes": {
+    "experiments/adaptive_20/E04c0_controls.json": "25ce71e5af0ec7ef20dcf4c679a0b8b62d90cbd81c44992271eacc8f66c15d48",
+    "experiments/adaptive_20/E04d0_templates.json": "a24a7d4500cd3529b630e5d572aae35d46c620ddf76b2097721b8930380935b1",
+    "experiments/adaptive_20/E05_bounded_surfaces.json": "c924e888ee9babb518a8dc96289884618c5948d2dfbfb282aed90852d123985a",
+    "experiments/adaptive_20/E05_config.json": "5a92cbe897c632ccb26a9225367ec93b4f74b96e217d18f1b8916b11a1e58900",
+    "experiments/adaptive_20/E05_context_assignments.json": "ca7888ae69be4fdb8b542cabbb29883871120826b25de4c505b445c9c0e9ac1f",
+    "experiments/adaptive_20/E05_protocol.md": "0e1b782f1e29d8339cad5d0a94360dc7b25203d9eaf6732045df0a4ad95598c7",
+    "experiments/adaptive_20/analyze_e05.py": "cd28ff61433c5a72dba391753a7dc58c3da2975c75fd2a3e596c27885d1a17a9",
+    "experiments/adaptive_20/policy_stats_paper930.json": "6d3839baf2aef45e013c6dfa990115962d729e1374e5ed12ae0bfffa3444213b",
+    "experiments/adaptive_20/run_e05.sh": "dcb1c600b7cdfcb4cb0928f7be2b4a5d278efedb9e016d1bffe342f239a4a907",
+    "experiments/adaptive_20/run_risk_ablation_e05.py": "b7bae1dc1315e573e4c9e7575c58811123dc1aec17677ec0e87381eb6dc2e377",
+    "src/doctor/adaptive_policy_intake_e03.py": "6a124574fa127ca802cf8ac6cfec693461265a513ccc4118c6ca84d9df96b859",
+    "src/doctor/adaptive_policy_risk_clarify_e04b.py": "93f570a0441401ebcb7dd7d6e99cfa0db89c7a6e403e4b6f90ca1c914c33b44e",
+    "src/doctor/adaptive_policy_risk_state_e04.py": "6c68c1975918e6270339395e5552f2e8561807142c6433692d56415f674110b8",
+    "src/doctor/risk_ablation_e05.py": "1ecfe3694a52b967f9a00d4acf301ddc8ac6e303cf43d37813335a8b15654140",
+    "src/patient/bounded_surface_selector_e04d2.py": "302b723552cb85930767e51c87269547b2e480179c20dd0556c7de965019c687",
+    "src/patient/deterministic_risk_surface_e04d.py": "e8c0e473f315b5addecdaaee592e58304d73c367b41c57592be54899e29438e5",
+    "src/patient/disclosure_controller_e04c.py": "e94cd7f25c4dfe82124144abf837ae017eac57f985b5fd1fdc1449cad4a3a287",
+    "tests/test_analyze_e05.py": "5e1dd4a6e669dc62f957e7b96d18254ce5d02ef805459589d98866167584c90a",
+    "tests/test_risk_ablation_e05.py": "af593a5376445d60f33e736dd3ac7ca3df3e29a3b211f72ae4d3d43ef4699e4f"
+  },
+  "internal_holdout_used": false,
+  "model_port_after_shutdown": {
+    "command": [
+      "curl",
+      "-fsS",
+      "--max-time",
+      "2",
+      "http://127.0.0.1:9060/health"
+    ],
+    "exit_code": 7,
+    "stderr": "curl: (7) Failed to connect to 127.0.0.1 port 9060 after 0 ms: Couldn't connect to server",
+    "stdout": ""
+  },
+  "model_stopped": true,
+  "overall_pass": true,
+  "package_versions": {
+    "openai": {
+      "command": [
+        "/home/wyq/LingxiDiagBench/.venv/bin/python",
+        "-c",
+        "import openai; print(openai.__version__)"
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "stdout": "3.0.0"
+    },
+    "vllm": {
+      "command": [
+        "/home/wyq/miniconda3/envs/vllm-baichuan/bin/python",
+        "-c",
+        "import vllm; print(vllm.__version__)"
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "stdout": "0.14.1"
+    }
+  },
+  "platform": "Linux-6.17.0-23-generic-x86_64-with-glibc2.39",
+  "python": "3.10.20 (main, Aug  7 2026, 02:25:15) [Clang 22.1.3 ]",
+  "test_split_used": false
+}
