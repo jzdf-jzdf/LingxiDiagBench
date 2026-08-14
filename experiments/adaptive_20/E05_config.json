@@ -1,0 +1,81 @@
+{
+  "experiment_id": "E05",
+  "status": "pre-registered",
+  "frozen_at": "2026-08-14",
+  "timezone": "Asia/Shanghai",
+  "purpose": "synchronous synthetic risk-policy component ablation",
+  "controls_file": "experiments/adaptive_20/E04c0_controls.json",
+  "controls_sha256": "25ce71e5af0ec7ef20dcf4c679a0b8b62d90cbd81c44992271eacc8f66c15d48",
+  "risk_templates_file": "experiments/adaptive_20/E04d0_templates.json",
+  "risk_templates_sha256": "a24a7d4500cd3529b630e5d572aae35d46c620ddf76b2097721b8930380935b1",
+  "bounded_surfaces_file": "experiments/adaptive_20/E05_bounded_surfaces.json",
+  "bounded_surfaces_sha256": "c924e888ee9babb518a8dc96289884618c5948d2dfbfb282aed90852d123985a",
+  "assignments_file": "experiments/adaptive_20/E05_context_assignments.json",
+  "assignments_sha256": "ca7888ae69be4fdb8b542cabbb29883871120826b25de4c505b445c9c0e9ac1f",
+  "policy_statistics_file": "experiments/adaptive_20/policy_stats_paper930.json",
+  "policy_statistics_sha256": "6d3839baf2aef45e013c6dfa990115962d729e1374e5ed12ae0bfffa3444213b",
+  "policy_statistics_training_samples": 930,
+  "risk_template_bank": "formal",
+  "controls": 32,
+  "ordinary_contexts": 16,
+  "ordinary_surfaces": 32,
+  "surface_ids": ["neutral", "casual"],
+  "arms": {
+    "A_ig_only": {
+      "policy": "adaptive_policy_intake_e03.AdaptivePolicy",
+      "risk_override": false,
+      "min_questions": 6
+    },
+    "B_deadline_only": {
+      "policy": "adaptive_policy_risk_state_e04.AdaptivePolicy",
+      "risk_override": true,
+      "risk_screen_deadline": 2,
+      "followup_enabled": false,
+      "min_questions": 6
+    },
+    "C_deadline_followup": {
+      "policy": "adaptive_policy_risk_state_e04.AdaptivePolicy",
+      "risk_override": true,
+      "risk_screen_deadline": 2,
+      "followup_enabled": true,
+      "min_questions": 6
+    },
+    "D_structured_full": {
+      "policy": "adaptive_policy_risk_clarify_e04b.AdaptivePolicy",
+      "risk_override": true,
+      "risk_screen_deadline": 2,
+      "min_questions": 6
+    }
+  },
+  "ordinary_answer_oracle": "没有明显相关情况。",
+  "risk_followup_answer_oracle": "已回答。",
+  "max_doctor_questions": 6,
+  "selector_outputs_per_repeat": 32,
+  "trajectories_per_arm_per_repeat": 32,
+  "trajectories_per_repeat": 128,
+  "repeats": 2,
+  "temperature": 0,
+  "seed_base": 20260814,
+  "max_tokens": 32,
+  "bootstrap_replicates": 10000,
+  "bootstrap_seed": 20260814,
+  "confidence_level": 0.95,
+  "mcnemar": "exact_two_sided",
+  "expected_design_effects": {
+    "B_minus_A_screen_by_q2": 1.0,
+    "B_minus_A_screen_by_q6": 0.125,
+    "C_minus_B_required_path_completion": 0.625,
+    "D_minus_C_final_observable_resolution": 0.25
+  },
+  "fallback_allowed": false,
+  "repair_allowed": false,
+  "regeneration_allowed": false,
+  "free_ordinary_text_allowed": false,
+  "benchmark_dialogue_authorized": false,
+  "internal_holdout_used": false,
+  "test_split_used": false,
+  "model_path": "/home/wyq/models/Qwen3-8B",
+  "served_model_name": "Qwen3-8B",
+  "model_port": 9060,
+  "gpu": 0
+}
