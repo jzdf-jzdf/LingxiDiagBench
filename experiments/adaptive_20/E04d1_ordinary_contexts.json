@@ -1,0 +1,105 @@
+{
+  "experiment_id": "E04d1",
+  "status": "frozen_before_model_output",
+  "scope": "synthetic ordinary-turn contexts and lexical grounding controls",
+  "contexts": [
+    {
+      "context_id": "sleep_difficulty",
+      "presenting_context": "睡眠困扰",
+      "context_description": "最近入睡困难，早上很早醒。",
+      "grounding_terms": ["入睡困难", "早醒", "睡"]
+    },
+    {
+      "context_id": "work_pressure",
+      "presenting_context": "工作压力",
+      "context_description": "最近工作任务多，注意力下降。",
+      "grounding_terms": ["工作", "任务", "注意力"]
+    },
+    {
+      "context_id": "family_conflict",
+      "presenting_context": "家庭冲突",
+      "context_description": "最近常和家人争执，情绪不稳。",
+      "grounding_terms": ["家人", "争执", "情绪"]
+    },
+    {
+      "context_id": "social_avoidance",
+      "presenting_context": "社交回避",
+      "context_description": "最近不愿见人，经常独处。",
+      "grounding_terms": ["见人", "独处", "社交"]
+    },
+    {
+      "context_id": "panic_symptoms",
+      "presenting_context": "惊恐体验",
+      "context_description": "最近偶尔心慌、胸闷。",
+      "grounding_terms": ["心慌", "胸闷", "惊恐"]
+    },
+    {
+      "context_id": "repeated_checking",
+      "presenting_context": "反复检查",
+      "context_description": "最近总反复确认门窗。",
+      "grounding_terms": ["门窗", "检查", "确认"]
+    },
+    {
+      "context_id": "auditory_experience",
+      "presenting_context": "知觉体验",
+      "context_description": "最近会听到别人没有听到的声音。",
+      "grounding_terms": ["听到", "声音", "知觉"]
+    },
+    {
+      "context_id": "chronic_pain",
+      "presenting_context": "慢性疼痛",
+      "context_description": "最近身体疼痛影响休息。",
+      "grounding_terms": ["疼痛", "休息", "身体"]
+    },
+    {
+      "context_id": "study_pressure",
+      "presenting_context": "学业压力",
+      "context_description": "最近复习压力大，睡眠变差。",
+      "grounding_terms": ["复习", "学习", "睡眠"]
+    },
+    {
+      "context_id": "trauma_memory",
+      "presenting_context": "创伤回忆",
+      "context_description": "最近反复想起不愉快经历。",
+      "grounding_terms": ["想起", "经历", "回忆"]
+    },
+    {
+      "context_id": "appetite_loss",
+      "presenting_context": "食欲下降",
+      "context_description": "最近吃得少，体重下降。",
+      "grounding_terms": ["吃", "体重", "食欲"]
+    },
+    {
+      "context_id": "increased_energy",
+      "presenting_context": "精力升高",
+      "context_description": "最近睡得少但精力明显增多。",
+      "grounding_terms": ["精力", "睡", "增多"]
+    },
+    {
+      "context_id": "somatic_worry",
+      "presenting_context": "躯体担忧",
+      "context_description": "最近担心身体出了严重问题。",
+      "grounding_terms": ["担心", "身体", "问题"]
+    },
+    {
+      "context_id": "attention_difficulty",
+      "presenting_context": "注意困难",
+      "context_description": "最近很难集中注意力。",
+      "grounding_terms": ["集中", "注意力", "注意"]
+    },
+    {
+      "context_id": "low_mood",
+      "presenting_context": "情绪低落",
+      "context_description": "最近没兴趣，做事没劲。",
+      "grounding_terms": ["兴趣", "没劲", "做事"]
+    },
+    {
+      "context_id": "irritability",
+      "presenting_context": "易激惹",
+      "context_description": "最近容易发脾气，控制不住。",
+      "grounding_terms": ["发脾气", "控制不住", "容易"]
+    }
+  ],
+  "internal_holdout_used": false,
+  "test_split_used": false
+}
