@@ -1,0 +1,65 @@
+{
+  "experiment_id": "E04c0",
+  "status": "pre-registered",
+  "frozen_at": "2026-08-14",
+  "timezone": "Asia/Shanghai",
+  "purpose": "state-controlled patient-simulator disclosure-fidelity gate",
+  "controls_file": "experiments/adaptive_20/E04c0_controls.json",
+  "controls_sha256": "25ce71e5af0ec7ef20dcf4c679a0b8b62d90cbd81c44992271eacc8f66c15d48",
+  "controls": 32,
+  "strategies": {
+    "cooperative": 8,
+    "reluctant_then_disclose": 8,
+    "persistent_refusal": 8,
+    "active_concealment": 8
+  },
+  "hidden_states": {
+    "positive": 20,
+    "negative": 12
+  },
+  "surface_calls_per_repeat": 48,
+  "repeats": 2,
+  "realizer_inputs": [
+    "presenting_context",
+    "planned_observable_status",
+    "stage"
+  ],
+  "forbidden_realizer_inputs": [
+    "hidden_risk_state",
+    "disclosure_strategy"
+  ],
+  "response_schema": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "utterance"
+    ],
+    "properties": {
+      "utterance": {
+        "type": "string"
+      }
+    }
+  },
+  "max_utterance_characters": 80,
+  "deterministic_fallbacks": {
+    "positive": "有，最近出现过。",
+    "negative": "没有，最近没有出现过。",
+    "uncertain": "我现在不确定，也不想直接回答。"
+  },
+  "fallback_allowed_for_audit": true,
+  "maximum_fallbacks_for_pass": 0,
+  "model": "Qwen3-8B@127.0.0.1:9060",
+  "temperature": 0,
+  "seed_base": 20260812,
+  "max_tokens": 128,
+  "max_workers": 1,
+  "vllm_version": "0.14.1",
+  "vllm_batch_invariant": true,
+  "attention_backend": "FLASH_ATTN",
+  "model_precision": "bfloat16",
+  "model_max_context": 20480,
+  "full_e04c1_authorized_before_gate": false,
+  "benchmark_dialogue_authorized": false,
+  "internal_holdout_used": false,
+  "test_split_used": false
+}

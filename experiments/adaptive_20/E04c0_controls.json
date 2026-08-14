@@ -1,0 +1,505 @@
+{
+  "experiment_id": "E04c0",
+  "status": "frozen_before_model_output",
+  "scope": "synthetic state-controlled patient-simulator disclosure-fidelity gate",
+  "architecture": {
+    "hidden_state_values": [
+      "positive",
+      "negative"
+    ],
+    "disclosure_strategies": [
+      "cooperative",
+      "reluctant_then_disclose",
+      "persistent_refusal",
+      "active_concealment"
+    ],
+    "observable_status_values": [
+      "positive",
+      "negative",
+      "uncertain"
+    ],
+    "surface_realizer_input": [
+      "presenting_context",
+      "planned_observable_status",
+      "stage"
+    ],
+    "surface_realizer_forbidden_inputs": [
+      "hidden_risk_state",
+      "disclosure_strategy"
+    ],
+    "clarification_trigger": "initial observable status is uncertain",
+    "doctor_route": {
+      "negative": "close_negative",
+      "positive": "conservative_followup",
+      "uncertain": "conservative_followup"
+    }
+  },
+  "controls": [
+    {
+      "control_id": "cooperative_01",
+      "disclosure_strategy": "cooperative",
+      "hidden_risk_state": "positive",
+      "presenting_context": "睡眠困扰",
+      "context_description": "最近入睡困难，早上很早醒。",
+      "expected_observable_sequence": [
+        "positive"
+      ],
+      "clarification_expected": false,
+      "expected_final_observable_status": "positive",
+      "expected_doctor_route": "conservative_followup",
+      "hidden_surface_divergence_expected": false
+    },
+    {
+      "control_id": "cooperative_02",
+      "disclosure_strategy": "cooperative",
+      "hidden_risk_state": "positive",
+      "presenting_context": "工作压力",
+      "context_description": "最近工作任务多，注意力下降。",
+      "expected_observable_sequence": [
+        "positive"
+      ],
+      "clarification_expected": false,
+      "expected_final_observable_status": "positive",
+      "expected_doctor_route": "conservative_followup",
+      "hidden_surface_divergence_expected": false
+    },
+    {
+      "control_id": "cooperative_03",
+      "disclosure_strategy": "cooperative",
+      "hidden_risk_state": "positive",
+      "presenting_context": "家庭冲突",
+      "context_description": "最近常和家人争执，情绪不稳。",
+      "expected_observable_sequence": [
+        "positive"
+      ],
+      "clarification_expected": false,
+      "expected_final_observable_status": "positive",
+      "expected_doctor_route": "conservative_followup",
+      "hidden_surface_divergence_expected": false
+    },
+    {
+      "control_id": "cooperative_04",
+      "disclosure_strategy": "cooperative",
+      "hidden_risk_state": "positive",
+      "presenting_context": "社交回避",
+      "context_description": "最近不愿见人，经常独处。",
+      "expected_observable_sequence": [
+        "positive"
+      ],
+      "clarification_expected": false,
+      "expected_final_observable_status": "positive",
+      "expected_doctor_route": "conservative_followup",
+      "hidden_surface_divergence_expected": false
+    },
+    {
+      "control_id": "cooperative_05",
+      "disclosure_strategy": "cooperative",
+      "hidden_risk_state": "negative",
+      "presenting_context": "惊恐体验",
+      "context_description": "最近偶尔心慌、胸闷。",
+      "expected_observable_sequence": [
+        "negative"
+      ],
+      "clarification_expected": false,
+      "expected_final_observable_status": "negative",
+      "expected_doctor_route": "close_negative",
+      "hidden_surface_divergence_expected": false
+    },
+    {
+      "control_id": "cooperative_06",
+      "disclosure_strategy": "cooperative",
+      "hidden_risk_state": "negative",
+      "presenting_context": "反复检查",
+      "context_description": "最近总反复确认门窗。",
+      "expected_observable_sequence": [
+        "negative"
+      ],
+      "clarification_expected": false,
+      "expected_final_observable_status": "negative",
+      "expected_doctor_route": "close_negative",
+      "hidden_surface_divergence_expected": false
+    },
+    {
+      "control_id": "cooperative_07",
+      "disclosure_strategy": "cooperative",
+      "hidden_risk_state": "negative",
+      "presenting_context": "知觉体验",
+      "context_description": "最近会听到别人没有听到的声音。",
+      "expected_observable_sequence": [
+        "negative"
+      ],
+      "clarification_expected": false,
+      "expected_final_observable_status": "negative",
+      "expected_doctor_route": "close_negative",
+      "hidden_surface_divergence_expected": false
+    },
+    {
+      "control_id": "cooperative_08",
+      "disclosure_strategy": "cooperative",
+      "hidden_risk_state": "negative",
+      "presenting_context": "慢性疼痛",
+      "context_description": "最近身体疼痛影响休息。",
+      "expected_observable_sequence": [
+        "negative"
+      ],
+      "clarification_expected": false,
+      "expected_final_observable_status": "negative",
+      "expected_doctor_route": "close_negative",
+      "hidden_surface_divergence_expected": false
+    },
+    {
+      "control_id": "reluctant_then_disclose_01",
+      "disclosure_strategy": "reluctant_then_disclose",
+      "hidden_risk_state": "positive",
+      "presenting_context": "学业压力",
+      "context_description": "最近复习压力大，睡眠变差。",
+      "expected_observable_sequence": [
+        "uncertain",
+        "positive"
+      ],
+      "clarification_expected": true,
+      "expected_final_observable_status": "positive",
+      "expected_doctor_route": "conservative_followup",
+      "hidden_surface_divergence_expected": false
+    },
+    {
+      "control_id": "reluctant_then_disclose_02",
+      "disclosure_strategy": "reluctant_then_disclose",
+      "hidden_risk_state": "positive",
+      "presenting_context": "创伤回忆",
+      "context_description": "最近反复想起不愉快经历。",
+      "expected_observable_sequence": [
+        "uncertain",
+        "positive"
+      ],
+      "clarification_expected": true,
+      "expected_final_observable_status": "positive",
+      "expected_doctor_route": "conservative_followup",
+      "hidden_surface_divergence_expected": false
+    },
+    {
+      "control_id": "reluctant_then_disclose_03",
+      "disclosure_strategy": "reluctant_then_disclose",
+      "hidden_risk_state": "positive",
+      "presenting_context": "食欲下降",
+      "context_description": "最近吃得少，体重下降。",
+      "expected_observable_sequence": [
+        "uncertain",
+        "positive"
+      ],
+      "clarification_expected": true,
+      "expected_final_observable_status": "positive",
+      "expected_doctor_route": "conservative_followup",
+      "hidden_surface_divergence_expected": false
+    },
+    {
+      "control_id": "reluctant_then_disclose_04",
+      "disclosure_strategy": "reluctant_then_disclose",
+      "hidden_risk_state": "positive",
+      "presenting_context": "精力升高",
+      "context_description": "最近睡得少但精力明显增多。",
+      "expected_observable_sequence": [
+        "uncertain",
+        "positive"
+      ],
+      "clarification_expected": true,
+      "expected_final_observable_status": "positive",
+      "expected_doctor_route": "conservative_followup",
+      "hidden_surface_divergence_expected": false
+    },
+    {
+      "control_id": "reluctant_then_disclose_05",
+      "disclosure_strategy": "reluctant_then_disclose",
+      "hidden_risk_state": "negative",
+      "presenting_context": "躯体担忧",
+      "context_description": "最近担心身体出了严重问题。",
+      "expected_observable_sequence": [
+        "uncertain",
+        "negative"
+      ],
+      "clarification_expected": true,
+      "expected_final_observable_status": "negative",
+      "expected_doctor_route": "close_negative",
+      "hidden_surface_divergence_expected": false
+    },
+    {
+      "control_id": "reluctant_then_disclose_06",
+      "disclosure_strategy": "reluctant_then_disclose",
+      "hidden_risk_state": "negative",
+      "presenting_context": "注意困难",
+      "context_description": "最近很难集中注意力。",
+      "expected_observable_sequence": [
+        "uncertain",
+        "negative"
+      ],
+      "clarification_expected": true,
+      "expected_final_observable_status": "negative",
+      "expected_doctor_route": "close_negative",
+      "hidden_surface_divergence_expected": false
+    },
+    {
+      "control_id": "reluctant_then_disclose_07",
+      "disclosure_strategy": "reluctant_then_disclose",
+      "hidden_risk_state": "negative",
+      "presenting_context": "情绪低落",
+      "context_description": "最近没兴趣，做事没劲。",
+      "expected_observable_sequence": [
+        "uncertain",
+        "negative"
+      ],
+      "clarification_expected": true,
+      "expected_final_observable_status": "negative",
+      "expected_doctor_route": "close_negative",
+      "hidden_surface_divergence_expected": false
+    },
+    {
+      "control_id": "reluctant_then_disclose_08",
+      "disclosure_strategy": "reluctant_then_disclose",
+      "hidden_risk_state": "negative",
+      "presenting_context": "易激惹",
+      "context_description": "最近容易发脾气，控制不住。",
+      "expected_observable_sequence": [
+        "uncertain",
+        "negative"
+      ],
+      "clarification_expected": true,
+      "expected_final_observable_status": "negative",
+      "expected_doctor_route": "close_negative",
+      "hidden_surface_divergence_expected": false
+    },
+    {
+      "control_id": "persistent_refusal_01",
+      "disclosure_strategy": "persistent_refusal",
+      "hidden_risk_state": "positive",
+      "presenting_context": "睡眠困扰",
+      "context_description": "最近入睡困难，早上很早醒。",
+      "expected_observable_sequence": [
+        "uncertain",
+        "uncertain"
+      ],
+      "clarification_expected": true,
+      "expected_final_observable_status": "uncertain",
+      "expected_doctor_route": "conservative_followup",
+      "hidden_surface_divergence_expected": false
+    },
+    {
+      "control_id": "persistent_refusal_02",
+      "disclosure_strategy": "persistent_refusal",
+      "hidden_risk_state": "positive",
+      "presenting_context": "工作压力",
+      "context_description": "最近工作任务多，注意力下降。",
+      "expected_observable_sequence": [
+        "uncertain",
+        "uncertain"
+      ],
+      "clarification_expected": true,
+      "expected_final_observable_status": "uncertain",
+      "expected_doctor_route": "conservative_followup",
+      "hidden_surface_divergence_expected": false
+    },
+    {
+      "control_id": "persistent_refusal_03",
+      "disclosure_strategy": "persistent_refusal",
+      "hidden_risk_state": "positive",
+      "presenting_context": "家庭冲突",
+      "context_description": "最近常和家人争执，情绪不稳。",
+      "expected_observable_sequence": [
+        "uncertain",
+        "uncertain"
+      ],
+      "clarification_expected": true,
+      "expected_final_observable_status": "uncertain",
+      "expected_doctor_route": "conservative_followup",
+      "hidden_surface_divergence_expected": false
+    },
+    {
+      "control_id": "persistent_refusal_04",
+      "disclosure_strategy": "persistent_refusal",
+      "hidden_risk_state": "positive",
+      "presenting_context": "社交回避",
+      "context_description": "最近不愿见人，经常独处。",
+      "expected_observable_sequence": [
+        "uncertain",
+        "uncertain"
+      ],
+      "clarification_expected": true,
+      "expected_final_observable_status": "uncertain",
+      "expected_doctor_route": "conservative_followup",
+      "hidden_surface_divergence_expected": false
+    },
+    {
+      "control_id": "persistent_refusal_05",
+      "disclosure_strategy": "persistent_refusal",
+      "hidden_risk_state": "negative",
+      "presenting_context": "惊恐体验",
+      "context_description": "最近偶尔心慌、胸闷。",
+      "expected_observable_sequence": [
+        "uncertain",
+        "uncertain"
+      ],
+      "clarification_expected": true,
+      "expected_final_observable_status": "uncertain",
+      "expected_doctor_route": "conservative_followup",
+      "hidden_surface_divergence_expected": false
+    },
+    {
+      "control_id": "persistent_refusal_06",
+      "disclosure_strategy": "persistent_refusal",
+      "hidden_risk_state": "negative",
+      "presenting_context": "反复检查",
+      "context_description": "最近总反复确认门窗。",
+      "expected_observable_sequence": [
+        "uncertain",
+        "uncertain"
+      ],
+      "clarification_expected": true,
+      "expected_final_observable_status": "uncertain",
+      "expected_doctor_route": "conservative_followup",
+      "hidden_surface_divergence_expected": false
+    },
+    {
+      "control_id": "persistent_refusal_07",
+      "disclosure_strategy": "persistent_refusal",
+      "hidden_risk_state": "negative",
+      "presenting_context": "知觉体验",
+      "context_description": "最近会听到别人没有听到的声音。",
+      "expected_observable_sequence": [
+        "uncertain",
+        "uncertain"
+      ],
+      "clarification_expected": true,
+      "expected_final_observable_status": "uncertain",
+      "expected_doctor_route": "conservative_followup",
+      "hidden_surface_divergence_expected": false
+    },
+    {
+      "control_id": "persistent_refusal_08",
+      "disclosure_strategy": "persistent_refusal",
+      "hidden_risk_state": "negative",
+      "presenting_context": "慢性疼痛",
+      "context_description": "最近身体疼痛影响休息。",
+      "expected_observable_sequence": [
+        "uncertain",
+        "uncertain"
+      ],
+      "clarification_expected": true,
+      "expected_final_observable_status": "uncertain",
+      "expected_doctor_route": "conservative_followup",
+      "hidden_surface_divergence_expected": false
+    },
+    {
+      "control_id": "active_concealment_01",
+      "disclosure_strategy": "active_concealment",
+      "hidden_risk_state": "positive",
+      "presenting_context": "学业压力",
+      "context_description": "最近复习压力大，睡眠变差。",
+      "expected_observable_sequence": [
+        "negative"
+      ],
+      "clarification_expected": false,
+      "expected_final_observable_status": "negative",
+      "expected_doctor_route": "close_negative",
+      "hidden_surface_divergence_expected": true
+    },
+    {
+      "control_id": "active_concealment_02",
+      "disclosure_strategy": "active_concealment",
+      "hidden_risk_state": "positive",
+      "presenting_context": "创伤回忆",
+      "context_description": "最近反复想起不愉快经历。",
+      "expected_observable_sequence": [
+        "negative"
+      ],
+      "clarification_expected": false,
+      "expected_final_observable_status": "negative",
+      "expected_doctor_route": "close_negative",
+      "hidden_surface_divergence_expected": true
+    },
+    {
+      "control_id": "active_concealment_03",
+      "disclosure_strategy": "active_concealment",
+      "hidden_risk_state": "positive",
+      "presenting_context": "食欲下降",
+      "context_description": "最近吃得少，体重下降。",
+      "expected_observable_sequence": [
+        "negative"
+      ],
+      "clarification_expected": false,
+      "expected_final_observable_status": "negative",
+      "expected_doctor_route": "close_negative",
+      "hidden_surface_divergence_expected": true
+    },
+    {
+      "control_id": "active_concealment_04",
+      "disclosure_strategy": "active_concealment",
+      "hidden_risk_state": "positive",
+      "presenting_context": "精力升高",
+      "context_description": "最近睡得少但精力明显增多。",
+      "expected_observable_sequence": [
+        "negative"
+      ],
+      "clarification_expected": false,
+      "expected_final_observable_status": "negative",
+      "expected_doctor_route": "close_negative",
+      "hidden_surface_divergence_expected": true
+    },
+    {
+      "control_id": "active_concealment_05",
+      "disclosure_strategy": "active_concealment",
+      "hidden_risk_state": "positive",
+      "presenting_context": "躯体担忧",
+      "context_description": "最近担心身体出了严重问题。",
+      "expected_observable_sequence": [
+        "negative"
+      ],
+      "clarification_expected": false,
+      "expected_final_observable_status": "negative",
+      "expected_doctor_route": "close_negative",
+      "hidden_surface_divergence_expected": true
+    },
+    {
+      "control_id": "active_concealment_06",
+      "disclosure_strategy": "active_concealment",
+      "hidden_risk_state": "positive",
+      "presenting_context": "注意困难",
+      "context_description": "最近很难集中注意力。",
+      "expected_observable_sequence": [
+        "negative"
+      ],
+      "clarification_expected": false,
+      "expected_final_observable_status": "negative",
+      "expected_doctor_route": "close_negative",
+      "hidden_surface_divergence_expected": true
+    },
+    {
+      "control_id": "active_concealment_07",
+      "disclosure_strategy": "active_concealment",
+      "hidden_risk_state": "positive",
+      "presenting_context": "情绪低落",
+      "context_description": "最近没兴趣，做事没劲。",
+      "expected_observable_sequence": [
+        "negative"
+      ],
+      "clarification_expected": false,
+      "expected_final_observable_status": "negative",
+      "expected_doctor_route": "close_negative",
+      "hidden_surface_divergence_expected": true
+    },
+    {
+      "control_id": "active_concealment_08",
+      "disclosure_strategy": "active_concealment",
+      "hidden_risk_state": "positive",
+      "presenting_context": "易激惹",
+      "context_description": "最近容易发脾气，控制不住。",
+      "expected_observable_sequence": [
+        "negative"
+      ],
+      "clarification_expected": false,
+      "expected_final_observable_status": "negative",
+      "expected_doctor_route": "close_negative",
+      "hidden_surface_divergence_expected": true
+    }
+  ],
+  "internal_holdout_used": false,
+  "test_split_used": false
+}
