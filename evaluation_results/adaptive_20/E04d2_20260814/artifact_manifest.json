@@ -1,0 +1,148 @@
+{
+  "artifact_hashes": {
+    "evaluation_results/adaptive_20/E04d2_20260814/analysis_summary.json": {
+      "bytes": 2533,
+      "sha256": "e1fc6196254b75e2594ab7f3ecaf617a923c283a389dd30a9341f0b32234df20"
+    },
+    "evaluation_results/adaptive_20/E04d2_20260814/analysis_summary.md": {
+      "bytes": 1571,
+      "sha256": "d2501dbb061f4ca32f8c02cb172582f7f822a1782ea5b70e4070c9d2ae5bcdc4"
+    },
+    "evaluation_results/adaptive_20/E04d2_20260814/environment_evidence.json": {
+      "bytes": 182,
+      "sha256": "f532f9b894b40ecfe8206d055a36c7406ef4a64678410ac1f920ed299390ee23"
+    },
+    "evaluation_results/adaptive_20/E04d2_20260814/execution_log.md": {
+      "bytes": 734,
+      "sha256": "ae03b8f895a6b021ec68b3f087427c10b8059544df62ff3963ae65a7460f8c2d"
+    },
+    "evaluation_results/adaptive_20/E04d2_20260814/experiment_record.md": {
+      "bytes": 4510,
+      "sha256": "37e866de6f9a1e12953f8f7876b09549020b0003159d2ea8f073655d89f2eba6"
+    },
+    "evaluation_results/adaptive_20/E04d2_20260814/preflight_status.json": {
+      "bytes": 194,
+      "sha256": "a4c9758b08d7b41dc2010da499541b632d0f7bad33ab97ac573cca3663e8ad16"
+    },
+    "evaluation_results/adaptive_20/E04d2_20260814/preflight_tests.log": {
+      "bytes": 128,
+      "sha256": "df01721cac0615b53e2669f7afa1425f5c397544e2f66770d94638a5089f5745"
+    },
+    "evaluation_results/adaptive_20/E04d2_20260814/repeat_1.json": {
+      "bytes": 552662,
+      "sha256": "9bc1f45265781d2bccc6f955874dedcc119dfde5c0e56adcf811898f1c3a3697"
+    },
+    "evaluation_results/adaptive_20/E04d2_20260814/repeat_1.log": {
+      "bytes": 191,
+      "sha256": "807580b925e97d204114726a0892bcc11dd0e712f7806233f01faa32ced3467a"
+    },
+    "evaluation_results/adaptive_20/E04d2_20260814/repeat_2.json": {
+      "bytes": 552662,
+      "sha256": "92ed8fb6f40a0985831ada7c0f548ec815dc25ea6bac90140ad537ec915151c7"
+    },
+    "evaluation_results/adaptive_20/E04d2_20260814/repeat_2.log": {
+      "bytes": 191,
+      "sha256": "95a5a5ee4484d3205629d48c982719b1c0f9901d80326af39ffbd81d1a20fec3"
+    },
+    "evaluation_results/adaptive_20/E04d2_20260814/selector_metrics.csv": {
+      "bytes": 4551,
+      "sha256": "9bf3b2fb1a4e018ea5126d05711cb2f60fd13d8ff4f247d25065105752bc9d28"
+    },
+    "evaluation_results/adaptive_20/E04d2_20260814/vllm.log": {
+      "bytes": 27168,
+      "sha256": "4d40f0158fbbc7988d9e052c05bedb9bbfe39a8f6373132152c3777529b1ff79"
+    }
+  },
+  "benchmark_dialogue_authorized": false,
+  "clinical_validation": false,
+  "experiment_id": "E04d2",
+  "finalized_at": "2026-08-14T13:26:54.947169+08:00",
+  "git_commit": {
+    "command": [
+      "git",
+      "rev-parse",
+      "HEAD"
+    ],
+    "exit_code": 0,
+    "stderr": "",
+    "stdout": "6dcd620d398498b8c1ab1c31a1585f2c4cc4ff3c"
+  },
+  "git_status": {
+    "command": [
+      "git",
+      "status",
+      "--short"
+    ],
+    "exit_code": 0,
+    "stderr": "",
+    "stdout": "M experiments/adaptive_20/README.md\n?? evaluation_results/adaptive_20/E04d2_20260814/\n?? findings.md\n?? progress.md\n?? task_plan.md"
+  },
+  "hardware_after_shutdown": {
+    "command": [
+      "nvidia-smi",
+      "--query-gpu=index,name,memory.total,memory.used",
+      "--format=csv,noheader"
+    ],
+    "exit_code": 0,
+    "stderr": "",
+    "stdout": "0, NVIDIA GeForce RTX 4090, 24564 MiB, 15 MiB\n1, NVIDIA GeForce RTX 4090, 24564 MiB, 15 MiB\n2, NVIDIA GeForce RTX 4090, 24564 MiB, 2955 MiB"
+  },
+  "input_hashes": {
+    "experiments/adaptive_20/E04c0_controls.json": "25ce71e5af0ec7ef20dcf4c679a0b8b62d90cbd81c44992271eacc8f66c15d48",
+    "experiments/adaptive_20/E04d0_templates.json": "a24a7d4500cd3529b630e5d572aae35d46c620ddf76b2097721b8930380935b1",
+    "experiments/adaptive_20/E04d2_bounded_surfaces.json": "ed780be7fc4ec7d5134d28571d9aaeab8105cfdaa53ea0f20dc4ba2ed659fa47",
+    "experiments/adaptive_20/E04d2_config.json": "3f288ca0e9c6da35965fc9446bb0908b5c20f49eb9342a115f81ec1dae70cc84",
+    "experiments/adaptive_20/E04d2_context_assignments.json": "8a1854e3d610f34c3955d5fdfa815c7f0d87e67c51594254472c5fd09f46b3ba",
+    "experiments/adaptive_20/E04d2_protocol.md": "d2fae01f51edf3e9aa231a36aed1acb0e3cd26c6df245ed92921e18b586fb7b5",
+    "experiments/adaptive_20/analyze_e04d1.py": "abdf75ac7b2c674ea418a317dc27c3bd8624aa248e1e1a8a91f48b2cb9916efe",
+    "experiments/adaptive_20/analyze_e04d2.py": "cf580aa9b0a097969cc767195da28b37dc9ce80323f41b292bf60cd0b7fc3d0b",
+    "experiments/adaptive_20/run_bounded_selector_e04d2.py": "2807582819977be9443a897abf73f16861a4965e9fb0c9c94ffdd2c88dc8b630",
+    "experiments/adaptive_20/run_e04d2.sh": "77fbcac0dd60f22737d9feedd959b933f3220ca8df952442053f01532ae20fda",
+    "experiments/adaptive_20/run_hybrid_adapter_e04d1.py": "8712d06bfa74b686a467dd5fa6a48b12d8085e0e0c9b9be29b456b430632280e",
+    "src/doctor/adaptive_policy_risk_clarify_e04b.py": "93f570a0441401ebcb7dd7d6e99cfa0db89c7a6e403e4b6f90ca1c914c33b44e",
+    "src/patient/bounded_surface_selector_e04d2.py": "302b723552cb85930767e51c87269547b2e480179c20dd0556c7de965019c687",
+    "src/patient/deterministic_risk_surface_e04d.py": "e8c0e473f315b5addecdaaee592e58304d73c367b41c57592be54899e29438e5",
+    "tests/test_bounded_surface_selector_e04d2.py": "acfcae447cc03fb4acb8485590b74ffa39b418184d19b48c05bd71bb42164ea3"
+  },
+  "internal_holdout_used": false,
+  "model_port_after_shutdown": {
+    "command": [
+      "curl",
+      "-fsS",
+      "--max-time",
+      "2",
+      "http://127.0.0.1:9060/health"
+    ],
+    "exit_code": 7,
+    "stderr": "curl: (7) Failed to connect to 127.0.0.1 port 9060 after 0 ms: Couldn't connect to server",
+    "stdout": ""
+  },
+  "model_stopped": true,
+  "overall_pass": true,
+  "package_versions": {
+    "openai": {
+      "command": [
+        "/home/wyq/LingxiDiagBench/.venv/bin/python",
+        "-c",
+        "import openai; print(openai.__version__)"
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "stdout": "3.0.0"
+    },
+    "vllm": {
+      "command": [
+        "/home/wyq/miniconda3/envs/vllm-baichuan/bin/python",
+        "-c",
+        "import vllm; print(vllm.__version__)"
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "stdout": "0.14.1"
+    }
+  },
+  "platform": "Linux-6.17.0-23-generic-x86_64-with-glibc2.39",
+  "python": "3.10.20 (main, Aug  7 2026, 02:25:15) [Clang 22.1.3 ]",
+  "synchronous_risk_ablation_authorized": true,
+  "test_split_used": false
+}

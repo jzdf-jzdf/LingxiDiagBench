@@ -112,6 +112,17 @@ The earlier E01-only `policy_stats_e01.json` was fitted on the other 980 validat
 - The synchronous risk-policy ablation is blocked. A successor requires independent new contexts and a pre-registered fact-preservation mechanism.
 - Artifacts: `evaluation_results/adaptive_20/E04d1_20260814/`, including frozen summary, raw repeats, post-hoc audit, shutdown evidence and manifest.
 
+### E04d2: bounded fact-preserving ordinary-surface selector gate (passed)
+
+- Sixteen independent synthetic contexts contained two frozen fact-preserving surfaces each; Qwen3-8B selected only `neutral|casual` IDs and could not emit delivered ordinary free text.
+- A pre-output correction renamed the initial ordinary IDs because `colloquial` collided with a risk-bank ID; the new hash was committed before implementation or model output.
+- Frozen result: PASS, 18/18 gates. Selector request/schema/lookup validity was 64/64; selector ID/raw/delivered agreement was 32/32 controls; risk-critical repeat agreement was 128/128 trajectories.
+- Both repeats completed 128 trajectories and 192 deterministic risk surfaces with exact q2 screening, clarification, routing, bank invariance and six-question feasibility.
+- Selection collapsed toward `neutral` (30/32 per repeat); bounded fact preservation is a construction property and does not demonstrate free-generation fidelity or rich stylistic diversity.
+- The model was stopped before analysis; port 9060 closed and GPU0 returned to 15 MiB. No benchmark, internal holdout or official test was used.
+- PASS authorizes only a separately pre-registered synchronous synthetic ablation on another independent context set.
+- Artifacts: `evaluation_results/adaptive_20/E04d2_20260814/`, including raw repeats, selector table, chronological record, shutdown evidence and manifest.
+
 ## Reproducibility conventions
 
 - Use GPU0 only; GPU2 may contain an unrelated process.

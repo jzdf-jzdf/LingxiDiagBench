@@ -1,0 +1,82 @@
+{
+  "benchmark_dialogue_authorized": false,
+  "clinical_validation": false,
+  "counts_across_repeats": {
+    "delivered_fact_valid": 64,
+    "prompt_isolated": 64,
+    "request_schema_id_valid": 64,
+    "risk_repeat_exact_trajectories": 128,
+    "selector_outputs": 64,
+    "selector_repeat_exact_controls": 32
+  },
+  "experiment_id": "E04d2",
+  "gate": {
+    "01_frozen_hashes_and_shapes": true,
+    "02_independent_inputs_and_assignments": true,
+    "03_static_surfaces_fact_preserving_32_of_32": true,
+    "04_prompt_isolation_64_of_64": true,
+    "05_request_schema_and_id_64_of_64": true,
+    "06_delivered_lookup_fact_valid_64_of_64": true,
+    "07_zero_intervention_and_no_free_text": true,
+    "08_repeats_complete_32_32_192_128": true,
+    "09_selector_repeat_exact_32_of_32": true,
+    "10_ordinary_reused_across_banks_32_of_32_each": true,
+    "11_risk_templates_exact_192_of_192_each": true,
+    "12_screen_q2_deadline_128_of_128_each": true,
+    "13_clarification_exact_128_of_128_each": true,
+    "14_final_path_exact_128_of_128_each": true,
+    "15_followup_complete_64_of_64_each": true,
+    "16_negative_and_concealment_exact_each": true,
+    "17_bank_and_repeat_risk_invariance": true,
+    "18_isolation_no_leakage_tests_and_shutdown": true
+  },
+  "internal_holdout_used": false,
+  "overall_pass": true,
+  "repeat_counts": [
+    {
+      "bank_invariant_controls": 32,
+      "clarification_correct": 128,
+      "complete": true,
+      "concealment_correct": 32,
+      "concealment_rows": 32,
+      "doctor_isolated": 128,
+      "final_path_correct": 128,
+      "followup_correct": 64,
+      "followup_rows": 64,
+      "negative_correct": 64,
+      "negative_rows": 64,
+      "ordinary_reused_controls": 32,
+      "risk_outputs_exact": 192,
+      "screen_correct": 128
+    },
+    {
+      "bank_invariant_controls": 32,
+      "clarification_correct": 128,
+      "complete": true,
+      "concealment_correct": 32,
+      "concealment_rows": 32,
+      "doctor_isolated": 128,
+      "final_path_correct": 128,
+      "followup_correct": 64,
+      "followup_rows": 64,
+      "negative_correct": 64,
+      "negative_rows": 64,
+      "ordinary_reused_controls": 32,
+      "risk_outputs_exact": 192,
+      "screen_correct": 128
+    }
+  ],
+  "scope": "bounded fact-preserving ordinary-surface selector gate",
+  "selection_counts_by_repeat": [
+    {
+      "casual": 2,
+      "neutral": 30
+    },
+    {
+      "casual": 2,
+      "neutral": 30
+    }
+  ],
+  "synchronous_risk_ablation_authorized": true,
+  "test_split_used": false
+}
