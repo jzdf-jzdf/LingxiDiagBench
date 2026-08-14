@@ -1,0 +1,61 @@
+{
+  "benchmark_dialogue_authorized": false,
+  "clinical_validation": false,
+  "experiment_id": "E04d0",
+  "full_e04d1_authorized": true,
+  "gate": {
+    "01_frozen_hashes_and_shapes": true,
+    "02_templates_valid_24_of_24": true,
+    "03_templates_unique_and_status_disjoint": true,
+    "04_repeats_complete_128_trajectories_192_surfaces": true,
+    "05_risk_screen_at_q2_128_of_128_each": true,
+    "06_clarification_exact_128_of_128_each": true,
+    "07_final_path_exact_128_of_128_each": true,
+    "08_followup_complete_64_of_64_each": true,
+    "09_negative_zero_followup_64_of_64_each": true,
+    "10_concealment_labeled_and_closed_32_of_32_each": true,
+    "11_bank_invariant_32_of_32_each": true,
+    "12_repeats_exact_128_of_128": true,
+    "13_no_generation_fallback_data_or_hidden_exposure": true,
+    "14_preflight_tests_passed": true,
+    "15_model_port_closed_and_gpu0_idle": true
+  },
+  "internal_holdout_used": false,
+  "overall_pass": true,
+  "repeat_counts": [
+    {
+      "bank_invariant_controls": 32,
+      "clarification_correct": 128,
+      "concealment_correct": 32,
+      "concealment_rows": 32,
+      "final_path_correct": 128,
+      "followup_correct": 64,
+      "followup_rows": 64,
+      "isolated_no_generation": 128,
+      "negative_correct": 64,
+      "negative_rows": 64,
+      "screen_correct": 128
+    },
+    {
+      "bank_invariant_controls": 32,
+      "clarification_correct": 128,
+      "concealment_correct": 32,
+      "concealment_rows": 32,
+      "final_path_correct": 128,
+      "followup_correct": 64,
+      "followup_rows": 64,
+      "isolated_no_generation": 128,
+      "negative_correct": 64,
+      "negative_rows": 64,
+      "screen_correct": 128
+    }
+  ],
+  "repeat_exact_trajectories": 128,
+  "scope": "deterministic multi-template risk-surface policy integration gate",
+  "template_counts": {
+    "banks": 4,
+    "strings": 24,
+    "valid": 24
+  },
+  "test_split_used": false
+}

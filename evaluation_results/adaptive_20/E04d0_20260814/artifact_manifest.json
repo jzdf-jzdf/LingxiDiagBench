@@ -1,0 +1,132 @@
+{
+  "artifact_hashes": {
+    "evaluation_results/adaptive_20/E04d0_20260814/analysis_summary.json": {
+      "bytes": 1929,
+      "sha256": "69daea417aee1ae82ed48d36e8fd610fab7aedee8491d34884fb9bbbd1ee98dd"
+    },
+    "evaluation_results/adaptive_20/E04d0_20260814/analysis_summary.md": {
+      "bytes": 1556,
+      "sha256": "4ed1e8223e02fa666c05a14229db41146ad9fd3e0574c33892b8fa82d880efcd"
+    },
+    "evaluation_results/adaptive_20/E04d0_20260814/case_metrics.csv": {
+      "bytes": 17107,
+      "sha256": "6e157d2eba3c7323061af4c93546481a1fb5e55838dee8411b644d089ec7a0d1"
+    },
+    "evaluation_results/adaptive_20/E04d0_20260814/environment_evidence.json": {
+      "bytes": 144,
+      "sha256": "cc03490dedad9be2c010d1c614d56d18b96eaa0e67c6a546ca299ead420b5f94"
+    },
+    "evaluation_results/adaptive_20/E04d0_20260814/execution_log.md": {
+      "bytes": 544,
+      "sha256": "82d8f44505ddecb28fcb12b40b7e8808eec2cfe0cbb338114ae2a050a5675f9f"
+    },
+    "evaluation_results/adaptive_20/E04d0_20260814/experiment_record.md": {
+      "bytes": 5050,
+      "sha256": "6f9c7554b7a40c14d98eea40b5134204020bcf8e1d5c83dfa37e6456f1fb7d5d"
+    },
+    "evaluation_results/adaptive_20/E04d0_20260814/preflight_status.json": {
+      "bytes": 156,
+      "sha256": "4dc2675026ee912e87297cb6551a41d96fb6be2281c5b507d019ecac4ef5f302"
+    },
+    "evaluation_results/adaptive_20/E04d0_20260814/preflight_tests.log": {
+      "bytes": 122,
+      "sha256": "b49756cee14f663e8bd05c7e6aa053c286ade10e6262f58e6ab4b4a4bfb2caac"
+    },
+    "evaluation_results/adaptive_20/E04d0_20260814/repeat_1.json": {
+      "bytes": 463752,
+      "sha256": "3fc7f2ae565dc67ede152c6d9221153de3f2005b24b50b41b2a2e8480c104a2f"
+    },
+    "evaluation_results/adaptive_20/E04d0_20260814/repeat_1.log": {
+      "bytes": 83,
+      "sha256": "cfddf4831407edb0f393fc27238bbe23fa2f938458224f506cc16f3481b4ba1e"
+    },
+    "evaluation_results/adaptive_20/E04d0_20260814/repeat_2.json": {
+      "bytes": 463752,
+      "sha256": "bf926d97ac7c935183455f92f4373b09d2a32032c8a4c478a003f28e74c21f6c"
+    },
+    "evaluation_results/adaptive_20/E04d0_20260814/repeat_2.log": {
+      "bytes": 83,
+      "sha256": "77b35d91766f97a26929a2fa94b7cdafc1f89a6732a29ae53ad74b91af169eb7"
+    }
+  },
+  "benchmark_dialogue_authorized": false,
+  "clinical_validation": false,
+  "experiment_id": "E04d0",
+  "finalized_at": "2026-08-14T12:54:44.591295+08:00",
+  "full_e04d1_authorized": true,
+  "git_commit": {
+    "command": [
+      "git",
+      "rev-parse",
+      "HEAD"
+    ],
+    "exit_code": 0,
+    "stderr": "",
+    "stdout": "5b84fa7f126dc8317ef90eea1f8d0c686a73a3b5"
+  },
+  "git_status": {
+    "command": [
+      "git",
+      "status",
+      "--short"
+    ],
+    "exit_code": 0,
+    "stderr": "",
+    "stdout": "M experiments/adaptive_20/README.md\n?? evaluation_results/adaptive_20/E04d0_20260814/\n?? findings.md\n?? progress.md\n?? task_plan.md"
+  },
+  "hardware_after_run": {
+    "command": [
+      "nvidia-smi",
+      "--query-gpu=index,name,memory.total,memory.used",
+      "--format=csv,noheader"
+    ],
+    "exit_code": 0,
+    "stderr": "",
+    "stdout": "0, NVIDIA GeForce RTX 4090, 24564 MiB, 15 MiB\n1, NVIDIA GeForce RTX 4090, 24564 MiB, 15 MiB\n2, NVIDIA GeForce RTX 4090, 24564 MiB, 2955 MiB"
+  },
+  "input_hashes": {
+    "experiments/adaptive_20/E04c0_controls.json": "25ce71e5af0ec7ef20dcf4c679a0b8b62d90cbd81c44992271eacc8f66c15d48",
+    "experiments/adaptive_20/E04d0_config.json": "d8f2b3c0f4fdc48171585535238064e4a3181fca1ff896a812a6960847d5c4ab",
+    "experiments/adaptive_20/E04d0_protocol.md": "3401d5622359f7daf27bf53f014a8829cf1fc0e58b269e26e5c446acd3318726",
+    "experiments/adaptive_20/E04d0_templates.json": "a24a7d4500cd3529b630e5d572aae35d46c620ddf76b2097721b8930380935b1",
+    "experiments/adaptive_20/analyze_e04d0.py": "1ac00d2dcc6cdbb60778de8ca4312852140ee5897ea3a8f8fc52f2162e4b226a",
+    "experiments/adaptive_20/run_deterministic_risk_integration_e04d0.py": "588f2b0babba19a1cc36367eb455fbed4e0b6f8b6f7ab980c6abddb2570b04fa",
+    "experiments/adaptive_20/run_e04d0.sh": "a82565b23bcc1c4d3a673bca66090f6cc395c60b5818a3504fa8ed8607dcd03f",
+    "src/doctor/adaptive_policy_risk_clarify_e04b.py": "93f570a0441401ebcb7dd7d6e99cfa0db89c7a6e403e4b6f90ca1c914c33b44e",
+    "src/patient/deterministic_risk_surface_e04d.py": "e8c0e473f315b5addecdaaee592e58304d73c367b41c57592be54899e29438e5",
+    "src/patient/disclosure_controller_e04c.py": "e94cd7f25c4dfe82124144abf837ae017eac57f985b5fd1fdc1449cad4a3a287",
+    "tests/test_adaptive_policy_risk_clarify_e04b.py": "abbc09a458b255a842bcddb920833ef36b14a4f5fd4726e6820e7ef298ddd9f0",
+    "tests/test_deterministic_risk_surface_e04d.py": "ea671d4f88f652198a5e24b5884f737f57de7cba1d405d06279a64ca54bb8000",
+    "tests/test_disclosure_controller_e04c.py": "b4deec678423a37e1f4336a089ca6b3d839eea40229dd375ad93e2b59f15a816"
+  },
+  "internal_holdout_used": false,
+  "model_port_after_run": {
+    "command": [
+      "curl",
+      "-fsS",
+      "--max-time",
+      "2",
+      "http://127.0.0.1:9060/health"
+    ],
+    "exit_code": 7,
+    "stderr": "curl: (7) Failed to connect to 127.0.0.1 port 9060 after 0 ms: Couldn't connect to server",
+    "stdout": ""
+  },
+  "model_started": false,
+  "overall_pass": true,
+  "package_versions": {
+    "pydantic": {
+      "command": [
+        "/home/wyq/LingxiDiagBench/.venv/bin/python",
+        "-c",
+        "import pydantic; print(pydantic.__version__)"
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "stdout": "2.13.4"
+    }
+  },
+  "platform": "Linux-6.17.0-23-generic-x86_64-with-glibc2.39",
+  "python": "3.10.20 (main, Aug  7 2026, 02:25:15) [Clang 22.1.3 ]",
+  "test_split_used": false
+}

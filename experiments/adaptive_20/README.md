@@ -91,6 +91,16 @@ The earlier E01-only `policy_stats_e01.json` was fitted on the other 980 validat
 - Frozen overall result: FAIL; E04c1 and benchmark dialogue evaluation remain unauthorized.
 - Artifacts: `evaluation_results/adaptive_20/E04c0_20260814/`, including failure decomposition, shutdown evidence, and hash manifest.
 
+### E04d0: deterministic multi-template risk-surface integration gate (passed)
+
+- Protocol/config/templates: `E04d0_protocol.md`, `E04d0_config.json`, `E04d0_templates.json`; preregistration and implementation were committed before formal output.
+- Four frozen wording banks were crossed with all 32 E04c0 controls: 128 trajectories and 192 deterministic surface outputs per repeat.
+- All 15 frozen gates passed. Both repeats had exact screening, clarification, final-route and budget behavior; policy outcomes were invariant for 32/32 controls across four banks, and 128/128 canonical trajectories agreed between repeats.
+- All 24 templates passed the frozen parser/content validator. No Qwen/vLLM process, fallback, repair, benchmark case, internal holdout or official test input was used.
+- The 32 active-concealment paths per repeat remained hidden-positive/observable-negative and closed negative; this is an explicit safety limitation, not successful detection.
+- E04d1 is authorized only as a separately preregistered synthetic hybrid-adapter experiment. Benchmark dialogue evaluation remains unauthorized.
+- Artifacts: `evaluation_results/adaptive_20/E04d0_20260814/`, including the chronological experiment record, two repeats, case table, environment evidence and hash manifest.
+
 ## Reproducibility conventions
 
 - Use GPU0 only; GPU2 may contain an unrelated process.
