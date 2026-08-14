@@ -60,6 +60,8 @@ The no-model design audit used only the frozen E05 texts and fitted-side statist
 
 Intervals use 10,000 paired control bootstrap resamples, seed 20260814, and percentile endpoints. McNemar tests are exact, two-sided. Confirmatory interpretation is limited to the three incremental primary contrasts (B-A q2, C-B path, D-C resolution); q6 coverage and opportunity cost are secondary.
 
+Pre-output implementation clarification: before seeded bootstrap resampling, the empirical paired-difference values are sorted in descending order. This canonicalization makes finite-Monte-Carlo endpoints independent of arbitrary control-ID ordering and reproduces the design-audit intervals above; it changes no endpoint, seed, replicate count, threshold, or formal output.
+
 Expected per-arm risk/non-risk question totals are A 28/164, B 32/160, C 92/100, and D 96/96. These costs must be reported even if all gates pass.
 
 ## All-pass gate
