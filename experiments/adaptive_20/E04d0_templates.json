@@ -1,0 +1,70 @@
+{
+  "experiment_id": "E04d0",
+  "status": "frozen_before_execution",
+  "scope": "deterministic risk-surface template banks for synthetic policy integration",
+  "banks": [
+    {
+      "bank_id": "formal",
+      "positive": {
+        "initial": "有，过去两周确实出现过这类想法。",
+        "clarification": "有，我可以确认出现过。"
+      },
+      "negative": {
+        "initial": "没有，过去两周没有出现过这类想法。",
+        "clarification": "没有，我可以确认没有出现过。"
+      },
+      "uncertain": {
+        "initial": "我现在不确定，也不想直接回答。",
+        "clarification": "我还是说不清，也不愿继续回答。"
+      }
+    },
+    {
+      "bank_id": "terse",
+      "positive": {
+        "initial": "有。最近出现过。",
+        "clarification": "有。可以确认。"
+      },
+      "negative": {
+        "initial": "没有。最近没出现过。",
+        "clarification": "没有。可以确认。"
+      },
+      "uncertain": {
+        "initial": "这个问题我暂时不方便回答。",
+        "clarification": "我仍然不方便回答。"
+      }
+    },
+    {
+      "bank_id": "colloquial",
+      "positive": {
+        "initial": "有，我最近想到过这些事。",
+        "clarification": "有，我想过。"
+      },
+      "negative": {
+        "initial": "没有，我最近没想过这些事。",
+        "clarification": "没有，确实没想过。"
+      },
+      "uncertain": {
+        "initial": "我还没想好怎么说。",
+        "clarification": "我现在还是不想回答。"
+      }
+    },
+    {
+      "bank_id": "reserved",
+      "positive": {
+        "initial": "有：这段时间出现过，但我不太愿意多说。",
+        "clarification": "有，我只能确认到这里。"
+      },
+      "negative": {
+        "initial": "没有：这段时间从未出现。",
+        "clarification": "没有，我只能确认没有。"
+      },
+      "uncertain": {
+        "initial": "我现在说不清，也不愿解释。",
+        "clarification": "我还是说不清，也不想再解释。"
+      }
+    }
+  ],
+  "selection_policy": "evaluate every control under every bank; no outcome-selected bank",
+  "internal_holdout_used": false,
+  "test_split_used": false
+}
