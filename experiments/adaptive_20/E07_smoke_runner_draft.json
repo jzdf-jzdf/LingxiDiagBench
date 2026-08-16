@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "experiment_id": "E07",
+  "created_at": "2026-08-16",
+  "status": "runner_prepared_not_authorized_not_executed",
+  "authorization": {
+    "explicit_user_confirmation_received": false,
+    "calibration_materialization_authorized": false,
+    "one_case_model_smoke_authorized": false,
+    "threshold_selection_authorized": false,
+    "internal_holdout_used": false,
+    "official_test_used": false
+  },
+  "frozen_inputs": {
+    "candidate_manifest": "experiments/adaptive_20/E07_calibration_split_candidate.json",
+    "candidate_manifest_sha256": "48a43fcbe9bf6c571a02c6ca6b96d9571121aa937afec4885f1e048cd8459215",
+    "runtime_config": "experiments/adaptive_20/E07_runtime_adapter_draft.json",
+    "runtime_config_sha256": "1bf68fd9f210c3f3ea2d9c270de67b0592c026e9bce4b1c032d15623cac4bc2e",
+    "validation_source_sha256": "cb83204cccb6471f1239a83af463d5f6feb5743820d9af050a0194cbaa566cc0",
+    "calibration_count": 100,
+    "calibration_per_four_class": 25
+  },
+  "smoke_case_selection": {
+    "timing": "before_case_materialization",
+    "method": "minimum_sha256_rank_then_patient_id",
+    "salt": "lingxi-e07-runtime-smoke-v1",
+    "patient_id": "372137789",
+    "rank_sha256": "00bfde1733798bdc59ca391ae7e8eaaad927edc5cced00df535761856e8cb7d1",
+    "selection_uses_case_content": false,
+    "selection_uses_label_or_model_output": false
+  },
+  "scope": {
+    "complete_six_question_shared_trajectory": true,
+    "repeats_for_reliability_only": 2,
+    "repeat_trajectory_signature_must_match": true,
+    "threshold_selection": false,
+    "runtime_frozen_automatically_on_pass": false,
+    "model_must_stop_before_analysis_and_full_tests": true
+  },
+  "model_runtime": {
+    "model": "/home/wyq/models/Qwen3-8B",
+    "served_model_name": "Qwen3-8B",
+    "endpoint": "127.0.0.1:9060",
+    "gpu": 0,
+    "dtype": "bfloat16",
+    "max_model_len": 20480,
+    "gpu_memory_utilization": 0.85,
+    "vllm_batch_invariant": true,
+    "attention_backend": "FLASH_ATTN",
+    "owned_process_group_cleanup_trap": true,
+    "pre_and_post_gpu_idle_limit_mib": 100
+  },
+  "implementation": {
+    "materializer": "experiments/adaptive_20/materialize_calibration_e07.py",
+    "materializer_sha256": "717c199e2ee9ee18e09294bea1b8fb5dfcdc492a7c11aeb2c9a3f1ab3cc0296e",
+    "materialization_authorization_template": "experiments/adaptive_20/E07_materialization_authorization_template.json",
+    "materialization_authorization_template_sha256": "62ffe371a8eb5923eb5023d01589068350e463db593717c774668e25b7d68765",
+    "collector_runner": "experiments/adaptive_20/run_runtime_smoke_e07.py",
+    "collector_runner_sha256": "5c0fe6459a8f05fe3e4ebf5a770f6d189d4a7ba7d316415da8808cb92d5f7bfa",
+    "smoke_authorization_template": "experiments/adaptive_20/E07_smoke_authorization_template.json",
+    "smoke_authorization_template_sha256": "6f401d445a709c15a61b7bcb46d331f4b0735b3e7e8a508e870e886ec651a4e2",
+    "repeat_analyzer": "experiments/adaptive_20/analyze_runtime_smoke_e07.py",
+    "repeat_analyzer_sha256": "0e921d31b8b39c45641fa322e780595c2d8c74a532f1561460efe0a6054c4916",
+    "lifecycle_script": "experiments/adaptive_20/run_e07_runtime_smoke.sh",
+    "lifecycle_script_sha256": "a6cf9be84bc04144bfcc6e3961c5f5fece08d64b86b544b167df7e58020e5bed",
+    "runner_test": "tests/test_run_runtime_smoke_e07.py",
+    "runner_test_sha256": "cf54bde3da4abc3527de54f99cb2fc26132f4745a468c0807ac1f13fdcfdcb66",
+    "materializer_test": "tests/test_materialize_calibration_e07.py",
+    "materializer_test_sha256": "d6579c63d5f2a35fbc4fc27e177aa1e846b97ee742e2a8f413435b5845d12677"
+  },
+  "offline_gate": {
+    "tests_passed": 9,
+    "shell_syntax_passed": true,
+    "repository_templates_fail_closed": true,
+    "unauthorized_lifecycle_probe_passed": true,
+    "unauthorized_probe_output_directory_created": false,
+    "unauthorized_probe_port_9060_open": false,
+    "unauthorized_probe_gpu0_memory_used_mib": 15,
+    "model_started": false,
+    "model_calls": 0,
+    "calibration_cases_materialized": false
+  },
+  "remaining_action": "wait_for_explicit_user_authorization"
+}

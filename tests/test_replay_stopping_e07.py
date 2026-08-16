@@ -164,6 +164,45 @@ class ReplayStoppingE07Test(unittest.TestCase):
         self.assertFalse(runtime_config["runtime_frozen"])
         self.assertFalse(runtime_config["authorization"]["model_run_authorized"])
 
+        smoke = design["runtime_smoke_preparation"]
+        smoke_config_path = root / smoke["config"]
+        self.assertEqual(
+            hashlib.sha256(smoke_config_path.read_bytes()).hexdigest(),
+            smoke["config_sha256"],
+        )
+        smoke_config = json.loads(
+            smoke_config_path.read_text(encoding="utf-8")
+        )
+        smoke_implementation = smoke_config["implementation"]
+        for path_key, sha_key in (
+            ("materializer", "materializer_sha256"),
+            (
+                "materialization_authorization_template",
+                "materialization_authorization_template_sha256",
+            ),
+            ("collector_runner", "collector_runner_sha256"),
+            (
+                "smoke_authorization_template",
+                "smoke_authorization_template_sha256",
+            ),
+            ("repeat_analyzer", "repeat_analyzer_sha256"),
+            ("lifecycle_script", "lifecycle_script_sha256"),
+            ("runner_test", "runner_test_sha256"),
+            ("materializer_test", "materializer_test_sha256"),
+        ):
+            artifact = root / smoke_implementation[path_key]
+            self.assertEqual(
+                hashlib.sha256(artifact.read_bytes()).hexdigest(),
+                smoke_implementation[sha_key],
+            )
+        self.assertEqual(smoke["smoke_case_id"], "372137789")
+        self.assertFalse(smoke["authorized"])
+        self.assertFalse(smoke["calibration_cases_materialized"])
+        self.assertFalse(smoke["model_started"])
+        self.assertFalse(
+            smoke_config["authorization"]["explicit_user_confirmation_received"]
+        )
+
     def test_s0_uses_full_budget_and_s1_ignores_ig(self):
         trace = six_turn_trace()
         s0 = replay_stop(trace, StopRule("S0"))

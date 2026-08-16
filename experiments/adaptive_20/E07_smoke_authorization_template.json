@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "experiment_id": "E07",
+  "status": "not_authorized_template",
+  "authorized": false,
+  "authorized_by": "",
+  "authorized_at": "",
+  "authorization_source": "",
+  "authorization_scope": "materialize_calibration100_and_run_one_case_smoke_only",
+  "candidate_manifest_sha256": "48a43fcbe9bf6c571a02c6ca6b96d9571121aa937afec4885f1e048cd8459215",
+  "runtime_config_sha256": "1bf68fd9f210c3f3ea2d9c270de67b0592c026e9bce4b1c032d15623cac4bc2e",
+  "materialized_calibration_file": "",
+  "materialized_calibration_sha256": "",
+  "calibration_cases_materialized": false,
+  "smoke_case_id": "372137789",
+  "model_smoke_repeats": 2,
+  "threshold_selection_authorized": false,
+  "internal_holdout_used": false,
+  "official_test_used": false
+}

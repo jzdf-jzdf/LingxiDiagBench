@@ -135,12 +135,31 @@
     "runtime_adapter_config": "experiments/adaptive_20/E07_runtime_adapter_draft.json",
     "runtime_adapter_config_sha256": "1bf68fd9f210c3f3ea2d9c270de67b0592c026e9bce4b1c032d15623cac4bc2e",
     "runtime_adapter_offline_tests_passed": 7,
-    "e07_offline_tests_passed": 37,
-    "full_repository_tests_passed": 161,
+    "e07_offline_tests_passed": 46,
+    "full_repository_tests_passed": 170,
     "full_repository_test_python": "/home/wyq/LingxiDiagBench/.venv/bin/python",
     "real_model_adapter_implemented": true,
     "real_model_adapter_frozen": false,
     "real_model_smoke_passed": false,
     "dedicated_trace_collector_implemented": true
+  },
+  "runtime_smoke_preparation": {
+    "config": "experiments/adaptive_20/E07_smoke_runner_draft.json",
+    "config_sha256": "3347f48ed6c6a615a9666e236a5a73ee6cd6015ab43b478c8daaab461379981f",
+    "two_stage_explicit_authorization_required": true,
+    "calibration_content_read_before_authorization": false,
+    "smoke_case_frozen_before_materialization": true,
+    "smoke_case_selection_salt": "lingxi-e07-runtime-smoke-v1",
+    "smoke_case_id": "372137789",
+    "complete_trajectory_repeats": 2,
+    "owned_model_process_group_cleanup": true,
+    "repeat_signature_and_shutdown_must_pass": true,
+    "offline_tests_passed": 9,
+    "prepared": true,
+    "authorized": false,
+    "calibration_cases_materialized": false,
+    "model_started": false,
+    "model_calls": 0,
+    "runtime_frozen": false
   }
 }
