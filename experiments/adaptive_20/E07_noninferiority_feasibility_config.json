@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "experiment_id": "E07-SAP-AUDIT",
+  "status": "design_feasibility_only_no_case_data_no_model_calls",
+  "created_at": "2026-08-16",
+  "purpose": "quantify whether the currently sealed pools can support a paired diagnostic-accuracy noninferiority claim after observable-risk eligibility filtering",
+  "estimand": {
+    "effect": "adaptive_accuracy_minus_S0_fixed_budget_accuracy",
+    "analysis_unit": "one eligible case; model repeats are measurement audits and are never independent units",
+    "eligibility": "common terminal observable-negative subset with a valid paired S0 and adaptive prediction",
+    "hypothesis": "H0: effect <= -margin; H1: effect > -margin",
+    "planning_test": "large-sample one-sided normal approximation for a paired ternary correctness difference",
+    "planning_only": true
+  },
+  "type_i_error_one_sided": 0.025,
+  "target_powers": [0.8, 0.9],
+  "noninferiority_margin_candidates": [0.03, 0.05, 0.075, 0.1],
+  "paired_discordance_candidates": [0.05, 0.1, 0.2, 0.3],
+  "true_accuracy_difference_candidates": [-0.02, -0.01, 0.0],
+  "observable_negative_rate_candidates": [0.4, 0.5, 0.6],
+  "current_pools": [
+    {
+      "pool_id": "calibration100",
+      "total_cases": 100,
+      "role": "threshold_selection_only_not_confirmatory",
+      "source": "E07_calibration_split_candidate.json"
+    },
+    {
+      "pool_id": "internal_holdout50",
+      "total_cases": 50,
+      "role": "sealed_pipeline_audit_only_unless_a_future_design_justifies_otherwise",
+      "source": "paper_split_manifest.json"
+    }
+  ],
+  "public_dataset_metadata_snapshot": {
+    "provider": "Hugging Face datasets-server",
+    "dataset": "XuShihao6715/LingxiDiag-16K",
+    "queried_at": "2026-08-16",
+    "endpoint": "https://datasets-server.huggingface.co/size?dataset=XuShihao6715%2FLingxiDiag-16K",
+    "total_rows": 15000,
+    "splits": {
+      "train": 14000,
+      "validation": 1000
+    },
+    "test_split_present": false,
+    "case_content_downloaded_for_this_audit": false
+  },
+  "local_split_aggregate_snapshot": {
+    "source_official_split": "validation",
+    "source_rows": 1000,
+    "policy_fit_rows": 930,
+    "seen_development_rows": 20,
+    "sealed_internal_holdout_rows": 50,
+    "e07_policy_fit_candidate_rows": 830,
+    "e07_calibration_candidate_rows": 100,
+    "calibration_cases_materialized": false,
+    "internal_holdout_case_file_read_for_this_audit": false
+  },
+  "eligibility_rate_basis": {
+    "source": "post-hoc E07 component audit of frozen E05 deterministic controls",
+    "observable_negative": 16,
+    "total": 32,
+    "point_fraction": 0.5,
+    "use_limitation": "planning sensitivity only; not a clinical prevalence estimate and not a substitute for observed eligible counts"
+  },
+  "permissive_reference_scenario": {
+    "margin": 0.1,
+    "paired_discordance": 0.05,
+    "true_accuracy_difference": 0.0,
+    "target_power": 0.8
+  },
+  "governance": {
+    "no_patient_ids_read": true,
+    "no_case_content_read": true,
+    "no_internal_holdout_read": true,
+    "no_official_test_read": true,
+    "no_model_call": true,
+    "does_not_freeze_a_margin": true,
+    "does_not_authorize_materialization": true,
+    "does_not_authorize_model_execution": true,
+    "fail_closed_rule": "do not make a confirmatory noninferiority claim from a pool that misses its preregistered eligible-case requirement"
+  },
+  "methodological_sources": [
+    {
+      "title": "FDA Non-Inferiority Clinical Trials guidance",
+      "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/non-inferiority-clinical-trials",
+      "use": "margin and hypothesis must be prespecified and interpretable"
+    },
+    {
+      "title": "CONSORT 2010 extension for noninferiority and equivalence trials",
+      "url": "https://doi.org/10.1001/jama.2012.87802",
+      "use": "margin-aware sample size and confidence-interval reporting"
+    },
+    {
+      "title": "Nam 1997 matched-pairs equivalence design",
+      "url": "https://doi.org/10.2307/2533508",
+      "use": "paired binary outcomes require a matched-pairs design and discordance-aware sample-size reasoning"
+    }
+  ],
+  "outputs": {
+    "json": "experiments/adaptive_20/E07_noninferiority_feasibility.json",
+    "csv": "experiments/adaptive_20/E07_noninferiority_feasibility.csv",
+    "markdown": "experiments/adaptive_20/E07_noninferiority_feasibility.md"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "experiment_id": "E07-SAP-AUDIT",
+  "status": "fail_closed_current_confirmatory_plan_not_feasible",
+  "method": {
+    "formula": "n=ceil((z_(1-alpha)+z_power)^2*(q-d^2)/(margin+d)^2)",
+    "q": "paired correctness discordance probability",
+    "d": "true adaptive-minus-S0 accuracy difference",
+    "scope": "planning approximation only; final interval method remains to be frozen"
+  },
+  "public_split_finding": {
+    "published_splits": {
+      "train": 14000,
+      "validation": 1000
+    },
+    "published_test_split_present": false,
+    "consequence": "the current protocol must not imply that a published official test split is available"
+  },
+  "pool_audits": [
+    {
+      "pool_id": "calibration100",
+      "total_cases": 100,
+      "role": "threshold_selection_only_not_confirmatory",
+      "source": "E07_calibration_split_candidate.json",
+      "estimated_eligible_cases": {
+        "at_rate_0.4": 40,
+        "at_rate_0.5": 50,
+        "at_rate_0.6": 60
+      },
+      "maximum_estimated_eligible_in_audited_range": 60,
+      "permissive_reference_required_eligible": 40,
+      "meets_permissive_reference": true,
+      "confirmatory_noninferiority_role_supported": false,
+      "reason": "threshold-selection data cannot be reused for confirmation"
+    },
+    {
+      "pool_id": "internal_holdout50",
+      "total_cases": 50,
+      "role": "sealed_pipeline_audit_only_unless_a_future_design_justifies_otherwise",
+      "source": "paper_split_manifest.json",
+      "estimated_eligible_cases": {
+        "at_rate_0.4": 20,
+        "at_rate_0.5": 25,
+        "at_rate_0.6": 30
+      },
+      "maximum_estimated_eligible_in_audited_range": 30,
+      "permissive_reference_required_eligible": 40,
+      "meets_permissive_reference": false,
+      "confirmatory_noninferiority_role_supported": false,
+      "reason": "even the optimistic eligible count misses the permissive planning scenario"
+    }
+  ],
+  "scenario_count": 96,
+  "decision": {
+    "calibration100": "retain only for threshold selection and runtime engineering",
+    "internal_holdout50": "retain sealed for pipeline audit; do not use as confirmatory noninferiority evidence",
+    "confirmatory_evaluation": "requires a new independent sealed source and a frozen margin-dependent eligible-case target",
+    "margin": "not frozen because no clinical/domain justification is available",
+    "model_execution_authorized": false
+  },
+  "leakage_statement": {
+    "patient_ids_read": false,
+    "case_content_read": false,
+    "internal_holdout_read": false,
+    "model_calls": 0
+  }
+}
