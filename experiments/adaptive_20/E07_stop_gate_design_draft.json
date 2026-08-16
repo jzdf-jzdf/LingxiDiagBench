@@ -127,10 +127,20 @@
     "ordinary_stability": "distinct ordinary-question updates only",
     "official_generate_conversation_preserves_required_trace": false,
     "collector_core": "experiments/adaptive_20/collect_prefix_trajectories_e07.py",
-    "collector_core_sha256": "2d72f0cef2c87e5ccd46b6059a057222ac091eaaacbd4a81c496207d46ef6f38",
+    "collector_core_sha256": "8eaad3bc71784a4479da27353c94b8ade4dd9658af350dc63453cae1971a81da",
     "collector_core_implemented": true,
     "collector_core_fake_model_tests": 5,
+    "runtime_adapter": "experiments/adaptive_20/runtime_adapters_e07.py",
+    "runtime_adapter_sha256": "1f1297f0d08aa381e40060352b5f16e85ab5de42817f0307763d66469b5475b5",
+    "runtime_adapter_config": "experiments/adaptive_20/E07_runtime_adapter_draft.json",
+    "runtime_adapter_config_sha256": "1bf68fd9f210c3f3ea2d9c270de67b0592c026e9bce4b1c032d15623cac4bc2e",
+    "runtime_adapter_offline_tests_passed": 7,
+    "e07_offline_tests_passed": 37,
+    "full_repository_tests_passed": 161,
+    "full_repository_test_python": "/home/wyq/LingxiDiagBench/.venv/bin/python",
+    "real_model_adapter_implemented": true,
     "real_model_adapter_frozen": false,
-    "dedicated_trace_collector_required_before_model_run": true
+    "real_model_smoke_passed": false,
+    "dedicated_trace_collector_implemented": true
   }
 }

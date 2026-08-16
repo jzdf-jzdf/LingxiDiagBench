@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "experiment_id": "E07",
+  "created_at": "2026-08-16",
+  "status": "adapter_implemented_offline_not_model_smoke_tested",
+  "authorization": {
+    "calibration_cases_materialized": false,
+    "model_run_authorized": false,
+    "internal_holdout_used": false,
+    "official_test_used": false
+  },
+  "components": {
+    "doctor": {
+      "version": "adaptive_risk_clarify_e04b",
+      "class": "src.doctor.doctor_adaptive_risk_clarify_e04b.Doctor",
+      "fit_statistics": "experiments/adaptive_20/policy_stats_e07_fit830_candidate.json",
+      "fit_statistics_training_samples": 830,
+      "fit_statistics_file_sha256": "c320c3923c8c44054c75076b8f0e75e0bb154c1f8177b57b43aad9cc15c050d5",
+      "fit_statistics_canonical_json_sha256": "da045c0b050ecc49558123786b6e2273e9c49e83401fa21e65cc7686e5d16c0a",
+      "risk_screen_deadline_question": 2,
+      "shared_trajectory_max_questions": 6,
+      "internal_diagnostic_min_questions_during_collection": 7,
+      "open_intake_question_fixed_without_model_call": true
+    },
+    "patient": {
+      "version": "v3det",
+      "class": "src.patient.patient_v3det.Patient",
+      "experiment_seed": 20260812,
+      "serial_per_case_turn_seeding": true,
+      "generation_and_postprocessing_tokens_counted": true
+    },
+    "verifier": {
+      "class": "evaluation.unified_doctor_eval.DiagnosisVerifier",
+      "classification_type": "4class",
+      "required_patch_import": "experiments.adaptive_20.run_eval_repro_greedy",
+      "temperature": 0.0,
+      "prompt_derived_seed": true,
+      "max_workers": 1,
+      "vllm_batch_invariant": true,
+      "attention_backend": "FLASH_ATTN",
+      "errors_and_empty_outputs_fail_closed": true,
+      "output_and_reasoning_retained_evaluation_only": true,
+      "full_prompt_retained": false,
+      "prompt_sha256_retained": true
+    }
+  },
+  "collection_contract": {
+    "one_complete_shared_trajectory_per_case": true,
+    "exactly_six_rendered_question_answer_pairs": true,
+    "post_question_6_policy_update_without_question_7_render": true,
+    "truth_and_verifier_never_enter_doctor_or_patient_callbacks": true,
+    "generation_tokens_exclude_verifier_tokens": true,
+    "trajectory_schema_version": 2
+  },
+  "implementation": {
+    "adapter": "experiments/adaptive_20/runtime_adapters_e07.py",
+    "adapter_sha256": "1f1297f0d08aa381e40060352b5f16e85ab5de42817f0307763d66469b5475b5",
+    "collector": "experiments/adaptive_20/collect_prefix_trajectories_e07.py",
+    "collector_sha256": "8eaad3bc71784a4479da27353c94b8ade4dd9658af350dc63453cae1971a81da",
+    "token_counter_source": "src/llm/llm_tools_api.py",
+    "token_counter_source_sha256": "97241c533862bae6b9127e36e8cd5353aac4718817fe6b40b1c847a8136e32ef",
+    "offline_test": "tests/test_runtime_adapters_e07.py",
+    "offline_test_sha256": "3e76685e50c1679d7969d65944aed64a7185f31a0c940357161cf70bcd6dd95a",
+    "offline_adapter_tests_passed": 7,
+    "real_component_construction_gate_passed": true,
+    "real_component_construction_gate_model_calls": 0,
+    "real_model_smoke_passed": false,
+    "model_calls_during_implementation": 0
+  },
+  "remaining_gates": [
+    "explicit_user_authorization_of_the_fit830_calibration100_candidate",
+    "materialize_only_the_authorized_100_case_calibration_subset",
+    "one_case_real_model_smoke_with_server_launch_evidence",
+    "freeze_runtime_only_after_repeat_signature_passes",
+    "freeze_noninferiority_margin_and_primary_selection_rule_before_full_calibration",
+    "keep_internal_holdout_and_official_test_sealed"
+  ],
+  "runtime_frozen": false
+}

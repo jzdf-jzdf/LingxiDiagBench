@@ -578,13 +578,24 @@ class DoctorCost:
         self.input_cost = 15 / 1000000
         self.output_cost = 5 / 1000000
         self.total_cost = 0
+        self.prompt_tokens = 0
+        self.completion_tokens = 0
 
     def money_cost(self, prompt_token_num, generate_token_num):
+        prompt_token_num = int(prompt_token_num)
+        generate_token_num = int(generate_token_num)
+        if prompt_token_num < 0 or generate_token_num < 0:
+            raise ValueError("token counts must be nonnegative")
+        self.prompt_tokens += prompt_token_num
+        self.completion_tokens += generate_token_num
         if self.model_name == 'gpt-4o':
             self.total_cost += prompt_token_num * self.input_cost + generate_token_num * self.output_cost
 
     def get_cost(self):
         return self.total_cost
+
+    def get_token_usage(self):
+        return self.prompt_tokens, self.completion_tokens
     
 class PatientCost:
     def __init__(self, model_name) -> None:
@@ -592,13 +603,24 @@ class PatientCost:
         self.input_cost = 15 / 1000000
         self.output_cost = 5 / 1000000
         self.total_cost = 0
+        self.prompt_tokens = 0
+        self.completion_tokens = 0
 
     def money_cost(self, prompt_token_num, generate_token_num):
+        prompt_token_num = int(prompt_token_num)
+        generate_token_num = int(generate_token_num)
+        if prompt_token_num < 0 or generate_token_num < 0:
+            raise ValueError("token counts must be nonnegative")
+        self.prompt_tokens += prompt_token_num
+        self.completion_tokens += generate_token_num
         if self.model_name == 'gpt-4o':
             self.total_cost += prompt_token_num * self.input_cost + generate_token_num * self.output_cost
     
     def get_cost(self):
         return self.total_cost
+
+    def get_token_usage(self):
+        return self.prompt_tokens, self.completion_tokens
 
 
 def gpt4_client_init():

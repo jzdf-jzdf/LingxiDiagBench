@@ -135,7 +135,34 @@ class ReplayStoppingE07Test(unittest.TestCase):
             hashlib.sha256(collector_path.read_bytes()).hexdigest(),
             shared["collector_core_sha256"],
         )
-        self.assertTrue(shared["dedicated_trace_collector_required_before_model_run"])
+        self.assertTrue(shared["dedicated_trace_collector_implemented"])
+        self.assertTrue(shared["real_model_adapter_implemented"])
+        self.assertFalse(shared["real_model_smoke_passed"])
+        adapter_path = root / shared["runtime_adapter"]
+        config_path = root / shared["runtime_adapter_config"]
+        self.assertEqual(
+            hashlib.sha256(adapter_path.read_bytes()).hexdigest(),
+            shared["runtime_adapter_sha256"],
+        )
+        self.assertEqual(
+            hashlib.sha256(config_path.read_bytes()).hexdigest(),
+            shared["runtime_adapter_config_sha256"],
+        )
+        runtime_config = json.loads(config_path.read_text(encoding="utf-8"))
+        implementation = runtime_config["implementation"]
+        for path_key, sha_key in (
+            ("adapter", "adapter_sha256"),
+            ("collector", "collector_sha256"),
+            ("token_counter_source", "token_counter_source_sha256"),
+            ("offline_test", "offline_test_sha256"),
+        ):
+            artifact = root / implementation[path_key]
+            self.assertEqual(
+                hashlib.sha256(artifact.read_bytes()).hexdigest(),
+                implementation[sha_key],
+            )
+        self.assertFalse(runtime_config["runtime_frozen"])
+        self.assertFalse(runtime_config["authorization"]["model_run_authorized"])
 
     def test_s0_uses_full_budget_and_s1_ignores_ig(self):
         trace = six_turn_trace()

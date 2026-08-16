@@ -4,9 +4,9 @@
 The collector deliberately separates four operations: deterministic Doctor
 selection-state update, Doctor question rendering, Patient answering, and
 frozen-Verifier evaluation.  Verifier output and ground truth are never passed
-back to the Doctor callbacks.  A real model adapter is still required before
-an authorized calibration run; this module freezes the artifact contract and
-fail-closed collection semantics without making model calls itself.
+back to the Doctor callbacks.  A real model adapter is supplied by
+``runtime_adapters_e07`` for an authorized calibration run; this module itself
+makes no model calls.
 """
 
 from __future__ import annotations
@@ -133,11 +133,26 @@ class SelectionSnapshot:
 class VerifierEndpoint:
     prediction_4class: str
     usage: TokenUsage = TokenUsage()
+    content: str = ""
+    reasoning: str = ""
+    prompt_sha256: str = ""
 
     def validate(self) -> None:
         if self.prediction_4class not in FOUR_CLASS_LABELS:
             raise ValueError("unknown verifier four-class prediction")
         self.usage.validate()
+        if not isinstance(self.content, str) or not isinstance(
+            self.reasoning, str
+        ):
+            raise ValueError("Verifier content and reasoning must be strings")
+        if self.prompt_sha256 and (
+            len(self.prompt_sha256) != 64
+            or any(
+                character not in "0123456789abcdef"
+                for character in self.prompt_sha256
+            )
+        ):
+            raise ValueError("Verifier prompt_sha256 must be lowercase SHA-256")
 
 
 @dataclass(frozen=True)
@@ -203,7 +218,11 @@ class CollectedPrefix:
             },
             "verifier_evaluation_only": {
                 "prediction_4class": self.verifier.prediction_4class,
+                "endpoint_tokens": self.verifier.usage.total,
                 "cumulative_tokens": self.cumulative_verifier_tokens,
+                "content": self.verifier.content,
+                "reasoning": self.verifier.reasoning,
+                "prompt_sha256": self.verifier.prompt_sha256,
             },
             "cumulative_generation_tokens_excluding_verifier": (
                 self.cumulative_generation_tokens
@@ -237,7 +256,7 @@ class CaseTrajectory:
 
     def to_dict(self) -> dict:
         payload = {
-            "schema_version": 1,
+            "schema_version": 2,
             "experiment_id": "E07",
             "case_id": self.case_id,
             "truth_4class_evaluation_only": self.truth_4class,
